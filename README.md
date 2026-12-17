@@ -1,0 +1,56 @@
+# Apitory Agent Skills
+
+Small, audited skills for AI coding agents. One pain per skill, plain Markdown, no scripts.
+
+[日本語版 README](README.ja.md)
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [no-failure-loop](skills/no-failure-loop/SKILL.md) | Stops an agent from retrying the same failing method. Two attempts, then search official docs and GitHub, explain, try once, record what worked. Includes a delegation clause and a "before saying done" check. |
+
+## Install
+
+With the skills CLI:
+
+```bash
+npx skills add Apitory/agent-skills
+```
+
+Or copy the skill folder into your agent's skills directory:
+
+```bash
+# Claude Code
+cp -r skills/no-failure-loop ~/.claude/skills/
+
+# Codex
+cp -r skills/no-failure-loop ~/.codex/skills/
+```
+
+For any other agent that reads `SKILL.md` files, copy
+[`skills/no-failure-loop/SKILL.md`](skills/no-failure-loop/SKILL.md) into its skills directory.
+
+## Why this exists
+
+We built this after our own agent repeated the same failing method and once
+reported a "match" it had not actually verified. It is the opposite of an
+everything-pack: one small skill for one recurring pain, used daily in production work.
+
+## Audit notes
+
+Every skill in this repo is checked before release:
+
+- Content: Markdown only. No executable code.
+- Network: no external sends, no telemetry.
+- Credentials: never read, requested, or stored.
+- Files: nothing is deleted or modified by the skill itself; it only instructs the agent.
+
+## License
+
+[MIT](LICENSE)
+
+---
+
+Built by [Apitory](https://apitory.com) — ledger-style GitHub apps that watch your
+repositories so nothing stalls silently.
