@@ -4,7 +4,7 @@
 
 Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts.
 
-Small parts that make your AI a little smarter at one job. They contain no programs at all — just plain text, with no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
+Small parts that make your AI a little smarter at one job. They contain no dangerous programs, and no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
 
 [日本語版 README](README.ja.md)
 
