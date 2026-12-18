@@ -13,6 +13,9 @@ AIコーディングエージェント向けの、小さくて監査済みのス
 | [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md) | CI履歴から本当にflakyなテストを見つけ、失敗回数と再実行で無駄になった時間で順位付けする。証拠が先、隔離は最後 |
 | [dependabot-triage](skills/dependabot-triage/SKILL.md) | 溜まったDependabot／Renovate PRを、リスクと手間で分けて安全なマージ順に並べる。並べるだけで、勝手にマージしない |
 | [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md) | レビュー待ちで止まっているPRと、待ち先・待ち日数を一覧化し、待ち時間順に並べる。責めるのではなく待ちを名指しする |
+| [find-agent-skills](skills/find-agent-skills/SKILL.md) | やりたいことに合う既存skillを探し、入れる前にライセンス・長さ・安全性を確認する。人気と確認済みは別物 |
+| [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | メンバー・期間・制約から当番表を作り、各人の負担を数えて空席と偏りを名指しする |
+| [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md) | 溜まったissueを、待ち先・待ち日数・次の一手の台帳にする。読んで並べるだけ、勝手に閉じない |
 
 ## インストール
 
