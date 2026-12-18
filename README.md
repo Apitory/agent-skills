@@ -1,5 +1,7 @@
 # Apitory Agent Skills
 
+[![skills.sh](https://skills.sh/b/Apitory/agent-skills)](https://skills.sh/Apitory/agent-skills)
+
 Small, audited skills for AI coding agents. One pain per skill, plain Markdown, no scripts.
 
 [日本語版 README](README.ja.md)
