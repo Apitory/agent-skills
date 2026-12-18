@@ -152,6 +152,18 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [wardrobe-season-sort](skills/wardrobe-season-sort/SKILL.md) | Closet overflows at season change | Clothes list with wear frequency | Keep, store, let-go piles plus gaps | Decide disposal; judge value |
 | [neighbor-trouble-talk](skills/neighbor-trouble-talk/SKILL.md) | Neighbor friction growing | Dates, facts, and impact notes | Calm draft with one request | Judge legal rights; threaten |
 | [event-plan-simple](skills/event-plan-simple/SKILL.md) | Suddenly the organizer; event looming | Date, headcount, budget, venue idea | Checklist, owners, drafts, run sheet | Book venues; collect money |
+| [post-meal-slump-log](skills/post-meal-slump-log/SKILL.md) | Sleepy after lunch daily; unsure if food or sleep | Meal, sleep, and slump notes | Log table and hypotheses to test | Diagnose; measure blood sugar |
+| [question-before-answer](skills/question-before-answer/SKILL.md) | Research wanders; answers pile up, nothing decides | Your rough question and why it matters | Real question and three premises to check | Guarantee complete results |
+| [souvenir-budget-cap](skills/souvenir-budget-cap/SKILL.md) | Mid-trip spending feels too easy; gifts loom | Remaining budget, days left, gift list | Daily cap and priority list | Check balances; stop purchases |
+| [draft-tone-check](skills/draft-tone-check/SKILL.md) | Posting angry; a joke might land wrong | Your draft post | Flagged lines and calmer alternatives | Prevent backlash; post for you |
+| [thread-to-one-sheet](skills/thread-to-one-sheet/SKILL.md) | Your thinking is scattered across old posts | Your own pasted posts | One theme sheet, duplicates removed | Fetch private posts; bypass rules |
+| [commute-time-use](skills/commute-time-use/SKILL.md) | Commute feels wasted; scrolling eats the ride | Commute length, posture, goals | Weekly menu of tiny tasks | Shorten the commute; replace rest |
+| [health-check-note](skills/health-check-note/SKILL.md) | Checkup results arrived; numbers everywhere | Your checkup report text | Change note and doctor questions | Diagnose; recommend treatment |
+| [side-job-idea-filter](skills/side-job-idea-filter/SKILL.md) | Many ideas, little time; income feels fragile | Skills, hours, constraints, ideas | Ranked shortlist with first tests | Guarantee income; find clients |
+| [shop-open-prep](skills/shop-open-prep/SKILL.md) | Opening looms; tasks multiply daily | Opening date, shop type, notes | Deadline-ordered checklist with owners | File permits; judge legal rules |
+| [self-talk-balance](skills/self-talk-balance/SKILL.md) | Self-criticism loops after a mistake | The situation and your inner words | Fact, interpretation, balanced reply | Treat mental health conditions |
+| [local-spot-find](skills/local-spot-find/SKILL.md) | Search results overwhelm; want somewhere nearby | Preferences and candidate listings you paste | Short list with visit notes | Scrape sites; guarantee hours |
+| [monthly-reflect](skills/monthly-reflect/SKILL.md) | Month vanished; what actually happened | Your notes, calendar scraps, diary lines | Wins, lessons, one next focus | Decide your direction; force motivation |
 
 ## Examples
 
@@ -258,11 +270,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [wardrobe-season-sort](skills/wardrobe-season-sort/SKILL.md) | Season change and the closet will not close, again. | "Here is my wardrobe list with how often I wore each. Sort keep, store, and let go." |
 | [neighbor-trouble-talk](skills/neighbor-trouble-talk/SKILL.md) | Upstairs noise past midnight, three weeks running, and I am fuming. | "Here are the dates and times. Draft a polite note with one specific request." |
 | [event-plan-simple](skills/event-plan-simple/SKILL.md) | I am organizing a class reunion for forty people and panicking. | "Here is the date, budget, and venue idea. Build my checklist, owners, and invite draft." |
+| [post-meal-slump-log](skills/post-meal-slump-log/SKILL.md) | Every afternoon at two I could sleep at my desk. | "Here are two weeks of meals, sleep, and slump notes. Line them up and tell me what to test first." |
+| [question-before-answer](skills/question-before-answer/SKILL.md) | I have read twenty articles about moving abroad and feel no closer. | "Here is what I am deciding and what I have read. Sharpen my question and name what to verify first." |
+| [souvenir-budget-cap](skills/souvenir-budget-cap/SKILL.md) | Day three in a market town and I keep buying little things. | "Here is my remaining budget, days left, and who I want gifts for. Set my daily cap." |
+| [draft-tone-check](skills/draft-tone-check/SKILL.md) | I wrote a furious post about a delayed train and want to send it now. | "Here is my draft. Flag what I will regret and give me a calmer version that keeps the point." |
+| [thread-to-one-sheet](skills/thread-to-one-sheet/SKILL.md) | I have posted about remote work for a year and want one clear page. | "Here are my posts. Cluster them into themes and keep my best line on each." |
+| [commute-time-use](skills/commute-time-use/SKILL.md) | Fifty minutes each way and I just scroll. | "Here is my commute and what I want to learn. Build my weekly menu by sitting and standing." |
+| [health-check-note](skills/health-check-note/SKILL.md) | My checkup sheet has three flags and I am quietly panicking. | "Here are this year and last year results with ranges. Sort what changed and draft my doctor questions." |
+| [side-job-idea-filter](skills/side-job-idea-filter/SKILL.md) | I have six side-job ideas and five hours a week. | "Here are my skills, hours, and ideas. Rank them and design the first two-week test." |
+| [shop-open-prep](skills/shop-open-prep/SKILL.md) | We open in three months and my head is full. | "Here is our date, shop type, and everything I can think of. Order it by deadline with owners." |
+| [self-talk-balance](skills/self-talk-balance/SKILL.md) | I missed a deadline and have called myself useless all day. | "Here is what happened and what I keep saying to myself. Separate fact from story and draft the fair version." |
+| [local-spot-find](skills/local-spot-find/SKILL.md) | Forty cafes near me and I always end up at the same one. | "Here are my preferences and ten candidates I found. Rank them and plan a Saturday walk." |
+| [monthly-reflect](skills/monthly-reflect/SKILL.md) | October vanished and I feel I did nothing. | "Here are my notes and calendar scraps. Build my reflection with wins and one focus." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-112 skills as one plugin:
+124 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
