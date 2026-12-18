@@ -25,13 +25,13 @@ For humans: small, clean parts that make your AI better at one job. Not sure if 
 - [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md): List pull requests stuck waiting for review, who they are waiting on, and how long. Use when PRs feel stuck, before a standup or release, or when someone asks what needs a nudge. Can rank stuck PRs by waiting time and name the blocker; cannot review the code, approve anything, or judge whether a PR should merge.
   - Full version: https://apitory.com
 - [find-agent-skills](skills/find-agent-skills/SKILL.md): Find an existing agent skill for a task and check its license, length, and safety before installing. Use when someone asks "is there a skill for X", before writing a new skill from scratch, or when a skill pack looks too big to trust. Can search listings, read the SKILL.md and LICENSE, and shortlist candidates; cannot install, run, or vouch for third-party code.
-  - Full version: https://github.com/Apitory/agent-skills
+  - Full version: https://github.com/vercel-labs/skills
 - [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md): Build a duty roster (on-call, cleaning, support rotation) from a member list, a period, and constraints, then count each person's load. Use when a rotation has gaps, the same people keep getting picked, or a new period needs filling. Can draft the roster and flag imbalance and unfilled slots; cannot notify people, write to a calendar, or settle disputes about fairness.
   - Full version: https://apitory.com
 - [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md): Turn a pile of open GitHub issues into a ledger of who each one waits on, for how long, and the next single action. Use when issues feel stuck, before a release or triage meeting, or when nobody knows which issues are actually blocked. Can classify and rank open issues by waiting time; cannot fix, close, label, or comment on any issue.
-  - Full version: https://apitory.com
+  - Full version: https://github.com/affaan-m/ECC
 - [safe-browser-check](skills/safe-browser-check/SKILL.md): Check the live state of a web page read-only and leave evidence of what was seen. Use when someone asks "is it up", "did the page change", or "confirm what the site shows" before acting. Can open, read, screenshot, and compare against a stated expectation; cannot log in, submit forms, buy, or change anything on the site.
-  - Full version: https://apitory.com
+  - Full version: https://github.com/vercel-labs/agent-browser
 - [airtable-base-health](skills/airtable-base-health/SKILL.md): Score the health of an Airtable base from an export or pasted records — duplicates, empty fields, stale rows. Use when a base feels messy, before a cleanup, or when someone asks "how bad is it". Can count problems per table and rank fixes by effort; cannot connect to Airtable, edit records, or judge whether a record is business-correct.
   - Full version: https://apitory.com
 - [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md): Build a cleanup ledger for a HubSpot portal from exports — duplicate contacts and companies, unused properties, stale deals. Use when a portal feels bloated, before a migration, or when someone asks "what can we remove". Can list candidates with counts and last-activity dates; cannot delete, merge, or edit anything in HubSpot.
@@ -47,6 +47,12 @@ For humans: small, clean parts that make your AI better at one job. Not sure if 
 - [postgres-query-check](skills/postgres-query-check/SKILL.md): Read a Postgres query or schema and ledger the traps it can fall into, ranked by blast radius. Use when a query is slow, before a migration, or when reviewing schema changes. Can flag missing indexes, unsafe locks, and data-loss shapes from the text; cannot run the query, connect to the database, or guarantee performance.
   - Full version: https://apitory.com
 - [expo-app-check](skills/expo-app-check/SKILL.md): Ledger an Expo app's pre-release gaps across config, permissions, and build settings before submission. Use when preparing a store submission, a first production build, or when a build fails review. Can flag missing config and risky permissions from what you show it; cannot build, submit, or guarantee store approval.
+  - Full version: https://apitory.com
+- [ticket-triage-ledger](skills/ticket-triage-ledger/SKILL.md): Sort a pile of support messages into a simple list by urgency, waiting time, and the one next step. Use when customer questions have piled up and you do not know which to answer first. Can rank the pile and draft replies for you to check; cannot send replies, close tickets, or promise refunds.
+  - Full version: https://apitory.com
+- [task-ledger](skills/task-ledger/SKILL.md): Turn a messy task list into a simple ledger sorted by deadline, who each task waits on, and how long it has sat still. Use when tasks are scattered across tools and you cannot tell what is stuck. Can rank the list and name the blocker; cannot move, assign, or complete tasks for you.
+  - Full version: https://apitory.com
+- [shopify-store-check](skills/shopify-store-check/SKILL.md): Check a Shopify store before opening or on a regular round, as a simple list of gaps: missing product details, stock surprises, and shipping settings. Use when checking before launch day or when orders feel off. Can list what looks missing or risky; cannot change prices, stock, or settings for you.
   - Full version: https://apitory.com
 
 ## License

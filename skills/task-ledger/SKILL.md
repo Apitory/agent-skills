@@ -1,0 +1,48 @@
+---
+name: task-ledger
+description: Turn a messy task list into a simple ledger sorted by deadline, who each task waits on, and how long it has sat still. Use when tasks are scattered across tools and you cannot tell what is stuck. Can rank the list and name the blocker; cannot move, assign, or complete tasks for you.
+---
+
+# Task Ledger
+
+A task list hides its real shape. Most tasks are not late;
+they are waiting on someone, and nobody wrote down who.
+
+## Steps
+
+1. Start from what you have: an export, a copied list, or
+   titles with dates. Leave out personal details about other
+   people; a role or team name is enough for the waiting-on
+   column.
+2. For each task, write three facts: the deadline if one
+   exists, who it waits on, and the date it last moved. If a
+   fact is unknown, write unknown instead of guessing.
+3. Count how long each task has sat still, in days. A task
+   with no movement and no deadline is the one most likely
+   to be forgotten.
+4. Sort in this order: overdue first, then due soon, then
+   longest still. Tasks waiting on you come before tasks
+   waiting on others at the same level.
+5. End with counts, not feelings: how many overdue, how many
+   waiting on each person or team, how many with no deadline.
+
+## Output
+
+A ledger: task, deadline, waits on, days still, and the one
+next step. Plus the three counts above the table.
+
+## Stop conditions
+
+- Never create, move, assign, close, or delete a task.
+  Changing the list needs explicit human confirmation.
+- Never send reminders or messages to the people named.
+  This skill reads and ranks; a human does the nudging.
+- Never read, request, store, or type credentials. If the
+  list sits behind a login wall, stop and report the wall.
+- Never invent a deadline or an owner to fill a blank.
+  Unknown stays unknown in the output.
+
+## Keep it running
+
+This ledgers one list, once. For a weekly ledger of the work
+nobody tracks, see Apitory: https://apitory.com

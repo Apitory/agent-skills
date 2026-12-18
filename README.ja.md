@@ -51,6 +51,9 @@ AIコーディングエージェント向けの、小さいスキル集です。
 | [research-brief-ledger](skills/research-brief-ledger/SKILL.md) | 調べものをする時、選択肢を比べる時、外の事実で決める前 | 質問、候補の出典 | 主張台帳（出典・日付・確認済み/未確認、未決事項の順位） | 出典の正しさの保証、読むことの代わり |
 | [postgres-query-check](skills/postgres-query-check/SKILL.md) | クエリが遅い時、移行の前、スキーマ変更の確認 | クエリ/スキーマの文面、分かれば行数 | 影響範囲順の指摘台帳、戻し方付きの直す順番 | クエリ実行、DB接続、性能の保証 |
 | [expo-app-check](skills/expo-app-check/SKILL.md) | ストア提出の前、最初の本番ビルド、審査で落ちた時 | アプリ設定、eas.json、権限一覧、出すストア | 公開前台帳（欠け、却下リスク、直し方、担当。止まるものが先） | ビルド、提出、審査通過の保証 |
+| [ticket-triage-ledger](skills/ticket-triage-ledger/SKILL.md) | 問い合わせが溜まった時、どれから答えるか決める時 | 件名と日付の一覧（個人情報なし） | 緊急度・待ち時間・次の一手の台帳、下書きは別枠 | 返信送信、チケットを閉じる、返金の約束 |
+| [task-ledger](skills/task-ledger/SKILL.md) | タスクが散らかった時、何が止まってるか分からない時 | 日付付きタスク一覧やエクスポート | 期限・待ち先・滞留日数の台帳と件数 | 移動・割り当て・完了、リマインド送信 |
+| [shopify-store-check](skills/shopify-store-check/SKILL.md) | 開店前、定期チェック、注文の様子がおかしい時 | 商品一覧、在庫、配送ゾーン、ポリシー | 顧客影響順の指摘台帳、止まるものが先 | 価格・在庫・設定の変更、テスト注文 |
 
 ## インストール
 

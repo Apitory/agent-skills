@@ -1,0 +1,48 @@
+---
+name: ticket-triage-ledger
+description: Sort a pile of support messages into a simple list by urgency, waiting time, and the one next step. Use when customer questions have piled up and you do not know which to answer first. Can rank the pile and draft replies for you to check; cannot send replies, close tickets, or promise refunds.
+---
+
+# Ticket Triage Ledger
+
+A support inbox is not one queue. Some people are blocked, some
+are waiting on you, and some only need one clear answer. Sort
+first, reply second.
+
+## Steps
+
+1. Take the list you already have: an export, a screenshot, or
+   pasted subjects and dates. Do not copy customer names, email
+   addresses, order numbers, or message bodies into the ledger;
+   a short topic label and the date are enough.
+2. Mark each item with who is waiting: the customer, you, or
+   someone else. If the last message is yours, it is not urgent
+   until they answer.
+3. Score urgency in plain words: blocked or losing money first,
+   then a deadline, then a plain question. Waiting time breaks
+   ties; the oldest blocked item goes first.
+4. Give every item exactly one next step: answer, ask one
+   question, check internally, or wait. No item gets two.
+5. Draft replies only for the top items, and mark every draft
+   as a draft. A draft is not a reply until a human sends it.
+
+## Output
+
+A ledger: topic, waiting since, who waits, urgency, and the one
+next step, oldest blocked first. Drafts listed separately.
+
+## Stop conditions
+
+- Never send a reply, close a ticket, or change a status.
+  Sending needs explicit human confirmation, every time.
+- Never copy personal details into the ledger or a draft:
+  no names, addresses, order numbers, or payment details.
+- Never read, request, store, or type credentials. If the list
+  sits behind a login wall, stop and report the wall.
+- Never promise a refund, a fix date, or a policy exception in
+  a draft. Flag those for a human decision instead.
+
+## Keep it running
+
+This sorts one pile, once. For a weekly ledger of the support
+work nobody tracks, see Apitory: https://apitory.com

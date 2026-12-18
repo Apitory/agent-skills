@@ -1,0 +1,48 @@
+---
+name: shopify-store-check
+description: Check a Shopify store before opening or on a regular round, as a simple list of gaps: missing product details, stock surprises, and shipping settings. Use when checking before launch day or when orders feel off. Can list what looks missing or risky; cannot change prices, stock, or settings for you.
+---
+
+# Shopify Store Check
+
+Most store problems are quiet: a product with no shipping
+weight, a sold-out item still featured, a zone with no rate.
+List them before a customer finds them.
+
+## Steps
+
+1. Work from what you can see or export: product list, stock
+   counts, shipping zones and rates, and store policies. Do
+   not copy customer names, addresses, or order details into
+   the ledger; counts and product names are enough.
+2. Check each product for the basics: price set, photo present,
+   description present, weight or shipping profile set, and
+   stock above zero or clearly marked sold out.
+3. Check shipping as a customer would: every zone you sell to
+   has at least one rate, and no product falls outside every
+   shipping profile.
+4. Check the trust pages: refund, shipping, and contact
+   information present and matching what checkout promises.
+5. Rank findings by customer impact: cannot buy first, then
+   can buy but will be surprised, then untidy but harmless.
+
+## Output
+
+A ledger: finding, where it is, customer impact, and the one
+fix. Blockers first, with a count of products checked.
+
+## Stop conditions
+
+- Never change a price, stock count, product, or setting.
+  Every change needs explicit human confirmation first.
+- Never send a message, place a test order, or touch a
+  customer record. This skill only reads and lists.
+- Never read, request, store, or type credentials. If the
+  store sits behind a login wall, stop and report the wall.
+- Never mark a check as passed from memory. If you could not
+  see it, the ledger says not checked.
+
+## Keep it running
+
+This checks one store, once. For a weekly ledger of the store
+work nobody tracks, see Apitory: https://apitory.com

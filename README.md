@@ -54,6 +54,9 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [research-brief-ledger](skills/research-brief-ledger/SKILL.md) | Researching a topic; comparing options; before a decision resting on outside facts | The question, candidate sources | Claim ledger: source, date, verified or unverified, open items ranked | Guarantee a source is right; replace reading it |
 | [postgres-query-check](skills/postgres-query-check/SKILL.md) | A query is slow; before a migration; reviewing schema changes | Query or schema text, row counts if known | Findings ledger ranked by blast radius, fix order with rollbacks | Run the query; connect to the database; guarantee performance |
 | [expo-app-check](skills/expo-app-check/SKILL.md) | Before a store submission; first production build; a build failed review | app config, eas.json, permission list, target stores | Pre-release ledger: gap, rejection risk, fix, owner; blockers first | Build; submit; guarantee store approval |
+| [ticket-triage-ledger](skills/ticket-triage-ledger/SKILL.md) | Customer questions have piled up; deciding which to answer first | Ticket subjects and dates (no personal details) | Ledger by urgency, waiting time, one next step; drafts kept separate | Send replies; close tickets; promise refunds |
+| [task-ledger](skills/task-ledger/SKILL.md) | Tasks scattered across tools; cannot tell what is stuck | Task list or export with dates | Ledger by deadline, waits-on, days still, plus counts | Move, assign, or complete tasks; send reminders |
+| [shopify-store-check](skills/shopify-store-check/SKILL.md) | Before launch day; regular store round; orders feel off | Product list, stock, shipping zones, policies | Findings ledger ranked by customer impact, blockers first | Change prices, stock, or settings; place test orders |
 
 ## Install
 
