@@ -294,6 +294,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [review-collect-flow](skills/review-collect-flow/SKILL.md) | good work earns no reviews | service moments and review links | timed ask flow with draft wording | buy reviews or filter unhappy customers |
 | [review-recovery-note](skills/review-recovery-note/SKILL.md) | a negative review needs a reply | the review text and known facts | public reply draft plus fix log | remove reviews or admit liability |
 
+| [hook-first-line](skills/hook-first-line/SKILL.md) | Drafts start slow and lose people early | Draft text, audience, and desired next step | Ranked opening lines and a tightened start | Promising reach or inventing results |
+| [profile-bio-rewrite](skills/profile-bio-rewrite/SKILL.md) | Profile visits do not turn into follows or inquiries | Offer, audience, proof points, and character limits | Ranked bio options with a recommended pick | Inventing credentials or unsupported claims |
+| [hashtag-set-ledger](skills/hashtag-set-ledger/SKILL.md) | The same tag block is pasted under every post | Current tags, topics, and platform guidance | Named sets by topic with a use log | Misleading tags or promising discovery |
+| [posting-time-ledger](skills/posting-time-ledger/SKILL.md) | Posting times are guesswork every week | Past post times, topics, and recorded results | Grouped patterns with sample warnings and one test | Predicting reach or explaining platform ranking |
+| [thumbnail-text-check](skills/thumbnail-text-check/SKILL.md) | Thumbnails are unreadable at feed size | Thumbnail text, title, and layout description | Readability verdict and shorter text options | Judging image pixels or promising clicks |
+| [series-plan-ledger](skills/series-plan-ledger/SKILL.md) | A series wanders, repeats, or stalls | Series promise, past episodes, and idea backlog | Arc map, episode order, and open promises | Promising growth or unconfirmed guests and dates |
+| [viral-post-dissect](skills/viral-post-dissect/SKILL.md) | A niche post spreads and the lesson is unclear | Your own summary of the post and its format | Structural breakdown and an original outline | Copying another creator post or promising the same result |
+| [follower-question-ledger](skills/follower-question-ledger/SKILL.md) | Good follower questions scatter and get lost | Questions you collected, with names removed | Themed ledger with draft answers and formats | Reading accounts or quoting people without permission |
+| [live-stream-plan](skills/live-stream-plan/SKILL.md) | Streams ramble, start late, or break down | Goal, audience, length, and platform | Timed run sheet with checklists and backups | Running the stream or promising viewers |
+| [short-video-script-ledger](skills/short-video-script-ledger/SKILL.md) | Filming day starts from a blank page | Video point, audience, and target length | Beats, shot notes, captions, and ledger entry | Filming, editing, or promising views |
+| [sns-burnout-check](skills/sns-burnout-check/SKILL.md) | Posting feels dreadful and rest days vanish | Accounts, rhythm, tasks, and energy notes | Workload tally, lighter rhythm, and pause plan | Diagnosing or treating any health condition |
+| [cross-post-adapt](skills/cross-post-adapt/SKILL.md) | Identical posts land flat on half the channels | Original post, platforms, limits, and rules | Adapted version per platform with a change log | Posting for you or promising equal response |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -541,10 +554,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [review-collect-flow](skills/review-collect-flow/SKILL.md) | A plumber gets thanks in person but no online reviews | "Build a review ask flow for finished jobs" |
 | [review-recovery-note](skills/review-recovery-note/SKILL.md) | A one star review says staff were rude | "Draft a reply to this negative review" |
 
+| [hook-first-line](skills/hook-first-line/SKILL.md) | A bakery video starts with a long greeting and viewers leave early | "Rewrite the first line for this croissant video" |
+| [profile-bio-rewrite](skills/profile-bio-rewrite/SKILL.md) | A pottery studio bio lists hobbies but never says classes are offered | "Rewrite our bio for a profile with a short character limit" |
+| [hashtag-set-ledger](skills/hashtag-set-ledger/SKILL.md) | A candle shop pastes the same long tag block under every photo | "Sort our tags into sets for product, workshop, and behind-the-scenes posts" |
+| [posting-time-ledger](skills/posting-time-ledger/SKILL.md) | A cafe posts whenever staff remember and results feel random | "Look at our last two months of posts and suggest times to test" |
+| [thumbnail-text-check](skills/thumbnail-text-check/SKILL.md) | A woodworking thumbnail carries nine words and reads as noise in the feed | "Check this thumbnail text for a shelf-building video" |
+| [series-plan-ledger](skills/series-plan-ledger/SKILL.md) | A gardening series repeats the same tomato tips every spring | "Plan the next arc of our balcony garden series" |
+| [viral-post-dissect](skills/viral-post-dissect/SKILL.md) | A bakery post about a failed cake spread widely in the local food scene | "What made that post work and what can we learn for our shop" |
+| [follower-question-ledger](skills/follower-question-ledger/SKILL.md) | A soap maker gets the same shipping and skin questions every week | "Group these follower questions and draft answers" |
+| [live-stream-plan](skills/live-stream-plan/SKILL.md) | A craft shop live demo rambles and runs forty minutes over | "Plan our Saturday live demo in forty-five minutes" |
+| [short-video-script-ledger](skills/short-video-script-ledger/SKILL.md) | A noodle shop owner films on impulse and forgets the key step | "Script a thirty-second video about our hand-pulled noodles" |
+| [sns-burnout-check](skills/sns-burnout-check/SKILL.md) | A creator posts daily on three platforms and dreads opening the apps | "Check my posting load and suggest a lighter rhythm" |
+| [cross-post-adapt](skills/cross-post-adapt/SKILL.md) | A florist pastes the same long caption on every channel and it flops on short-form feeds | "Adapt this workshop announcement for three platforms" |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-244 skills as one plugin:
+256 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
