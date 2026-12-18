@@ -3,6 +3,8 @@ name: emergency-kit-check
 description: Check a household emergency kit against official guidance and your household needs. Use when building a kit, after a drill, or when supplies age out. Can ledger items, expiry dates, and gaps by category; cannot replace official guidance, predict disasters, or judge medical needs.
 ---
 # Emergency Kit Check
+
+By Apitory — https://apitory.com
 Emergency kits are bought in a panic and forgotten for years.
 Water expires, batteries die, the baby becomes a toddler.
 

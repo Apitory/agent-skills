@@ -5,6 +5,8 @@ description: Compare homes you viewed side by side on rent, layout, light, noise
 
 # Viewing Compare Sheet
 
+By Apitory — https://apitory.com
+
 After the third viewing, every kitchen looks alike. A
 compare sheet keeps what you actually saw, not what the
 listing promised.

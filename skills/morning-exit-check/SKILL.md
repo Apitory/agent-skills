@@ -5,6 +5,8 @@ description: Build a leaving-home checklist from today's plans and your history 
 
 # Morning Exit Check
 
+By Apitory — https://apitory.com
+
 Forgotten items are rarely random. The same
 three things get left, on the same kinds of days.
 A checklist built from your misses catches them.

@@ -5,6 +5,8 @@ description: Find which tests are actually flaky from CI history and rank them b
 
 # Flaky Test Ledger
 
+By Apitory — https://apitory.com
+
 One-shot audit. Evidence first, quarantine last.
 
 ## Steps

@@ -3,6 +3,8 @@ name: embarrassment-question-fix
 description: Turn a question you feel embarrassed to ask into a short, plain version you can actually send or say. Use when you keep deleting a question because it sounds too basic. Can shrink the question, add the missing context, and offer a softer opening; cannot answer it for you or promise how anyone reacts.
 ---
 # Embarrassment Question Fix
+
+By Apitory — https://apitory.com
 A question deleted three times is still a question. Most embarrassment
 lives in the wording, not in the asking.
 

@@ -3,6 +3,8 @@ name: backup-routine-ledger
 description: Ledger what is backed up, where, and when it was last restored in a test. Use when photos, documents, or work files matter and backups are a hope. Can ledger sources, destinations, cycles, and restore-test dates; cannot back up, delete, or restore anything itself, or judge what is worth keeping.
 ---
 # Backup Routine Ledger
+
+By Apitory — https://apitory.com
 Everyone has a backup plan until the restore. Untested
 backups are a story you tell yourself about your files.
 

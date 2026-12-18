@@ -5,6 +5,8 @@ description: Shrink a dreaded task into a first step so small it takes two minut
 
 # Procrastination Micro Start
 
+By Apitory — https://apitory.com
+
 Postponed tasks grow heavier in the head than
 they are on paper. The way in is rarely willpower.
 It is a first step too small to refuse.

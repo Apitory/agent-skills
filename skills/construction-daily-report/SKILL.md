@@ -3,6 +3,8 @@ name: construction-daily-report
 description: Draft a construction site's daily report from work notes; crews, progress, deliveries, and delays in one honest page. Use at day end, before progress meetings, or when a delay needs explaining. Can organize notes by trade, area, and delay kind; cannot judge safety, certify progress, or replace official records.
 ---
 # Construction Daily Report
+
+By Apitory — https://apitory.com
 Site memory fades by Friday. The daily report written
 tonight is the only version of today that survives a
 dispute.

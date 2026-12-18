@@ -5,6 +5,8 @@ description: Check a mobile screen for usability problems and ledger them by sev
 
 # Mobile App Design Check
 
+By Apitory — https://apitory.com
+
 One screen at a time, problems counted by severity. Taste is the
 human's; friction is measurable.
 

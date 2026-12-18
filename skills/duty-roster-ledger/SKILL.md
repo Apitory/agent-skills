@@ -5,6 +5,8 @@ description: Build a duty roster (on-call, cleaning, support rotation) from a me
 
 # Duty Roster Ledger
 
+By Apitory — https://apitory.com
+
 Fill the gaps, then count. A roster nobody counted is a roster somebody
 is carrying.
 

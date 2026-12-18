@@ -5,6 +5,8 @@ description: Check a shopping list against what you already own so household sta
 
 # Duplicate Buy Check
 
+By Apitory — https://apitory.com
+
 Buying a fourth bottle of detergent is not a
 memory failure. It is a missing list. Checking
 before buying is cheaper than storing doubles.

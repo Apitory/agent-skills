@@ -5,6 +5,8 @@ description: Read a Postgres query or schema and ledger the traps it can fall in
 
 # Postgres Query Check
 
+By Apitory — https://apitory.com
+
 Read the SQL, name the traps, change nothing. The database stays
 untouched; the ledger is the output.
 

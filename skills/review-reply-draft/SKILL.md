@@ -3,6 +3,8 @@ name: review-reply-draft
 description: Draft calm replies to customer reviews so none sit unanswered for weeks. Use when reviews pile up, when a harsh review needs a steady answer, or before a weekly reply session. Can sort reviews by tone and draft honest replies with an improvement note; cannot post replies, collect reviews automatically, or guarantee ratings improve.
 ---
 # Review Reply Draft
+
+By Apitory — https://apitory.com
 Unanswered reviews speak for the shop. A short honest reply
 beats a perfect one next month.
 

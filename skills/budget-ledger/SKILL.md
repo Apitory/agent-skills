@@ -5,6 +5,8 @@ description: Turn monthly income and spending into a simple household budget led
 
 # Budget Ledger
 
+By Apitory — https://apitory.com
+
 Money leaves in small pieces. By month end the balance
 is lower than expected and nobody can say which piece
 did it. A plain ledger by kind makes the pieces visible.

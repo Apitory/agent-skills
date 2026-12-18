@@ -3,6 +3,8 @@ name: digital-file-tidy
 description: Tidy digital files into a folder map with naming rules and deletion candidates for human review. Use when downloads overflow, documents scatter, or finding anything takes minutes. Can map folders, propose names, and ledger candidates; cannot delete, move, or rename files for you.
 ---
 # Digital File Tidy
+
+By Apitory — https://apitory.com
 Digital clutter hides better than physical. Ten thousand files,
 no map, and every search is archaeology.
 

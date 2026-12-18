@@ -3,6 +3,8 @@ name: dock-wait-report
 description: Record waiting time at delivery docks and turn scattered notes into a clear report of where hours go. Use when drivers wait at warehouses, when detention charges are disputed, or when a route keeps running late. Can ledger arrival, loading, and departure times per stop and total the waits; cannot track vehicles, prove fault, or file claims for you.
 ---
 # Dock Wait Report
+
+By Apitory — https://apitory.com
 Waiting time disappears unless someone writes it down. A simple log
 turns complaints into numbers a manager can act on.
 

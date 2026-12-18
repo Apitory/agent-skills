@@ -3,6 +3,8 @@ name: book-club-ledger
 description: Run a book club ledger of picks, hosts, dates, and who actually finished. Use when a club starts, picks repeat, or meetings drift. Can ledger titles, hosts, attendance, and discussion notes; cannot choose books for the group, message members, or judge taste.
 ---
 # Book Club Ledger
+
+By Apitory — https://apitory.com
 Book clubs die of logistics, not literature. Whose pick,
 whose house, who finished, nobody remembers by month three.
 

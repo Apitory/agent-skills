@@ -5,6 +5,8 @@ description: Ledger every repeating subscription with its price, renewal date, a
 
 # Subscription Audit Ledger
 
+By Apitory — https://apitory.com
+
 Subscriptions are small and quiet. Each one feels cheap,
 so nobody re-checks them, and the pile grows while half
 of it sits unused. One ledger makes the whole pile visible.

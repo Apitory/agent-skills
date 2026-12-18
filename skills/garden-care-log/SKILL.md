@@ -3,6 +3,8 @@ name: garden-care-log
 description: Keep a garden log of sowing, watering, feeding, pests seen, and harvests so each season teaches the next. Use when plants fail without a known reason, beds multiply, or last year is a blur. Can ledger beds and dates, flag overdue care, and compare seasons; cannot diagnose plant disease or recommend pesticides.
 ---
 # Garden Care Log
+
+By Apitory — https://apitory.com
 Gardens fail quietly. A sowing date forgotten, a dry week unnoticed,
 and the lesson is lost with the crop.
 

@@ -3,6 +3,8 @@ name: language-roleplay
 description: Practice a foreign language through short roleplay scenes with gentle correction and a phrase list you keep. Use when travel approaches, a meeting will switch languages, or study feels like homework. Can play the shopkeeper, officer, or colleague, correct kindly, and collect useful phrases; cannot judge pronunciation from text, certify fluency, or replace a teacher.
 ---
 # Language Roleplay
+
+By Apitory — https://apitory.com
 Languages are learned by surviving small scenes. Roleplay makes the
 first attempt happen at home, where it is cheap.
 

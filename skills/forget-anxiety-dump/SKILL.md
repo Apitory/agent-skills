@@ -5,6 +5,8 @@ description: Empty the vague feeling that you forgot something into a sorted lis
 
 # Forget Anxiety Dump
 
+By Apitory — https://apitory.com
+
 Something important feels forgotten, but what?
 The anxiety is real even when the list is empty.
 Sorting the fragments is what quiets it.

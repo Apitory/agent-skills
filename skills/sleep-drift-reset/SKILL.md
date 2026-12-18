@@ -3,6 +3,8 @@ name: sleep-drift-reset
 description: Ease a drifted sleep schedule back over a few days with a small step-by-step reset plan. Use when weekends push bedtime late, when Monday mornings feel brutal, or when wake times keep sliding. Can build a gradual shift schedule from your recent sleep notes; cannot diagnose sleep disorders, treat insomnia, or replace medical advice.
 ---
 # Sleep Drift Reset
+
+By Apitory — https://apitory.com
 One late weekend can move the whole week. The fix is small
 steps back, not one heroic early night.
 

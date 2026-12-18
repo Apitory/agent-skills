@@ -3,6 +3,8 @@ name: print-spec-checklist
 description: Check a print job specification before it goes to the printer so size, bleed, color, and paper mistakes surface early. Use when sending a flyer, card, or booklet to print, or when a printer asks questions you cannot answer. Can ledger the spec, flag missing or risky items, and draft questions for the printer; cannot proof the artwork, guarantee print quality, or replace the printer's own preflight.
 ---
 # Print Spec Checklist
+
+By Apitory — https://apitory.com
 Print mistakes are cheap on screen and expensive on paper. A spec
 checklist catches them while they are still free to fix.
 

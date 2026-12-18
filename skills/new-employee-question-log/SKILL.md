@@ -3,6 +3,8 @@ name: new-employee-question-log
 description: Log a new employee questions, answers, and who to ask, so the same question is not asked three times. Use in the first months of a job, after onboarding, or when everything is unwritten rules. Can ledger questions, answers, and owners; cannot judge performance, message coworkers, or replace asking a human.
 ---
 # New Employee Question Log
+
+By Apitory — https://apitory.com
 New jobs run on unwritten rules. The fear is not the work,
 it is asking the same small question for the third time.
 

@@ -3,6 +3,8 @@ name: student-deadline-ledger
 description: Ledger student assignment deadlines across classes so nothing is discovered the night before. Use when deadlines pile up, a term starts, or grades slip from late work. Can ledger subjects, due dates, weight, and state; cannot do the homework, submit anything, or promise grades.
 ---
 # Student Deadline Ledger
+
+By Apitory — https://apitory.com
 Students rarely fail from difficulty. They fail from a deadline
 found at midnight, in a subject they forgot existed.
 

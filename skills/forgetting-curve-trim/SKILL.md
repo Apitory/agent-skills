@@ -3,6 +3,8 @@ name: forgetting-curve-trim
 description: Trim an overloaded review list into drop, review once, and keep piles so studying restarts. Use when flashcards number in the hundreds, when review feels like debt, or when you avoid opening the app. Can sort material by usefulness and recency into a small daily set; cannot measure memory, predict retention rates, or guarantee exam results.
 ---
 # Forgetting Curve Trim
+
+By Apitory — https://apitory.com
 A review list that only grows becomes a guilt list. Smaller
 and finished beats complete and avoided.
 

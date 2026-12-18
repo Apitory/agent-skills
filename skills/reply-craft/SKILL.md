@@ -5,6 +5,8 @@ description: Draft a careful reply when the relationship matters and the wording
 
 # Reply Craft
 
+By Apitory — https://apitory.com
+
 Some replies take an hour because one wrong
 phrase costs more than the answer is worth.
 Drafting with options beats staring at the box.

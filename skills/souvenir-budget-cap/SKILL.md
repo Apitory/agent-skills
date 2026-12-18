@@ -3,6 +3,8 @@ name: souvenir-budget-cap
 description: Set a per-day souvenir ceiling from remaining budget and days so trip spending stays fun, not regretted. Use mid-trip when prices feel small, when gifts for everyone loom, or before a market day. Can split the remaining budget into daily caps and a priority list; cannot check card balances, exchange rates live, or stop you buying.
 ---
 # Souvenir Budget Cap
+
+By Apitory — https://apitory.com
 Holiday money feels like play money until the statement
 arrives. A daily cap keeps the fun and skips the shock.
 

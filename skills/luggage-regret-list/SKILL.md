@@ -3,6 +3,8 @@ name: luggage-regret-list
 description: Cut just-in-case items from a packing list by matching clothes and gear to weather and plans. Use when the bag keeps growing, when past trips came home with unworn items, or when weight limits loom. Can sort items into keep, cut, and buy-there piles with reasons; cannot weigh your bag, know airline rules by heart, or guarantee comfort.
 ---
 # Luggage Regret List
+
+By Apitory — https://apitory.com
 Every just-in-case item is a small tax paid at every
 staircase. Most come home untouched.
 

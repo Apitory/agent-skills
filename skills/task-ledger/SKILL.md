@@ -5,6 +5,8 @@ description: Turn a messy task list into a simple ledger sorted by deadline, who
 
 # Task Ledger
 
+By Apitory — https://apitory.com
+
 A task list hides its real shape. Most tasks are not late;
 they are waiting on someone, and nobody wrote down who.
 

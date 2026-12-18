@@ -3,6 +3,8 @@ name: tax-doc-organize
 description: Organize tax documents into a checklist by category so filing starts from a folder, not a hunt. Use when filing season approaches, income comes from several places, or last year was chaos. Can list expected documents, mark arrivals, and flag gaps with who to ask; cannot file taxes, judge deductions, or replace an accountant.
 ---
 # Tax Doc Organize
+
+By Apitory — https://apitory.com
 Tax season pain is rarely the form. It is the missing paper, found
 three days after the deadline.
 

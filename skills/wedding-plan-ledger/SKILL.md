@@ -3,6 +3,8 @@ name: wedding-plan-ledger
 description: Keep wedding preparation in one ledger of vendors, payments, deadlines, and decisions so nothing slips in the final month. Use when the date is set, quotes and contracts pile up, or family requests compete with the budget. Can ledger bookings, deposits, remaining balances, and open decisions by deadline; cannot book venues, pay vendors, or settle family disagreements.
 ---
 # Wedding Plan Ledger
+
+By Apitory — https://apitory.com
 Wedding prep fails quietly. A deposit date, a final headcount, a
 fitting, each small, all landing in the same month.
 

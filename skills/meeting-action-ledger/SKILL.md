@@ -5,6 +5,8 @@ description: Turn meeting notes into a simple list of what was decided, who does
 
 # Meeting Action Ledger
 
+By Apitory — https://apitory.com
+
 Meetings fail quietly. Everyone leaves with a different
 memory of what was decided, and the open questions get
 treated as if they were settled.

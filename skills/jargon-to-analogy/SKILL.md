@@ -3,6 +3,8 @@ name: jargon-to-analogy
 description: Turn dense technical passages into everyday analogies plus check questions so reading keeps moving. Use when a textbook stalls, when terms pile up, or when you can repeat words without picturing them. Can restate a passage as a familiar scene and test understanding; cannot guarantee the source is right, certify exam readiness, or replace the original text.
 ---
 # Jargon to Analogy
+
+By Apitory — https://apitory.com
 Abstract words slide off. A kitchen, a road, or a queue
 usually sticks.
 

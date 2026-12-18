@@ -3,6 +3,8 @@ name: desk-stiffness-cue
 description: Plan short movement breaks into long desk work so stiffness does not build up unnoticed. Use when hours pass in one posture, when shoulders and back feel locked, or when breaks keep getting skipped. Can fit gentle break cues and simple stretches around your work blocks; cannot diagnose pain, judge posture problems, or replace medical or physiotherapy advice.
 ---
 # Desk Stiffness Cue
+
+By Apitory — https://apitory.com
 Deep focus is good. Sitting frozen for four hours is the
 price nobody meant to pay.
 

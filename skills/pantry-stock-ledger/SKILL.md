@@ -5,6 +5,8 @@ description: Turn kitchen shelves into a simple stock ledger of what you have, w
 
 # Pantry Stock Ledger
 
+By Apitory — https://apitory.com
+
 Shelves hide doubles. A third bottle of soy sauce comes
 home while the milk runs out, and something at the back
 expired months ago. A plain stock list fixes all three.

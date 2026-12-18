@@ -3,6 +3,8 @@ name: bakery-waste-ledger
 description: Ledger a bakery's unsold and wasted items by product and day so bake quantities match real demand. Use when closing the shop, planning tomorrow's bake, or wondering why waste keeps growing. Can count waste by item, weekday, and weather note; cannot order ingredients, set prices, or guarantee sales.
 ---
 # Bakery Waste Ledger
+
+By Apitory — https://apitory.com
 Bread baked for nobody is money in the bin. The waste is
 visible every night, but nobody writes it down, so tomorrow
 repeats today.

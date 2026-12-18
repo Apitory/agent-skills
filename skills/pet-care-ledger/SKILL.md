@@ -5,6 +5,8 @@ description: Keep a simple ledger of a pet's vet visits, vaccinations, food, and
 
 # Pet Care Ledger
 
+By Apitory — https://apitory.com
+
 A pet cannot say what changed or when. The vet asks,
 and memory blurs. A plain dated ledger answers with
 facts instead of guesses.

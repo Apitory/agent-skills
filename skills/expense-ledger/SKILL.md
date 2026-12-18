@@ -5,6 +5,8 @@ description: Turn a pile of expenses into a simple list sorted by kind, with dup
 
 # Expense Ledger
 
+By Apitory — https://apitory.com
+
 Expenses pile up quietly. The same receipt gets entered
 twice, one has no proof, and nobody notices until the
 report is due. A plain list makes all three visible.

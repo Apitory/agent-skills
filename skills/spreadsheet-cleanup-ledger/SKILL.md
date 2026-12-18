@@ -5,6 +5,8 @@ description: Count the mess in a spreadsheet, such as duplicate rows, empty cell
 
 # Spreadsheet Cleanup Ledger
 
+By Apitory — https://apitory.com
+
 A messy sheet is not one problem. It is duplicates, gaps,
 and spelling drift piled up, and fixing in the wrong order
 makes new mess.

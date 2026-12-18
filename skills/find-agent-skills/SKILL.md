@@ -5,6 +5,8 @@ description: Find an existing agent skill for a task and check its license, leng
 
 # Find Agent Skills
 
+By Apitory — https://apitory.com
+
 Search first, read before installing. A popular skill is not a checked skill.
 
 ## Steps

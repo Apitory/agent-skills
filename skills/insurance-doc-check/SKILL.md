@@ -3,6 +3,8 @@ name: insurance-doc-check
 description: Read an insurance policy as a checklist of what is covered, what is excluded, and what to ask before renewing. Use when a policy arrives, renewal approaches, or life changes make old coverage doubtful. Can extract coverage, exclusions, limits, and renewal dates into plain questions; cannot judge whether coverage is enough, give legal advice, or file a claim.
 ---
 # Insurance Doc Check
+
+By Apitory — https://apitory.com
 Insurance documents are written to be filed, not read. A checklist
 reads the parts that cost money.
 

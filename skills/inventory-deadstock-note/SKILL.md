@@ -5,6 +5,8 @@ description: Spot dead stock before it eats the shelf, listing items by days uns
 
 # Inventory Deadstock Note
 
+By Apitory — https://apitory.com
+
 Shelves can look full while cash sits still. A deadstock
 note names what has not moved, what it cost, and what
 happens next.

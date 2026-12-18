@@ -3,6 +3,8 @@ name: weekend-errand-route
 description: Order weekend errands into one route that respects opening hours, perishables, and your energy. Use when errands sprawl across both days and still do not finish. Can sequence stops, batch nearby ones, and protect one unplanned block; cannot book, buy, or check live traffic for you.
 ---
 # Weekend Errand Route
+
+By Apitory — https://apitory.com
 Errands feel endless when each is its own trip. One route turns them
 into a single outing.
 

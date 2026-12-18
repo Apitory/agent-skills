@@ -5,6 +5,8 @@ description: Turn a pile of invoices into a simple list sorted by due date, amou
 
 # Invoice Ledger
 
+By Apitory — https://apitory.com
+
 Invoices hide in piles. The late ones are rarely the
 biggest; they are the ones nobody wrote down with a date.
 

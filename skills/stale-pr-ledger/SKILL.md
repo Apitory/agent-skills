@@ -5,6 +5,8 @@ description: List pull requests stuck waiting for review, who they are waiting o
 
 # Stale PR Ledger
 
+By Apitory — https://apitory.com
+
 Name the wait, not the blame.
 
 ## Steps

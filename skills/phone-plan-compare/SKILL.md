@@ -3,6 +3,8 @@ name: phone-plan-compare
 description: Compare mobile phone plans against your real data, call, and travel pattern. Use when a contract ends, data runs out monthly, or a cheaper plan is advertised. Can ledger usage, fees, and coverage notes and model total cost; cannot state current prices as verified, check coverage live, or switch your contract.
 ---
 # Phone Plan Compare
+
+By Apitory — https://apitory.com
 Unlimited everything sounds safe until the bill. Most people
 pay for data they never touch, or starve on a plan too small.
 

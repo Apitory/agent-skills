@@ -3,6 +3,8 @@ name: driving-trip-check
 description: Prepare a driving trip checklist of documents, vehicle basics, route stops, and rest rhythm. Use before a long drive, a rental pickup, or a trip with passengers and luggage. Can ledger checks, plan rest stops, and flag missing documents; cannot judge whether a vehicle is safe to drive or replace a mechanic.
 ---
 # Driving Trip Check
+
+By Apitory — https://apitory.com
 Long drives punish small omissions. A missing document, no rest
 plan, and fatigue arrives before the destination.
 

@@ -3,6 +3,8 @@ name: apology-overkill-fix
 description: Trim over-apologizing messages into a clear share of facts and next steps. Use when a message says sorry five times, when apologies make the other person uncomfortable, or before sending a delicate note. Can rewrite with one plain apology, the facts, and the next action; cannot guarantee forgiveness or repair a relationship by wording alone.
 ---
 # Apology Overkill Fix
+
+By Apitory — https://apitory.com
 Too much sorry buries the point. One plain apology, the
 facts, and the next step land better.
 

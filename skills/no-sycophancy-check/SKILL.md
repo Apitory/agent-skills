@@ -5,6 +5,8 @@ description: Check an AI answer for flattery and agreement-without-evidence, and
 
 # No Sycophancy Check
 
+By Apitory — https://apitory.com
+
 An AI that agrees with everything feels good and
 helps little. This skill audits the answer, not
 the plan and not the tone.

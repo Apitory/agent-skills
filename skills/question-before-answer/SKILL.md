@@ -3,6 +3,8 @@ name: question-before-answer
 description: Sharpen a vague research question into the real question plus three premises to check before searching. Use when research wanders, when answers pile up but nothing decides, or before a big search session. Can split the question and rank what to verify first; cannot guarantee complete search results or read every primary source for you.
 ---
 # Question Before Answer
+
+By Apitory — https://apitory.com
 Most research fails before the search starts, at a fuzzy
 question. Ten minutes of sharpening saves hours of reading.
 

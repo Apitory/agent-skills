@@ -3,6 +3,8 @@ name: status-to-decision
 description: Turn a long status update into the decision it actually needs, with options, impact, and a deadline. Use when reports get read but nothing gets decided, when a project stalls waiting for approval, or before a meeting that must end with a choice. Can extract decisions needed, frame options, and name the cost of waiting; cannot decide for the group or chase approvers.
 ---
 # Status To Decision
+
+By Apitory — https://apitory.com
 Status reports inform. Decisions move. Most stalled projects are waiting
 on a question nobody framed.
 

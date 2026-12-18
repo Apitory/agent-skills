@@ -5,6 +5,8 @@ description: Check a list of appointments for overlaps, tight travel gaps, and m
 
 # Calendar Conflict Check
 
+By Apitory — https://apitory.com
+
 Busy weeks break at the seams. Two events overlap, a trip
 takes longer than the gap, or a meeting needs papers nobody
 prepared. Each one is easy to see once written down.

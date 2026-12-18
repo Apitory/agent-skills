@@ -3,6 +3,8 @@ name: moving-out-clean-check
 description: Check a rental room by zone before move-out so cleaning and condition notes are ready for the handover. Use when a lease is ending, a deposit return is coming, or the landlord inspection is near. Can ledger zones, condition notes, and photo points to record; cannot give legal advice, judge deposit deductions, or clean for you.
 ---
 # Moving-Out Clean Check
+
+By Apitory — https://apitory.com
 Move-out day mixes cleaning, packing, and inspection into one
 panicked hour. The deposit argument starts with no records.
 

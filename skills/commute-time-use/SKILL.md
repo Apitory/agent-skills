@@ -3,6 +3,8 @@ name: commute-time-use
 description: Turn commute minutes into small, finishable tasks matched to sitting, standing, or walking. Use when the commute feels wasted, when phone scrolling eats the ride, or when learning keeps slipping. Can build a weekly menu of tiny tasks by posture and length; cannot make the commute shorter or replace rest you actually need.
 ---
 # Commute Time Use
+
+By Apitory — https://apitory.com
 Forty minutes twice a day is a book a month, or nothing.
 The trick is tasks small enough to finish between stops.
 

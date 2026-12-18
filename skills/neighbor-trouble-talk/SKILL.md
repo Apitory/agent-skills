@@ -3,6 +3,8 @@ name: neighbor-trouble-talk
 description: Prepare calm words for a neighbor issue before it becomes a feud. Use when noise, parking, or shared spaces grate, when a note must be written, or before a building meeting. Can organize facts, impact, and a specific request into a polite draft; cannot judge legal rights, predict reactions, or mediate the dispute for you.
 ---
 # Neighbor Trouble Talk
+
+By Apitory — https://apitory.com
 Most neighbor trouble is small facts plus big feelings.
 Separate them before you speak.
 

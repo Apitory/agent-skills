@@ -5,6 +5,8 @@ description: Stress-test a plan by asking one hard question at a time and ledger
 
 # Grill the Plan
 
+By Apitory — https://apitory.com
+
 One question at a time. A plan that survives questions earns trust;
 a plan that dodges them shows where it is thin.
 

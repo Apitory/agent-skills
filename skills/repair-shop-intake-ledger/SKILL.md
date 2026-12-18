@@ -3,6 +3,8 @@ name: repair-shop-intake-ledger
 description: Ledger a repair shop's intake items, fault notes, quote state, and pickup promises so nothing sits forgotten on the shelf. Use when accepting repairs, chasing parts, or checking what is overdue. Can list jobs by state, age, and promise date; cannot diagnose faults, quote prices, or promise a finish date.
 ---
 # Repair Shop Intake Ledger
+
+By Apitory — https://apitory.com
 Repair shelves fill with other people's property and
 vague promises. The oldest item is always the angriest
 customer.

@@ -3,6 +3,8 @@ name: year-end-doc-tracker
 description: Track year-end documents as they arrive so filing season is a folder, not a scavenger hunt. Use when statements, receipts, and certificates land in different places all winter. Can list expected documents, mark arrivals, and flag what is still missing; cannot file taxes, judge deductions, or replace an accountant.
 ---
 # Year-End Doc Tracker
+
+By Apitory — https://apitory.com
 Year-end paper hurts because it arrives over months and is needed all at
 once. A tracker meets it at the door.
 

@@ -5,6 +5,8 @@ description: Audit a system for single points of failure and missing recovery st
 
 # Reliability Audit Ledger
 
+By Apitory — https://apitory.com
+
 Not "is it reliable" — "what dies with what, and has recovery
 ever been rehearsed". Counted, not vibes.
 

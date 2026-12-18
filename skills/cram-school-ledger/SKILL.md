@@ -3,6 +3,8 @@ name: cram-school-ledger
 description: Ledger cram school homework, class days, and pickup times so evenings stop colliding. Use when a child starts cram school, homework slips, or pickups get missed. Can ledger classes, homework state, and pickup duty; cannot do the homework, message teachers, or judge the child.
 ---
 # Cram School Ledger
+
+By Apitory — https://apitory.com
 Cram school adds a second school day. Homework, class times,
 and pickups collide unless someone writes them down.
 

@@ -5,6 +5,8 @@ description: Keep a ledger of small promises, who they were made to, and when th
 
 # Promise Keeper Ledger
 
+By Apitory — https://apitory.com
+
 Big commitments get calendars. Small promises,
 the casual ones, get forgotten, and they are the
 ones people judge you by.

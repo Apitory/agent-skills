@@ -3,6 +3,8 @@ name: perfectionism-stop-line
 description: Draw the stop line before polishing starts, naming what good enough means for this piece of work. Use when a task keeps getting one more pass and never ships. Can set a finish test, a time cap, and a parking list for later improvements; cannot guarantee the result or decide quality for you.
 ---
 # Perfectionism Stop Line
+
+By Apitory — https://apitory.com
 Perfectionism rarely says stop. A stop line says it in advance, while
 you are still calm.
 

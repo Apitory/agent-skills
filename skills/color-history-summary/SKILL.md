@@ -5,6 +5,8 @@ description: Summarize a salon client's color history into formulas, dates, reac
 
 # Color History Summary
 
+By Apitory — https://apitory.com
+
 The last formula lives in someone's memory or a lost card.
 A short summary puts dates, formulas, and reactions in one
 place.

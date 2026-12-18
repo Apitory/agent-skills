@@ -5,6 +5,8 @@ description: Read a contract before signing and ledger the clauses that cost mon
 
 # Contract Reading Check
 
+By Apitory — https://apitory.com
+
 Contracts are long on purpose. The fee, the lock-in,
 and the cancellation deadline hide in plain sight.
 A clause ledger puts those three on one page.

@@ -229,6 +229,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [warehouse-pick-check](skills/warehouse-pick-check/SKILL.md) | Releasing pick waves; wrong-shipment checks | Pick lines, locations, error records | Pick ledger with gap and error-kind counts | Certify orders or direct equipment |
 | [construction-daily-report](skills/construction-daily-report/SKILL.md) | Day end; progress meetings; delay explanations | Work notes, deliveries, crew counts | Daily report draft with named delays | Judge safety or certify progress |
 
+| [senior-scam-check](skills/senior-scam-check/SKILL.md) | Parent mentions urgent money request or strange contract | What was asked, by whom kind, by when | Check sheet with red flags and official routes | Declare scam or safe with certainty |
+| [scam-call-check](skills/scam-call-check/SKILL.md) | After a call demanding payment or codes | What the caller claimed and asked | Check sheet with flags and safe callback steps | Trace callers or recover money |
+| [child-pickup-backup](skills/child-pickup-backup/SKILL.md) | Setting up pickup; before busy seasons | Pickup days, places, candidate backups | Backup plan with contact order and checklist | Authorize pickup or contact anyone |
+| [daycare-sick-handover](skills/daycare-sick-handover/SKILL.md) | Fever mornings; splitting care days | Symptoms, times, work schedules | Handover sheet with message and care split | Diagnose or judge attendance fitness |
+| [expense-claim-check](skills/expense-claim-check/SKILL.md) | Month end; after trips; claim sent back | Claim lines and receipts | Check ledger with mismatch and rule flags | Approve claims or interpret tax law |
+| [boss-feedback-decode](skills/boss-feedback-decode/SKILL.md) | After reviews or returned drafts | Feedback text and work outline | Decode sheet with changes and questions | Read minds or judge fairness |
+| [oshikatsu-budget-ledger](skills/oshikatsu-budget-ledger/SKILL.md) | Release clusters; before tours; bill shock | Fan purchases by kind and event | Budget ledger with cap flags and priorities | Buy anything or guarantee tickets |
+| [mountain-plan-sheet](skills/mountain-plan-sheet/SKILL.md) | Before hikes; changeable weather; beginners | Route, group, season | Plan sheet with timing, gear, turnaround rules | Judge safety or forecast weather |
+| [camp-gear-check](skills/camp-gear-check/SKILL.md) | Before trips; after lending; filling gaps | Gear list, trip kind, season, group | Gear check with gap, duplicate, condition flags | Guarantee comfort or judge safety |
+| [care-sibling-split](skills/care-sibling-split/SKILL.md) | Care beginning; after hospital stays | Duties, sibling capacities, costs | Split ledger with owners, backups, review date | Judge fairness or give medical advice |
+| [photo-loss-check](skills/photo-loss-check/SKILL.md) | Before phone replacement; after scares | Photo sets by place | Loss check with copy counts and rescue order | Recover deleted photos or delete anything |
+| [legal-deadline-index](skills/legal-deadline-index/SKILL.md) | Papers piling up; renewals; official notices | Documents with dates and kinds | Deadline index with warning windows | Give legal advice or interpret clauses |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -411,10 +424,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [warehouse-pick-check](skills/warehouse-pick-check/SKILL.md) | Wrong items keep shipping from one aisle. | "Here are mispick records by location and kind. Ledger the pattern." |
 | [construction-daily-report](skills/construction-daily-report/SKILL.md) | A delay dispute needs last Tuesday's facts. | "Here are the daily notes for that week. Ledger work, deliveries, and delays by day." |
 
+| [senior-scam-check](skills/senior-scam-check/SKILL.md) | Dad got a call about an urgent payment and will not say more. | "Here is what he told me. Check it against scam patterns and draft what to ask him." |
+| [scam-call-check](skills/scam-call-check/SKILL.md) | A bank call asked for a code and I almost gave it. | "Here is what the caller claimed and asked. Check the flags and draft safe next steps." |
+| [child-pickup-backup](skills/child-pickup-backup/SKILL.md) | Overtime ran late and pickup became a panic. | "Here are our pickup days and nearby family. Draft a backup plan in contact order." |
+| [daycare-sick-handover](skills/daycare-sick-handover/SKILL.md) | Fever at 6am and both parents have meetings. | "Here are symptoms, times, and our schedules. Draft the absence message and care split." |
+| [expense-claim-check](skills/expense-claim-check/SKILL.md) | My claim was sent back twice for small errors. | "Here are claim lines and receipts. Match them and flag every mismatch." |
+| [boss-feedback-decode](skills/boss-feedback-decode/SKILL.md) | My boss said the report lacks impact, again. | "Here is the feedback and the report outline. Decode it into concrete changes and questions." |
+| [oshikatsu-budget-ledger](skills/oshikatsu-budget-ledger/SKILL.md) | Release month emptied my account again. | "Here are this month's fan purchases. Ledger them by kind against my cap." |
+| [mountain-plan-sheet](skills/mountain-plan-sheet/SKILL.md) | First hike with beginners this weekend. | "Here is the route and group experience. Draft the plan sheet with turnaround rules." |
+| [camp-gear-check](skills/camp-gear-check/SKILL.md) | Last trip we forgot the stove fuel and lights. | "Here is our gear list and trip kind. Check it by function and flag gaps." |
+| [care-sibling-split](skills/care-sibling-split/SKILL.md) | I do everything for Mom and my brother just visits. | "Here are the weekly duties and our situations. Ledger the load and draft a split." |
+| [photo-loss-check](skills/photo-loss-check/SKILL.md) | My phone is dying and ten years of photos are on it. | "Here is where my photos live. Check copy counts and draft the rescue order." |
+| [legal-deadline-index](skills/legal-deadline-index/SKILL.md) | Contracts and notices are piling up unread. | "Here are the documents with dates. Index every deadline by date and kind." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-184 skills as one plugin:
+196 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

@@ -3,6 +3,8 @@ name: repair-estimate-explain
 description: Read a repair estimate line by line, separating parts, labor, and vague charges before you approve anything. Use when a quote feels high and you cannot tell why. Can explain terms in plain words, flag unclear lines, and draft questions for the shop; cannot judge the right price, diagnose the fault, or negotiate for you.
 ---
 # Repair Estimate Explain
+
+By Apitory — https://apitory.com
 An estimate you cannot read is a price you cannot judge. Plain words
 come before approval.
 

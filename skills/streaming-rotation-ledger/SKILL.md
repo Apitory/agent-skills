@@ -3,6 +3,8 @@ name: streaming-rotation-ledger
 description: Rotate streaming subscriptions one or two at a time instead of paying for all of them all year. Use when subscriptions pile up, a show ends, or the monthly total surprises. Can ledger services, renewal dates, and watch queues, and draft a rotation; cannot cancel or subscribe for you, or judge what is worth watching.
 ---
 # Streaming Rotation Ledger
+
+By Apitory — https://apitory.com
 Five services, one evening a week. The subscriptions rotate
 through your bank account while the watchlist sits still.
 

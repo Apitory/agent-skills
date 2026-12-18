@@ -3,6 +3,8 @@ name: car-maintenance-ledger
 description: Ledger a car's inspections, oil, tires, and repairs by date and mileage so the next due date is never a surprise. Use when a warning light appears, a long trip approaches, or the service history lives in glove-box paper. Can total costs, flag overdue items, and prepare questions for the workshop; cannot diagnose faults, judge road safety, or replace a mechanic.
 ---
 # Car Maintenance Ledger
+
+By Apitory — https://apitory.com
 Cars rarely fail without warning. The warnings were just never written
 down in one place.
 

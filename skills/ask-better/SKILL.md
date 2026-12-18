@@ -5,6 +5,8 @@ description: Turn a vague request into a clear instruction by having the AI ask 
 
 # Ask Better
 
+By Apitory — https://apitory.com
+
 Most bad answers start as vague asks. The fix is
 not fancier wording. It is answering three plain
 questions before the AI starts.

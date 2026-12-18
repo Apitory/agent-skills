@@ -5,6 +5,8 @@ description: Turn a blank stare at an AI chat into a short list of things worth 
 
 # What to Ask AI
 
+By Apitory — https://apitory.com
+
 Many people open an AI, cannot think of a question,
 and close it. The problem is rarely the AI. It is
 that nobody inventoried what could be asked.

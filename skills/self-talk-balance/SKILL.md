@@ -3,6 +3,8 @@ name: self-talk-balance
 description: Separate facts from harsh self-talk and draft a fairer inner voice for the same situation. Use when self-criticism loops, after a mistake, or when motivation talk turns cruel. Can sort fact, interpretation, and a balanced reply; cannot treat depression, anxiety, or any mental health condition.
 ---
 # Self Talk Balance
+
+By Apitory — https://apitory.com
 The voice in your head would be fired as a coach. Same
 facts, fairer wording, and the work still gets done.
 

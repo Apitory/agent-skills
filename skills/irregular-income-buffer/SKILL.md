@@ -3,6 +3,8 @@ name: irregular-income-buffer
 description: Plan a cash buffer for irregular income so lean months stop threatening fixed costs. Use when freelance or seasonal income swings, when a good month tempts big spending, or when bills cluster badly. Can ledger past income, separate fixed costs, and size a buffer target from your numbers; cannot predict income, give tax advice, or guarantee the buffer is enough.
 ---
 # Irregular Income Buffer
+
+By Apitory — https://apitory.com
 Variable income is normal. Variable rent is not. A buffer turns swings
 into weather instead of emergencies.
 

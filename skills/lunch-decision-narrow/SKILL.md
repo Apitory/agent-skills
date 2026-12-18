@@ -3,6 +3,8 @@ name: lunch-decision-narrow
 description: Narrow lunch to two or three real options using time, budget, weather, and what you ate yesterday. Use when deciding lunch eats the break it was meant to refresh. Can rotate a short list, respect constraints, and remember repeats; cannot order food, pay, or judge what is healthy for you.
 ---
 # Lunch Decision Narrow
+
+By Apitory — https://apitory.com
 Lunch indecision is rarely about food. It is too many options at the
 hungriest moment.
 

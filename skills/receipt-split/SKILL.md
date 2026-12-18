@@ -5,6 +5,8 @@ description: Split a shared bill fairly from receipt items and who had what, wit
 
 # Receipt Split
 
+By Apitory — https://apitory.com
+
 Splitting a bill goes wrong in the rounding and
 the shared dishes, not the total. Itemizing once,
 openly, ends the argument before it starts.

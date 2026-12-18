@@ -3,6 +3,8 @@ name: club-activity-ledger
 description: Ledger a club or circle operations, money, gear, and decisions in one place. Use when a club grows, officers change, or nobody knows where things stand. Can ledger members by role, fees, equipment, and decisions; cannot collect money, message members, or replace the club rules.
 ---
 # Club Activity Ledger
+
+By Apitory — https://apitory.com
 Clubs run on memory until the officer changes. Then the
 gear list, the fee balance, and every decision walk away.
 

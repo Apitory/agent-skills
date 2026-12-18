@@ -3,6 +3,8 @@ name: month-end-receipt-bucket
 description: Sort a month of receipts into buckets so expenses, returns, and records stop being a shoebox problem. Use at month end, before an expense report, or when a receipt is needed and cannot be found. Can bucket receipts by kind and purpose, flag missing or duplicate ones, and list what to keep; cannot file taxes, claim expenses, or read receipts you do not provide.
 ---
 # Month-End Receipt Bucket
+
+By Apitory — https://apitory.com
 Receipts are only useful if you can find the right one later. Buckets
 beat a shoebox every month end.
 

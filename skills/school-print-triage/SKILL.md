@@ -5,6 +5,8 @@ description: Turn a pile of school and nursery handouts into one list of deadlin
 
 # School Print Triage
 
+By Apitory — https://apitory.com
+
 School prints arrive faster than anyone reads
 them. The deadline hides on page two. One sorted
 list beats a pile on the counter.

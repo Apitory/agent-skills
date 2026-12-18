@@ -3,6 +3,8 @@ name: cleaning-routine-ledger
 description: Keep a cleaning routine by zone and cycle so deep cleans stop depending on memory or guilt. Use when cleaning is all-or-nothing, guests trigger panic, or the same spots are always missed. Can ledger zones, cycles, and last-done dates, and draft a weekly rhythm; cannot clean for you or judge how clean is clean enough.
 ---
 # Cleaning Routine Ledger
+
+By Apitory — https://apitory.com
 Cleaning fails two ways. Everything at once before guests, or
 nothing until the bathroom embarrasses you.
 

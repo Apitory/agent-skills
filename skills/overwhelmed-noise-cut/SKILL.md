@@ -3,6 +3,8 @@ name: overwhelmed-noise-cut
 description: Cut a flood of tabs, messages, and half-read articles down to the few that matter this week. Use when everything feels urgent and nothing gets finished. Can sort by deadline, consequence, and effort, then park the rest with a review date; cannot read everything for you or decide what your life needs.
 ---
 # Overwhelmed Noise Cut
+
+By Apitory — https://apitory.com
 Overwhelm is rarely too much work. It is too many open loops pretending
 to be equal.
 

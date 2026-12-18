@@ -3,6 +3,8 @@ name: shop-open-prep
 description: Build an opening checklist for a small shop, ordered by deadline and dependency, with owners named. Use months before opening, when tasks multiply faster than decisions, or after signing a lease. Can sequence permits, fit-out, stock, hiring, and announcements from your notes; cannot file permits, sign contracts, or judge legal requirements for your area.
 ---
 # Shop Open Prep
+
+By Apitory — https://apitory.com
 Opening a shop is a hundred small deadlines wearing a
 trench coat. Ordered by date, it becomes a list again.
 

@@ -3,6 +3,8 @@ name: side-job-idea-filter
 description: Filter side-job ideas against your skills, hours, and employer rules to a shortlist worth testing. Use when ideas are many and time is small, when income feels fragile, or before spending on tools. Can rank ideas by fit and first small test; cannot guarantee income, find clients, or judge your employment contract for you.
 ---
 # Side Job Idea Filter
+
+By Apitory — https://apitory.com
 Side jobs fail from mismatch, not effort. Filter by
 hours and rules first, enthusiasm second.
 

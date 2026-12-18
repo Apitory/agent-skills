@@ -3,6 +3,8 @@ name: event-plan-simple
 description: Plan a reunion, family event, or small gathering with a simple run sheet. Use when you are suddenly the organizer, when headcount and budget feel fuzzy, or weeks before the date. Can build a checklist, timeline, and message drafts from your constraints; cannot book venues, collect money, or contact guests for you.
 ---
 # Event Plan Simple
+
+By Apitory — https://apitory.com
 Organizing feels huge until it is a list with dates. Most
 events need ten decisions, not a hundred.
 

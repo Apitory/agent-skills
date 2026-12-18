@@ -3,6 +3,8 @@ name: manual-first-aid
 description: Find the right page in a thick manual fast by describing the symptom and narrowing where to look. Use when an appliance misbehaves, when setup stalls, or when the manual is hundreds of pages. Can turn symptoms into search terms, section guesses, and a checking order; cannot diagnose faults, judge warranty coverage, or replace the manufacturer's instructions.
 ---
 # Manual First Aid
+
+By Apitory — https://apitory.com
 The answer is usually in the manual. The problem is the manual is four
 hundred pages and the machine is beeping now.
 

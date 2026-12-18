@@ -5,6 +5,8 @@ description: Turn research into a claim ledger where every claim carries its sou
 
 # Research Brief Ledger
 
+By Apitory — https://apitory.com
+
 A brief you cannot check is an opinion with headings. Every claim
 here carries where it came from, or it is marked unverified.
 

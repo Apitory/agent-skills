@@ -3,6 +3,8 @@ name: manager-feedback-prep
 description: Prepare manager feedback talks from dated notes so praise and corrections are specific, not vibes. Use before one-on-ones, reviews, or a hard conversation. Can ledger examples, dates, and agreed next steps; cannot rate performance, decide promotion or pay, or deliver the feedback.
 ---
 # Manager Feedback Prep
+
+By Apitory — https://apitory.com
 Feedback fails when it is a feeling. Specific dated examples
 are fairer to hear and easier to act on.
 

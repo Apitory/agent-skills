@@ -3,6 +3,8 @@ name: peak-hour-bottleneck
 description: Find where a shop queue actually stalls during busy hours from plain floor notes. Use when lunch rush feels chaotic, when lines form but nobody knows why, or before changing staff layout. Can map ordering, making, and paying steps and rank likely choke points; cannot read POS data, count customers, or guarantee shorter waits.
 ---
 # Peak Hour Bottleneck
+
+By Apitory — https://apitory.com
 A busy hour feels like one big jam. It is usually one small
 step that everything waits behind.
 

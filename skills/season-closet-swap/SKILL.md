@@ -3,6 +3,8 @@ name: season-closet-swap
 description: Plan a seasonal closet swap that ends with a list of what to store, repair, replace, or release. Use when the season turns and getting dressed takes too long. Can sort by wear, fit, and condition, and size the storage you actually have; cannot judge your style or throw anything away for you.
 ---
 # Season Closet Swap
+
+By Apitory — https://apitory.com
 A closet swap fails when it is only moving piles. It works when every
 item gets a decision.
 

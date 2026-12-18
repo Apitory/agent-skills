@@ -3,6 +3,8 @@ name: monthly-reflect
 description: Turn a month of scattered notes into a short reflection with wins, lessons, and one focus for next month. Use at month end, when time feels vanished, or before planning the next month. Can sort notes into themes and draft the reflection; cannot decide your life direction or manufacture motivation.
 ---
 # Monthly Reflect
+
+By Apitory — https://apitory.com
 Months feel empty until the notes are lined up. Usually
 more happened than memory admits, including the lessons.
 

@@ -3,6 +3,8 @@ name: book-summary-keep
 description: Keep what a book gave you in a short personal summary you will actually reread. Use when finished books fade in a week, when notes scatter, or before recommending a book. Can turn your notes into key ideas, one quote you noted, and what you will try; cannot reproduce the book text, summarize chapters you did not read, or replace reading it.
 ---
 # Book Summary Keep
+
+By Apitory — https://apitory.com
 A book you cannot recall changed little. Three honest lines
 you wrote beat thirty highlighted pages.
 

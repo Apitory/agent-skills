@@ -5,6 +5,8 @@ description: Keep a plain ledger of what your AI may do alone, what needs your c
 
 # Delegation Boundary Ledger
 
+By Apitory — https://apitory.com
+
 Delegating to AI fails in two directions. Too
 little and nothing gets done. Too much and it acts
 past what you meant. A written line prevents both.

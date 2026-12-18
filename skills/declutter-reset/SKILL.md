@@ -3,6 +3,8 @@ name: declutter-reset
 description: Clear clutter in small timed rounds sorted by keep, move, donate, and discard candidates. Use when a room overwhelms, guests are coming, or tidying always stalls halfway. Can sequence tiny zones, ledger decisions, and keep momentum visible; cannot decide what your things are worth or throw anything away for you.
 ---
 # Declutter Reset
+
+By Apitory — https://apitory.com
 Clutter wins by size. The whole room is too much, so nothing moves,
 and the pile becomes furniture.
 

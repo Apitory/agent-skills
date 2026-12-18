@@ -3,6 +3,8 @@ name: laundry-care-check
 description: Read laundry care symbols and garment labels into plain washing, drying, and ironing instructions. Use when a label is cryptic, a delicate item is new, or clothes keep shrinking or fading. Can translate symbols, sort a load by care needs, and flag risky mixes; cannot guarantee a garment survives or replace the label itself.
 ---
 # Laundry Care Check
+
+By Apitory — https://apitory.com
 Care labels speak in symbols. One wrong wash and the good shirt
 fits a child, or fades to grey.
 

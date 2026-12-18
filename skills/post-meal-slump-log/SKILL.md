@@ -3,6 +3,8 @@ name: post-meal-slump-log
 description: Log meals, sleep, and afternoon sleepiness side by side to spot patterns worth testing. Use when the post-lunch slump hits daily, when you blame food but suspect sleep, or before changing your routine. Can build a simple log and a short list of hypotheses to test; cannot diagnose blood sugar, sleep disorders, or any medical condition.
 ---
 # Post-Meal Slump Log
+
+By Apitory — https://apitory.com
 The 2 p.m. slump feels like a food problem until the log shows
 it follows short nights. Write it down before fixing it.
 

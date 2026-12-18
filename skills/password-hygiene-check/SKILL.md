@@ -3,6 +3,8 @@ name: password-hygiene-check
 description: Check password habits and account recovery readiness without ever writing a password down. Use when accounts multiply, a breach notice arrives, or a password manager is new. Can ledger accounts by kind, reuse risk, and two-factor status; cannot read, store, generate, or type passwords, or log in anywhere.
 ---
 # Password Hygiene Check
+
+By Apitory — https://apitory.com
 The risk is rarely one strong password. It is the same one
 everywhere, no two-factor, and recovery nobody tested.
 

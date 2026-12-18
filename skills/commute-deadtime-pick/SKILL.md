@@ -3,6 +3,8 @@ name: commute-deadtime-pick
 description: Pick a good use for commute time based on its length, mode, and your energy, without turning every ride into homework. Use when the commute feels wasted, when deciding what to learn on the train, or when scrolling leaves you drained. Can match activities to ride length and tiredness and keep a small rotation; cannot make the commute shorter or promise learning results.
 ---
 # Commute Deadtime Pick
+
+By Apitory — https://apitory.com
 Commute time is already spent. The only question is whether it leaves
 you rested, smarter, or just drained.
 

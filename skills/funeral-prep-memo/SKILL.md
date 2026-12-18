@@ -3,6 +3,8 @@ name: funeral-prep-memo
 description: Prepare a calm funeral memo of wishes, contacts, documents, and costs to discuss with family. Use when planning ahead, helping a parent record wishes, or after a loss when decisions pile up. Can organize wishes and questions and ledger costs; cannot give legal advice or replace a funeral director or lawyer.
 ---
 # Funeral Prep Memo
+
+By Apitory — https://apitory.com
 Funeral decisions arrive with grief attached. A memo written in
 calm times carries wishes into hard ones.
 

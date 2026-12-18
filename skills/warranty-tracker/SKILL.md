@@ -3,6 +3,8 @@ name: warranty-tracker
 description: Ledger warranties and return windows by purchase date so a breakdown meets a claim, not a shrug. Use when appliances pile up, a move or renovation adds gear, or something just broke. Can list expiry dates, flag windows closing soon, and prepare claim details; cannot file claims, judge coverage, or repair anything.
 ---
 # Warranty Tracker
+
+By Apitory — https://apitory.com
 Warranties expire silently and are needed loudly. A tracker reverses
 that order.
 

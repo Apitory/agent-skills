@@ -3,6 +3,8 @@ name: compliment-accept-short
 description: Accept a compliment in one short line without deflecting, over-explaining, or returning it in a panic. Use when praise makes you argue, joke it away, or list your flaws. Can offer a plain thank-you, a warm version, and a work version; cannot make praise feel true or judge whether it was sincere.
 ---
 # Compliment Accept Short
+
+By Apitory — https://apitory.com
 A compliment deflected is a small argument. A short acceptance lets both
 people move on.
 

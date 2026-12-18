@@ -3,6 +3,8 @@ name: internship-application-ledger
 description: Ledger internship applications, deadlines, and interview stages so none expire quietly. Use during application season, when replies scatter across inboxes. Can ledger companies, deadlines, and stages without personal details; cannot apply, write essays for you, or promise an offer.
 ---
 # Internship Application Ledger
+
+By Apitory — https://apitory.com
 Internship season is a deadline flood. The applications that
 fail quietly are the ones nobody tracked.
 

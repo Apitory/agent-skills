@@ -3,6 +3,8 @@ name: complaint-to-ticket
 description: Turn a complaint or frustration note into a clear improvement ticket. Use when grievances end as venting, when the same problem repeats, or before reporting an issue to a shop or team. Can structure what happened, conditions, and reproduction steps into a short ticket; cannot file it in their system, negotiate compensation, or guarantee a fix.
 ---
 # Complaint To Ticket
+
+By Apitory — https://apitory.com
 Venting changes nothing. A short ticket with facts gives
 someone a chance to fix it.
 

@@ -3,6 +3,8 @@ name: evening-cart-trim
 description: Trim an evening shopping cart before checkout so tired, hungry decisions do not become tomorrow's waste. Use when shopping after work, when the basket grows beyond the list, or when food keeps expiring unused. Can sort the cart into planned, useful, and impulse items and suggest what to put back; cannot shop for you, judge your diet, or guarantee savings.
 ---
 # Evening Cart Trim
+
+By Apitory — https://apitory.com
 Evening shopping is done by a tired person with a hungry brain. A two-
 minute trim before checkout saves money and fridge space.
 

@@ -3,6 +3,8 @@ name: thread-to-one-sheet
 description: Turn your own scattered past posts into one tidy theme sheet with duplicates removed. Use when your thinking is spread across months of posts, when writing a profile or article, or before a talk. Can cluster themes and keep your best wording; cannot fetch private posts, bypass platform rules, or recover deleted content.
 ---
 # Thread To One Sheet
+
+By Apitory — https://apitory.com
 You have already written the article, in fragments, over
 a year. Gather it before writing from zero again.
 

@@ -3,6 +3,8 @@ name: local-spot-find
 description: Narrow nearby cafes, parks, and shops from your stated preferences into a short list with visit notes. Use when search results overwhelm, when exploring your own neighborhood, or planning a small outing. Can rank candidates you paste by fit and build a walking order; cannot scrape review sites in bulk, guarantee opening hours, or book anything.
 ---
 # Local Spot Find
+
+By Apitory — https://apitory.com
 The best nearby place is usually already in the results,
 buried under forty similar ones. Narrow by fit, not fame.
 

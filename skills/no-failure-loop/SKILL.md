@@ -5,6 +5,8 @@ description: Stop an AI coding agent from retrying the same failing method. Use 
 
 # No Failure Loop
 
+By Apitory — https://apitory.com
+
 A small discipline skill: the same method gets two attempts, never three.
 
 ## When something fails

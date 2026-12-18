@@ -5,6 +5,8 @@ description: Keep a simple ledger of gifts given and received, occasions, and bu
 
 # Gift Planning Ledger
 
+By Apitory — https://apitory.com
+
 Gift season arrives and memory fails. What did we give
 last year, what did they give us, what is the budget.
 A plain ledger answers before the shopping starts.

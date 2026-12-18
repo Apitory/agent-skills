@@ -5,6 +5,8 @@ description: Pick the minimum three spots to reset on a tired night so tomorrow 
 
 # Night Reset Minimum
 
+By Apitory — https://apitory.com
+
 Tired nights offer two bad options. Clean
 everything and collapse, or clean nothing and
 pay tomorrow. There is a third, smaller one.

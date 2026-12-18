@@ -3,6 +3,8 @@ name: resume-story
 description: Turn work history into clear resume lines built only from what actually happened. Use when applying, updating a profile, or your experience reads smaller than it was. Can interview you for specifics, quantify honest results, and order lines by relevance; cannot invent experience, inflate titles, or guarantee interviews.
 ---
 # Resume Story
+
+By Apitory — https://apitory.com
 Most resumes undersell because memory keeps duties and drops results.
 The story is in the specifics.
 

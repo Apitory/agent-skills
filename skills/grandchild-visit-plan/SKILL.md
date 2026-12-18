@@ -3,6 +3,8 @@ name: grandchild-visit-plan
 description: Plan grandchild visits so time together is easy, safe, and not exhausting for anyone. Use before visits, holidays, or when grandchildren age into new interests. Can ledger interests, allergies noted by parents, and activity ideas; cannot judge parenting, message family, or replace parent rules.
 ---
 # Grandchild Visit Plan
+
+By Apitory — https://apitory.com
 Good grandchild time is planned lightly. Interests change
 yearly, energy is finite, and parent rules outrank ideas.
 

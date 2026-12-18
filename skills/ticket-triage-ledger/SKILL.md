@@ -5,6 +5,8 @@ description: Sort a pile of support messages into a simple list by urgency, wait
 
 # Ticket Triage Ledger
 
+By Apitory — https://apitory.com
+
 A support inbox is not one queue. Some people are blocked, some
 are waiting on you, and some only need one clear answer. Sort
 first, reply second.

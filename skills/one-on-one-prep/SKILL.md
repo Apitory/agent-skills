@@ -3,6 +3,8 @@ name: one-on-one-prep
 description: Prepare a one-on-one so the important topic gets said before the half hour evaporates. Use when meetings drift into status updates, a hard topic keeps postponing, or feedback is overdue. Can sort topics by importance, draft opening lines, and ledger agreements after; cannot read your manager's mind, negotiate for you, or guarantee outcomes.
 ---
 # One-on-One Prep
+
+By Apitory — https://apitory.com
 One-on-ones fail by politeness. Status fills the room, the real topic
 waits another two weeks.
 

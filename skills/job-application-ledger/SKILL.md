@@ -5,6 +5,8 @@ description: Turn scattered job applications into a simple ledger of where you a
 
 # Job Application Ledger
 
+By Apitory — https://apitory.com
+
 Applications scatter across sites and mail. One reply
 waits unread, one deadline passes, and nobody remembers
 which version of the resume went where. One ledger fixes it.

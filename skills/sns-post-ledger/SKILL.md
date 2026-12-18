@@ -5,6 +5,8 @@ description: Turn scattered social media ideas, drafts, and past posts into one 
 
 # SNS Post Ledger
 
+By Apitory — https://apitory.com
+
 Posting without a ledger means guessing every time. The
 ideas were there; they just never sat in one place with
 what happened after each post.

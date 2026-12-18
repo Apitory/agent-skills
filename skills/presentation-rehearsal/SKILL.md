@@ -3,6 +3,8 @@ name: presentation-rehearsal
 description: Rehearse a talk against hard questions and a clock so the first hostile audience is not the real one. Use when a presentation is scheduled, slides feel smooth, or Q and A is the scary part. Can time sections, ask likely questions, and ledger weak answers to fix; cannot judge delivery from text, guarantee applause, or present for you.
 ---
 # Presentation Rehearsal
+
+By Apitory — https://apitory.com
 Slides rehearse themselves. The presenter is the part that needs
 practice, especially the questions.
 

@@ -3,6 +3,8 @@ name: part-time-shift-swap
 description: Draft part-time shift swap requests and track who owes whom a shift. Use when a shift clashes with school, family, or another job. Can ledger shifts, swap candidates, and favors owed; cannot message coworkers, change the official roster, or guarantee approval.
 ---
 # Part-Time Shift Swap
+
+By Apitory — https://apitory.com
 Shift swaps run on favors and memory. Both fail exactly
 when an exam or family event makes the swap urgent.
 

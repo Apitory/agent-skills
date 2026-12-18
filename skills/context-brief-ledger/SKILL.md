@@ -5,6 +5,8 @@ description: Keep a one-page brief of your context, your work, products, tone, a
 
 # Context Brief Ledger
 
+By Apitory — https://apitory.com
+
 Explaining your company, your products, and your
 tone from zero, every chat, is a quiet tax. One
 kept page pays it once.

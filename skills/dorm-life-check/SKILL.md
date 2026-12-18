@@ -3,6 +3,8 @@ name: dorm-life-check
 description: Check dorm life basics so shared rooms, laundry, and quiet hours stop causing friction. Use when moving into a dorm, sharing a room, or complaints start. Can ledger shared items, chores, and agreements; cannot enforce rules, message roommates, or settle disputes.
 ---
 # Dorm Life Check
+
+By Apitory — https://apitory.com
 Dorm friction is rarely about character. It is laundry timing,
 shared shelves, and agreements nobody wrote down.
 

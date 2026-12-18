@@ -3,6 +3,8 @@ name: photo-organize-ledger
 description: Ledger a photo library by year, event, and duplicates so sorting happens in small safe batches. Use when thousands of photos sit unsorted, storage fills, or a specific memory cannot be found. Can map folders, flag duplicate candidates, and queue batches; cannot delete photos or judge which memories matter.
 ---
 # Photo Organize Ledger
+
+By Apitory — https://apitory.com
 Photo libraries grow by accident. Ten thousand images, no map,
 and the one you want is somewhere in the pile.
 

@@ -3,6 +3,8 @@ name: pet-salon-record
 description: Record a pet salon's grooming visits, coat notes, and handling cautions so each pet gets consistent care. Use at intake, before a groom, or when a regular returns after a long gap. Can list visits by pet kind, service, and caution notes; cannot diagnose skin or health problems, or guarantee behavior.
 ---
 # Pet Salon Record
+
+By Apitory — https://apitory.com
 Pets cannot report what happened last visit. The record
 is their voice, and a missing caution note is a bite
 waiting to happen.

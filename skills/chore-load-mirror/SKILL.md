@@ -5,6 +5,8 @@ description: Make invisible household work visible and draft a fairer split from
 
 # Chore Load Mirror
 
+By Apitory — https://apitory.com
+
 The heaviest housework is often the unnamed
 kind. Noticing, remembering, restocking, planning.
 What has no name gets no share.

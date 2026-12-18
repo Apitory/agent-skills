@@ -3,6 +3,8 @@ name: utility-bill-compare
 description: Compare electricity, gas, and water bills across plans using your own usage pattern. Use when a bill jumps, a contract renews, or a cheaper plan is advertised. Can ledger usage, unit prices, and fixed fees and model the same usage on each plan; cannot read meters, switch providers, or guarantee future prices.
 ---
 # Utility Bill Compare
+
+By Apitory — https://apitory.com
 The advertised plan is cheaper for someone. Whether it is
 cheaper for your usage pattern is a different question.
 

@@ -3,6 +3,8 @@ name: comparison-reality-check
 description: Put a comparison that stings next to the facts you actually know, separating their highlight from your whole picture. Use when someone else's progress makes your own work feel worthless. Can list knowns, unknowns, and your own last year of movement; cannot judge your worth or diagnose how you feel.
 ---
 # Comparison Reality Check
+
+By Apitory — https://apitory.com
 Comparison compares their edited version with your unedited one. A
 reality check puts both back on the same page.
 

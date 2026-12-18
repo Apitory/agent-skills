@@ -3,6 +3,8 @@ name: bookstore-recommend-ledger
 description: Ledger a bookstore's staff recommendations, shelf spots, and how each pick actually sold. Use when choosing face-out titles, rotating recommendation shelves, or writing staff cards. Can track picks by genre, spot, and sell-through; cannot order stock, set prices, or guarantee a title will sell.
 ---
 # Bookstore Recommend Ledger
+
+By Apitory — https://apitory.com
 Staff picks live in one person's head. When that person
 is off, the recommendation shelf goes stale and quiet.
 

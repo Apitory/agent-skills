@@ -3,6 +3,8 @@ name: recipe-scale-check
 description: Scale recipe quantities up or down with unit conversions and seasoning cautions. Use when cooking for more or fewer people, converting units, or adapting a pan size. Can multiply quantities, convert grams and cups, and flag what does not scale linearly; cannot guarantee the result tastes right or judge food safety.
 ---
 # Recipe Scale Check
+
+By Apitory — https://apitory.com
 Scaling a recipe is arithmetic with traps. Salt doubles badly,
 baking time does not double at all.
 

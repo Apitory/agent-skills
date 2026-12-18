@@ -3,6 +3,8 @@ name: fishing-trip-log
 description: Log fishing trips by place, conditions, tackle, and catch so patterns emerge across seasons. Use when trips blur together, a spot disappoints twice, or tackle choices feel like guessing. Can ledger trips and compare conditions; cannot state current fishing rules, seasons, or license requirements for your waters.
 ---
 # Fishing Trip Log
+
+By Apitory — https://apitory.com
 Fishing memory lies kindly. The big day grows, the blank days
 vanish, and the pattern never forms.
 

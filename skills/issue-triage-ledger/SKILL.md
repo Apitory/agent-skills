@@ -5,6 +5,8 @@ description: Turn a pile of open GitHub issues into a ledger of who each one wai
 
 # Issue Triage Ledger
 
+By Apitory — https://apitory.com
+
 Name the wait and the next move. An old issue is not always a stuck one.
 
 ## Steps

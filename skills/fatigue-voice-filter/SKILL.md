@@ -3,6 +3,8 @@ name: fatigue-voice-filter
 description: Soften messages written while tired so the intent survives the tone. Use when a late-night draft sounds cold, when replies keep coming out sharper than meant, or before sending after a long day. Can remove the thorns while keeping meaning and decisions intact; cannot detect your health, read your true feelings, or fix the underlying tiredness.
 ---
 # Fatigue Voice Filter
+
+By Apitory — https://apitory.com
 Tired writing sounds colder than you feel. Filter the tone,
 keep the meaning.
 

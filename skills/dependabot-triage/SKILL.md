@@ -5,6 +5,8 @@ description: Triage a pile of open Dependabot or Renovate PRs into a safe merge 
 
 # Dependabot Triage
 
+By Apitory — https://apitory.com
+
 Sort the pile. Merge nothing without the user's say-so.
 
 ## Steps

@@ -3,6 +3,8 @@ name: hospital-visit-prep
 description: Prepare hospital visits so symptoms, medicines, and questions are not forgotten in the room. Use before appointments, referrals, or when several doctors are involved. Can ledger symptoms with dates, medicine names, and questions; cannot diagnose, interpret results, or give medical advice.
 ---
 # Hospital Visit Prep
+
+By Apitory — https://apitory.com
 Appointments are short and memory is unreliable under stress.
 A one-page prep sheet beats a perfect memory.
 

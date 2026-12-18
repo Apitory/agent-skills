@@ -5,6 +5,8 @@ description: Check the live state of a web page read-only and leave evidence of 
 
 # Safe Browser Check
 
+By Apitory — https://apitory.com
+
 Look, record, report. Checking a page is not permission to act on it.
 
 ## Steps

@@ -3,6 +3,8 @@ name: morning-weather-outfit
 description: Choose the day's outfit from the weather you report and the day you actually have, so mornings stop being a guessing game. Use when the forecast swings, when dressing for a long day out, or when you keep arriving over or under dressed. Can match layers to temperature, rain, and schedule from your notes; cannot fetch live weather, see your closet, or guarantee comfort.
 ---
 # Morning Weather Outfit
+
+By Apitory — https://apitory.com
 Mornings are short and weather is moody. Deciding from facts you report
 beats standing in front of the closet.
 

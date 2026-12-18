@@ -3,6 +3,8 @@ name: plant-watering-ledger
 description: Ledger houseplants by light, watering rhythm, and last-watered dates so care survives busy weeks. Use when plants multiply, leaves yellow, or travel approaches. Can track rhythms per plant, flag overdue watering, and draft a sitter list; cannot diagnose plant disease or guarantee a plant recovers.
 ---
 # Plant Watering Ledger
+
+By Apitory — https://apitory.com
 Houseplants die of calendar, not malice. Each wants a different
 rhythm, and memory holds none of them.
 

@@ -3,6 +3,8 @@ name: health-check-note
 description: Organize health checkup results into a plain note of what changed, what to watch, and questions for your doctor. Use when results arrive full of numbers, when comparing years, or before a follow-up visit. Can sort values against the ranges printed on your report and draft questions; cannot diagnose, interpret beyond the printed ranges, or recommend treatment.
 ---
 # Health Check Note
+
+By Apitory — https://apitory.com
 A checkup sheet is data, not a verdict. Sorted calmly,
 it becomes good questions instead of quiet worry.
 

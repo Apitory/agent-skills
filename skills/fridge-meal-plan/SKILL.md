@@ -5,6 +5,8 @@ description: Plan meals from what is already in your fridge, using up the oldest
 
 # Fridge Meal Plan
 
+By Apitory — https://apitory.com
+
 A full fridge and no dinner idea is a special
 kind of stuck. The answer is usually already
 inside, oldest first.

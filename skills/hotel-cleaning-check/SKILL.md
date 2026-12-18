@@ -3,6 +3,8 @@ name: hotel-cleaning-check
 description: Check a hotel's room cleaning state, turn order, and missed spots so check-in never meets a half-ready room. Use when assigning floors, rushing early check-ins, or auditing room readiness. Can list rooms by state, priority, and missed-spot counts; cannot inspect rooms itself, judge staff, or promise a room is ready.
 ---
 # Hotel Cleaning Check
+
+By Apitory — https://apitory.com
 A guest finds the missed spot in ten seconds. Cleaning
 order and honest state tracking are what stand between
 the desk and that moment.

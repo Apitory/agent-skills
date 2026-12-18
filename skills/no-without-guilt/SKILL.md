@@ -5,6 +5,8 @@ description: Draft a clear, kind refusal that protects your time without burning
 
 # No Without Guilt
 
+By Apitory — https://apitory.com
+
 A vague yes feels kind for a minute and costs
 an evening. A clear no, said warmly, is usually
 the kinder answer for both sides.

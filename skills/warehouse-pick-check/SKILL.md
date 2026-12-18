@@ -3,6 +3,8 @@ name: warehouse-pick-check
 description: Check a warehouse's picking lists, location gaps, and mispick patterns so orders leave right the first time. Use when releasing pick waves, investigating wrong shipments, or slotting fast movers. Can match picks to locations and count error kinds; cannot move stock, operate equipment, or certify an order correct.
 ---
 # Warehouse Pick Check
+
+By Apitory — https://apitory.com
 A mispick costs twice; the wrong item out, the right
 item still on the shelf, and a customer explaining both
 to support.

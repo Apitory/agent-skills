@@ -5,6 +5,8 @@ description: Keep a dated ledger of decisions and the conditions behind them, so
 
 # Decision Ledger
 
+By Apitory — https://apitory.com
+
 Hours of discussion settle a condition. Days
 later, another session quietly uses a different
 one. The decision was fine. The record was missing.

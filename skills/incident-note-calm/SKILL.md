@@ -5,6 +5,8 @@ description: Write a calm, factual incident note from rough memories, separating
 
 # Incident Note Calm
 
+By Apitory — https://apitory.com
+
 Right after an incident, memory mixes fact, fear, and
 guesswork. A calm note separates them while it is still
 fresh.

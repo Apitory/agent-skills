@@ -3,6 +3,8 @@ name: wardrobe-season-sort
 description: Sort a seasonal wardrobe by what you actually wear so closets stop overflowing. Use at season change, when drawers will not close, or before buying more clothes. Can rank items by wear frequency and fit into keep, store, and let-go piles; cannot see your clothes, judge their value, or decide disposal for you.
 ---
 # Wardrobe Season Sort
+
+By Apitory — https://apitory.com
 Closets fill with clothes for a life you do not live. Sort
 by what you wore, not what you meant to wear.
 

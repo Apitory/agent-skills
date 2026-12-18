@@ -3,6 +3,8 @@ name: decision-regret-shield
 description: Record why a decision was made so later regret argues with facts, not with a rewritten memory. Use when choosing between real options, after a decision starts to sting, or before reopening a settled question. Can ledger options, reasons, unknowns, and a review date; cannot tell you the right choice or guarantee you will not regret it.
 ---
 # Decision Regret Shield
+
+By Apitory — https://apitory.com
 Regret edits the past. A short record of what you knew and why you chose
 keeps the argument honest.
 

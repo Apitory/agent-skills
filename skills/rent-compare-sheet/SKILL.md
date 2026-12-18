@@ -3,6 +3,8 @@ name: rent-compare-sheet
 description: Compare rental homes on total cost and daily life, not headline rent alone. Use when choosing between flats, renewing a lease, or weighing a cheaper place further out. Can ledger rent, fees, commute, and must-haves side by side; cannot verify listings, negotiate, or guarantee a home is still available.
 ---
 # Rent Compare Sheet
+
+By Apitory — https://apitory.com
 The cheaper flat costs an hour a day. Headline rent hides
 fees, commute, and the things you swore were must-haves.
 

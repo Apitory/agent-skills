@@ -3,6 +3,8 @@ name: salary-negotiation-prep
 description: Prepare for a raise or offer conversation by organizing your contributions into clear words. Use before a review meeting, when an offer arrives, or when your work is hard to explain. Can list results, scope, and market notes you provide into talking points and answers; cannot predict the other side, guarantee a raise, or replace employment advice.
 ---
 # Salary Negotiation Prep
+
+By Apitory — https://apitory.com
 Good work does not speak in numbers by itself. Prepare the
 words before the meeting.
 

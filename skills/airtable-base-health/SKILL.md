@@ -5,6 +5,8 @@ description: Score the health of an Airtable base from an export or pasted recor
 
 # Airtable Base Health
 
+By Apitory — https://apitory.com
+
 Count the mess before cleaning it. A score first, deletions never.
 
 ## Steps

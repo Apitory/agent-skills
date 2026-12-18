@@ -3,6 +3,8 @@ name: baby-routine-log
 description: Log a baby's feeds, sleep, and diapers in a simple daily record you can hand to a partner or a clinician. Use when nights blur together, care is shared, or a checkup asks about patterns. Can tally feeds and sleep stretches and show the last day at a glance; cannot judge growth, diagnose anything, or replace a pediatrician.
 ---
 # Baby Routine Log
+
+By Apitory — https://apitory.com
 New parents do not need more advice. They need to know when the last
 feed was, at 3 a.m., without thinking.
 

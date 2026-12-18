@@ -3,6 +3,8 @@ name: recipe-stock-rotation
 description: Rotate pantry and fridge stock into meals before it expires, using what you already have. Use when shelves are full but dinner is undecided, or food keeps being thrown away. Can ledger stock by expiry and draft meals that use the oldest first; cannot judge food safety, shop for you, or guarantee taste.
 ---
 # Recipe Stock Rotation
+
+By Apitory — https://apitory.com
 The pantry is full and dinner is still a question. Stock
 expires quietly behind newer stock, bought twice, used never.
 

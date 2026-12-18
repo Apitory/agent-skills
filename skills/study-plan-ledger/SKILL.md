@@ -5,6 +5,8 @@ description: Turn a study goal into a simple plan ledger of topics, sessions, an
 
 # Study Plan Ledger
 
+By Apitory — https://apitory.com
+
 Studying without a ledger feels like running without a
 map. The same pages get re-read, weak topics stay weak,
 and the exam date arrives as a surprise.

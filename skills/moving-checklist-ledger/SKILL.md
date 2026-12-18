@@ -5,6 +5,8 @@ description: Turn a house move into a simple ledger of procedures, deadlines, an
 
 # Moving Checklist Ledger
 
+By Apitory — https://apitory.com
+
 A move is fifty small deadlines wearing one big date.
 Miss the small ones and the big day suffers. A ledger
 sorted by deadline keeps every piece visible.

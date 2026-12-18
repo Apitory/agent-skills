@@ -5,6 +5,8 @@ description: Sort a crowded inbox into a simple list of what needs a reply, what
 
 # Email Inbox Ledger
 
+By Apitory — https://apitory.com
+
 A full inbox hides the few mails that matter. The urgent
 ones are rarely the newest; they are the ones still waiting
 for an answer nobody wrote down.

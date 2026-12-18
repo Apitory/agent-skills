@@ -3,6 +3,8 @@ name: menu-description-trim
 description: Shorten menu descriptions so guests can choose fast without losing the dish. Use when menu text runs long, when guests keep asking what things are, or before reprinting a menu. Can trim each item to taste, size, and key ingredients in one line; cannot verify allergen safety, legal labeling, or health claims.
 ---
 # Menu Description Trim
+
+By Apitory — https://apitory.com
 Long menu text slows every order. One clear line per dish
 lets guests choose and staff breathe.
 

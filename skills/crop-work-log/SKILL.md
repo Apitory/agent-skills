@@ -3,6 +3,8 @@ name: crop-work-log
 description: Keep a simple crop work log by field and date so next season starts from evidence, not memory. Use when planting, spraying, and harvest notes scatter across notebooks and photos. Can ledger tasks, inputs, and weather notes, and summarize a season per field; cannot advise on chemicals, predict yield, or replace local agricultural guidance.
 ---
 # Crop Work Log
+
+By Apitory — https://apitory.com
 Farm memory is good and still loses details. A log keeps the season
 honest for the next one.
 

@@ -3,6 +3,8 @@ name: kid-homework-help
 description: Help a child with homework through hints and questions instead of finished answers. Use when evenings are short, when explaining feels hard, or when a child is stuck on one step. Can find the stuck point and offer staged hints and parent-friendly phrasing; cannot do the homework for them, judge the school grading, or guarantee understanding.
 ---
 # Kid Homework Help
+
+By Apitory — https://apitory.com
 The goal is a child who can do the next one alone. Hints
 teach; answers only finish tonight.
 

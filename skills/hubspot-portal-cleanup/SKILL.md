@@ -5,6 +5,8 @@ description: Build a cleanup ledger for a HubSpot portal from exports — duplic
 
 # HubSpot Portal Cleanup
 
+By Apitory — https://apitory.com
+
 Candidates, not deletions. The ledger argues; the human decides.
 
 ## Steps

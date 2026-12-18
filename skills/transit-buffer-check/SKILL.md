@@ -3,6 +3,8 @@ name: transit-buffer-check
 description: Check a travel plan for tight transfers and waiting risks, then add realistic buffer time. Use when connections look optimistic, when queues are unknown, or when one delay would break the day. Can flag risky legs and suggest earlier starts or safer order; cannot fetch live delays, guarantee connections, or replace official timetables.
 ---
 # Transit Buffer Check
+
+By Apitory — https://apitory.com
 Timetables assume you teleport between platforms. Real
 trips include stairs, queues, and wrong turns.
 

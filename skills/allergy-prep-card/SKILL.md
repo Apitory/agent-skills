@@ -5,6 +5,8 @@ description: Turn a guest allergy note into a clear kitchen prep card listing in
 
 # Allergy Prep Card
 
+By Apitory — https://apitory.com
+
 An allergy request arrives in a rush, half heard. The card
 slows it down into what to avoid, what to check, and who
 confirms it.

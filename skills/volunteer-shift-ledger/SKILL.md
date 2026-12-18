@@ -3,6 +3,8 @@ name: volunteer-shift-ledger
 description: Ledger volunteer shifts, roles, and load so the same reliable people stop carrying everything. Use when a rota has gaps, an event nears, or burnout signs appear. Can draft shifts, count load, and flag unfilled roles; cannot recruit, message volunteers, or settle fairness disputes.
 ---
 # Volunteer Shift Ledger
+
+By Apitory — https://apitory.com
 Every volunteer group has three people doing everything.
 The ledger makes the load visible before they quietly quit.
 

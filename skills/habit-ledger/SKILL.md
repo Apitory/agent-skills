@@ -5,6 +5,8 @@ description: Keep a simple daily ledger of a habit you chose, with honest marks 
 
 # Habit Ledger
 
+By Apitory — https://apitory.com
+
 Motivation comes and goes. A habit survives on seeing
 the pattern, not on feeling strong. A plain daily
 ledger shows the pattern honestly.

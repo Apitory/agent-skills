@@ -5,6 +5,8 @@ description: Find the pattern behind a student's repeated wrong answers, groupin
 
 # Student Miss Pattern
 
+By Apitory — https://apitory.com
+
 Wrong answers look random until they are grouped. Most
 students repeat two or three kinds of miss, and those are
 fixable.

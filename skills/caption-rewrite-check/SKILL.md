@@ -5,6 +5,8 @@ description: Check a social media caption and rewrite it shorter and clearer, fl
 
 # Caption Rewrite Check
 
+By Apitory — https://apitory.com
+
 Most captions fail in the first line. It says too much,
 promises too much, or buries the one thing worth reading.
 

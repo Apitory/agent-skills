@@ -3,6 +3,8 @@ name: shift-fairness-check
 description: Check a shift schedule for lopsided loads before publishing it, counting weekends, nights, and short rests per person. Use when complaints about fairness repeat, a new period is drafted, or the same names fill the hard slots. Can count loads by kind, flag short rests, and draft fairer swaps; cannot judge labor law, settle disputes, or publish the schedule.
 ---
 # Shift Fairness Check
+
+By Apitory — https://apitory.com
 Fairness arguments are usually counting arguments. Count first, argue
 second, and half the argument disappears.
 

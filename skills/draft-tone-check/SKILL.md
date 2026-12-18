@@ -3,6 +3,8 @@ name: draft-tone-check
 description: Check a post draft for lines likely to be misread, overstated, or regretted, and offer calmer alternatives. Use before posting when angry, when a joke might land wrong, or when a claim feels bigger than its evidence. Can flag risky lines and draft softer versions; cannot prevent backlash, predict algorithms, or post for you.
 ---
 # Draft Tone Check
+
+By Apitory — https://apitory.com
 Most regretted posts were fine ideas in hot wording. A
 cool read before posting is cheaper than deleting after.
 

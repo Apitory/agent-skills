@@ -3,6 +3,8 @@ name: clinic-reception-memo
 description: Memo a bodywork or therapy clinic's reception flow; appointment kinds, room turns, and handover notes between shifts. Use when planning the day, handing over reception, or checking where waits build up. Can list appointments by kind and room state; cannot give medical advice, diagnose, or judge treatment.
 ---
 # Clinic Reception Memo
+
+By Apitory — https://apitory.com
 Reception chaos reaches the treatment room. Late starts,
 wrong rooms, and lost handover notes all begin at the
 desk.

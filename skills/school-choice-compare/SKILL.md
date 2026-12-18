@@ -3,6 +3,8 @@ name: school-choice-compare
 description: Compare schools on commute, cost, programs, and fit questions in one honest ledger. Use when options multiply, deadlines approach, or brochures all sound identical. Can structure criteria, ledger facts with sources, and draft visit questions; cannot rank schools for your child or guarantee admission or fit.
 ---
 # School Choice Compare
+
+By Apitory — https://apitory.com
 School brochures all promise everything. Without a ledger, the
 loudest open day wins over the daily reality.
 

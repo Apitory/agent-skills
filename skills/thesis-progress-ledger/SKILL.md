@@ -3,6 +3,8 @@ name: thesis-progress-ledger
 description: Ledger thesis or research progress so chapters, data, and advisor feedback stop drifting. Use during a thesis term, before advisor meetings, or when writing stalls. Can ledger chapters, tasks, and feedback state; cannot write the thesis, invent results, or promise graduation.
 ---
 # Thesis Progress Ledger
+
+By Apitory — https://apitory.com
 Theses stall in the gap between research done and writing
 started. A ledger makes that gap impossible to ignore.
 

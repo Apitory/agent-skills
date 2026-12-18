@@ -5,6 +5,8 @@ description: Draft replies to social media comments in a few tones so a human ca
 
 # Comment Reply Draft
 
+By Apitory — https://apitory.com
+
 Unanswered comments pile up because each one needs a
 different temperature. A thank-you, a question, and an
 angry note cannot get the same reply.

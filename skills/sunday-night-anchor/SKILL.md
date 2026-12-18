@@ -3,6 +3,8 @@ name: sunday-night-anchor
 description: Anchor Sunday night with a short closing routine so Monday stops leaking into the weekend. Use when Sunday evening dread starts earlier every week. Can list Monday's first three moves, park worries with owners, and set a shutdown time; cannot remove a hard job or diagnose anxiety.
 ---
 # Sunday Night Anchor
+
+By Apitory — https://apitory.com
 Sunday dread is often Monday arriving uninvited and unsorted. An anchor
 gives it a time and a list.
 

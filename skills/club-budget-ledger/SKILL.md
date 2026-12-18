@@ -3,6 +3,8 @@ name: club-budget-ledger
 description: Ledger a club or circle budget so fees, receipts, and balances survive officer changes. Use when collecting fees, planning an event, or handing over treasurer duty. Can ledger income, spending, and receipts by event; cannot collect money, hold funds, or audit anyone.
 ---
 # Club Budget Ledger
+
+By Apitory — https://apitory.com
 Club money fails at handover. The balance is in one person
 head, receipts in another bag, and trust pays the difference.
 

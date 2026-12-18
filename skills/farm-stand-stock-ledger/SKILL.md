@@ -3,6 +3,8 @@ name: farm-stand-stock-ledger
 description: Ledger a farm stand's stock by crop, harvest date, and sell-through so fresh produce sells before it fades. Use when stocking the stand, planning harvest, or checking what keeps wilting unsold. Can count stock by crop, age, and sold ratio; cannot set prices, promise freshness, or certify safety.
 ---
 # Farm Stand Stock Ledger
+
+By Apitory — https://apitory.com
 Vegetables do not wait for a better market day. Stock
 that sits is harvest wasted, and the stand looks tired
 beside it.

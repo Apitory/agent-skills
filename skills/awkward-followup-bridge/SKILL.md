@@ -3,6 +3,8 @@ name: awkward-followup-bridge
 description: Restart contact after an awkward silence with a short message that does not over-explain. Use when a reply is weeks late, when a thread died mid-conversation, or when you owe someone an answer. Can draft openers by relationship and stakes and sort who to answer first; cannot send messages, read minds, or guarantee a warm reply.
 ---
 # Awkward Followup Bridge
+
+By Apitory — https://apitory.com
 Silence grows heavier the longer it sits. A short, honest bridge message
 usually lands better than a long apology.
 

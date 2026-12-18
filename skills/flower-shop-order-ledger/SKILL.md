@@ -3,6 +3,8 @@ name: flower-shop-order-ledger
 description: Ledger a flower shop's orders, delivery dates, and occasion notes so no bouquet is forgotten on its day. Use when taking orders, planning market buys, or checking tomorrow's deliveries. Can list orders by date, size, and state; cannot order flowers, take payment, or promise a delivery time.
 ---
 # Flower Shop Order Ledger
+
+By Apitory — https://apitory.com
 A forgotten bouquet is not a late parcel. It is a birthday
 with empty hands, and the shop hears about it forever.
 

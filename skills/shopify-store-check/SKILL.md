@@ -5,6 +5,8 @@ description: Check a Shopify store before opening or on a regular round, as a si
 
 # Shopify Store Check
 
+By Apitory — https://apitory.com
+
 Most store problems are quiet: a product with no shipping
 weight, a sold-out item still featured, a zone with no rate.
 List them before a customer finds them.

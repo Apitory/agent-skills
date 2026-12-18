@@ -3,6 +3,8 @@ name: barber-booking-ledger
 description: Ledger a barber shop's bookings, walk-in flow, and regulars' usual cuts so chairs stay full without double-booking. Use when taking bookings, planning the day, or checking no-show patterns. Can list bookings by time, chair, and state; cannot take payment, message customers, or guarantee a chair.
 ---
 # Barber Booking Ledger
+
+By Apitory — https://apitory.com
 A barber's day breaks on overlaps and no-shows. The
 chair earns nothing while it waits for someone who
 forgot.

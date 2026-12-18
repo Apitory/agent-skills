@@ -3,6 +3,8 @@ name: retirement-life-plan-memo
 description: Memo retirement life plans across money, health routines, housing, and time, in plain order. Use when retirement nears, after leaving work, or when days feel unstructured. Can ledger income kinds, fixed costs, and weekly rhythm; cannot give financial advice, predict markets, or decide for you.
 ---
 # Retirement Life Plan Memo
+
+By Apitory — https://apitory.com
 Retirement changes money, time, and identity at once. A plain
 memo separates what is known from what is feared.
 

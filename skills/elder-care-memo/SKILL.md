@@ -3,6 +3,8 @@ name: elder-care-memo
 description: Keep a parent's care in one memo of appointments, medicines as prescribed, contacts, and open questions for the family. Use when care is shared between siblings, hospital visits multiply, or handover notes scatter. Can organize visits, prescribed-medicine lists as written, and questions for professionals; cannot judge treatment, adjust medicine, or replace doctors and care managers.
 ---
 # Elder Care Memo
+
+By Apitory — https://apitory.com
 Caring for a parent is mostly coordination. The memo holds what tired
 family members would otherwise re-ask each other.
 

@@ -3,6 +3,8 @@ name: laundry-shop-tag-check
 description: Check a laundry shop's tag numbers, item kinds, and pickup dates so garments go back to the right owner. Use at intake, before washing batches, or when a pickup claim does not match. Can match tags to items and flag gaps or duplicates; cannot wash, price, or settle a lost-item claim.
 ---
 # Laundry Shop Tag Check
+
+By Apitory — https://apitory.com
 One swapped tag and two customers own each other's
 clothes. Tag errors are small until pickup day.
 

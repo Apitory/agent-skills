@@ -5,6 +5,8 @@ description: Ledger an Expo app's pre-release gaps across config, permissions, a
 
 # Expo App Check
 
+By Apitory — https://apitory.com
+
 Most store rejections are config, not code. Check the config
 while it is still cheap to fix.
 

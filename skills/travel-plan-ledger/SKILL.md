@@ -5,6 +5,8 @@ description: Turn trip bookings and packing into one simple ledger of dates, pla
 
 # Travel Plan Ledger
 
+By Apitory — https://apitory.com
+
 A trip is booked in pieces. Flights in one mail, hotel
 in another, and the charger still at home. One ledger
 in date order shows the gaps before they cost you.

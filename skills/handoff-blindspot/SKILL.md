@@ -3,6 +3,8 @@ name: handoff-blindspot
 description: Find the blind spots in a handoff document before the new owner hits them alone. Use when taking over someone's work, when writing a handover, or when a process only lives in one person's head. Can list missing exceptions, unclear owners, and questions to ask while the author is still reachable; cannot do the job, verify undocumented rules, or replace asking the person.
 ---
 # Handoff Blindspot
+
+By Apitory — https://apitory.com
 Handoffs describe the happy path. The blind spots are the exceptions
 nobody wrote down, and they surface at the worst time.
 
