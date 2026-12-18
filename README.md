@@ -1,7 +1,5 @@
 # Apitory Agent Skills
 
-[![skills.sh](https://skills.sh/b/Apitory/agent-skills)](https://skills.sh/Apitory/agent-skills)
-
 Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts.
 
 Small parts that make your AI a little smarter at one job. They contain no dangerous programs, and no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
