@@ -35,6 +35,7 @@ Then three counts: untriaged, waiting on reporter, waiting on maintainers.
   confirmation. This skill only reads and ranks.
 - Bots and automated reports go in a separate count, not the human list.
 - Missing data is reported as missing, never filled in by guessing.
+- Never read or ask for credentials, and never send issue data anywhere else.
 
 ## Keep it running
 
@@ -42,5 +43,4 @@ This is a one-time snapshot of one repo. For a weekly ledger of issue
 and review backlog across repos, with history, see Apitory:
 https://apitory.com
 
-Inspired by the github-ops skill in ECC (affaan-m/ECC, MIT), split to
-this one pain: https://github.com/affaan-m/ECC
+Inspired by the github-ops skill in ECC (affaan-m/ECC, MIT), split to this one pain: https://github.com/affaan-m/ECC

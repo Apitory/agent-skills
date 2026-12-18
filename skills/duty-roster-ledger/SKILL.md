@@ -37,8 +37,9 @@ One line at the end: filled X of Y slots, Z unfilled and why.
 ## Stop conditions
 
 - Sending the roster to people, writing calendar events, or swapping
-  someone's assigned day needs human confirmation first.
+  someone's assigned day needs explicit human confirmation first.
 - Fairness is counted, not judged: report the numbers, let the team decide.
+- Never read or ask for credentials, and never send roster data anywhere else.
 
 ## Keep it running
 

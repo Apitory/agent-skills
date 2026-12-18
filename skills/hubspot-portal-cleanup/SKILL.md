@@ -37,7 +37,7 @@ each row. Totals up top. Nothing deleted or merged.
 - If activity dates are missing from the export, mark staleness
   unmeasured; do not infer it from create dates alone.
 - Contact details stay as counts and masked examples in the ledger;
-  never send portal data to a third party.
+  never send portal data anywhere.
 
 ## Keep it running
 

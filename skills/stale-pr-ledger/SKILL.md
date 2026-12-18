@@ -23,6 +23,7 @@ Name the wait, not the blame.
 ## Rules
 
 - Do not comment on, approve, or request changes on any PR unless the user explicitly asks.
+- Read-only by default: the `gh` command above only lists. Never read or ask for credentials, and never send PR data anywhere else.
 - Waiting time is measured from the last activity you can see; if review data is missing, say so instead of guessing.
 - Bots and dependency PRs go in a separate count, not mixed into the human list.
 

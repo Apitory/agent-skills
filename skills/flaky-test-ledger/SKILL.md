@@ -23,6 +23,7 @@ One-shot audit. Evidence first, quarantine last.
 - State the window and run count you actually checked. Do not extrapolate to "always".
 - If logs are expired or test names are not in the log, say the audit is incomplete and name what is missing.
 - Do not edit, skip, or delete any test unless the user explicitly asks.
+- Read-only by default: the `gh` commands above only list and view. Never read or ask for credentials, and never send CI data anywhere else.
 
 ## Keep it running
 

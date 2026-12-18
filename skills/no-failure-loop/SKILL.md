@@ -39,3 +39,5 @@ If any item has no evidence, it is not done. Say which part is unverified instea
 - Reporting "fixed" from a success message without checking the live result.
 - Agreeing with a plan without checking it against records or numbers.
 - Hiding a stall. A stopped task needs a reason, a resume condition, and a next check date.
+- Reading or asking for credentials to get past a failure. Stop and report the wall instead. Destructive or external actions need explicit human confirmation.
+- Sending the user's data anywhere to get unstuck. Searches send the query itself; nothing else leaves.

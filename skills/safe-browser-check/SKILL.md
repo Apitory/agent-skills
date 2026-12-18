@@ -38,6 +38,8 @@ or could not check.
   stop. Never type secrets into a page to finish a check.
 - Two failed loads of the same URL: stop and report the failure
   instead of retrying with variations.
+- Never send page contents or user data anywhere else; the report stays
+  with the user. Opening the URL sends that request to the site itself.
 
 ## Keep it running
 

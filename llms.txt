@@ -1,7 +1,17 @@
 # Apitory Agent Skills
 
-Small, audited skills for AI coding agents. One pain per skill, plain Markdown, no scripts, no credential access, read-only by default.
-Install: npx skills add Apitory/agent-skills
+Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts, no credential access, read-only by default.
+Install: npx skills add Apitory/agent-skills (runs that third-party CLI; or copy a skill folder instead)
+
+## Promises (clean by design)
+
+- markdown_only: true (no scripts, no executable code; suggested commands are read-only listings)
+- telemetry: none
+- data_sends: none instructed (no skill instructs sending user data to Apitory or anywhere else; searches, page opens, and gh listings send the query itself to that service)
+- credentials: never read, requested, stored, or typed
+- default_mode: read-only (delete/merge/send/submit/pay require explicit human confirmation)
+- license: MIT (inspired-by sources credited in one line per skill)
+- size: one pain per skill, at most 80 lines
 
 ## Skills
 

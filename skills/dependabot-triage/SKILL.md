@@ -23,6 +23,7 @@ Sort the pile. Merge nothing without the user's say-so.
 ## Rules
 
 - Never approve or merge a PR unless the user explicitly asks for that PR.
+- Read-only by default: the `gh` commands above only list and check. Never read or ask for credentials, and never send PR data anywhere else.
 - A green CI is evidence, not proof. Say "CI green" rather than "safe".
 - If a security PR has been open more than 7 days, put it at the top and say how long it has waited.
 

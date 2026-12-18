@@ -2,9 +2,33 @@
 
 [![skills.sh](https://skills.sh/b/Apitory/agent-skills)](https://skills.sh/Apitory/agent-skills)
 
-Small, audited skills for AI coding agents. One pain per skill, plain Markdown, no scripts.
+Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts.
 
 [日本語版 README](README.ja.md)
+
+## Clean by design
+
+Every skill here is written to the same promises. You can read each skill
+whole and check the wording against them before installing anything:
+
+- **Markdown only.** No scripts, no executable code. The only commands any
+  skill suggests are read-only listings (for example `gh pr list`).
+- **No telemetry, no data sends.** Nothing phones home, and no skill
+  instructs sending your data to Apitory or anywhere else, except an
+  external action you explicitly confirm (see below). Reading a source —
+  a search, a page open, a `gh` listing — sends that query itself to that
+  service.
+- **Credentials untouched.** No skill reads, requests, stores, or types
+  credentials. Where a skill can hit a credential wall, it says to stop
+  and report the wall.
+- **Read-only by default.** Deleting, merging, sending, submitting, or
+  paying always needs explicit human confirmation first.
+- **License and sources stated.** MIT throughout. Where a skill was inspired
+  by an existing one, the source and its license are credited in one line.
+- **Small on purpose.** One pain per skill, at most 80 lines (the longest
+  today is 49). Short enough to read whole before you trust it.
+
+If a skill ever breaks one of these, that is a bug. Please report it.
 
 ## Skills
 
@@ -23,7 +47,7 @@ Small, audited skills for AI coding agents. One pain per skill, plain Markdown, 
 
 ## Install
 
-With the skills CLI:
+With the skills CLI (this runs that third-party CLI; copying the folder below avoids it):
 
 ```bash
 npx skills add Apitory/agent-skills
@@ -47,15 +71,6 @@ For any other agent that reads `SKILL.md` files, copy
 We built this after our own agent repeated the same failing method and once
 reported a "match" it had not actually verified. It is the opposite of an
 everything-pack: one small skill for one recurring pain, used daily in production work.
-
-## Audit notes
-
-Every skill in this repo is checked before release:
-
-- Content: Markdown only. No executable code.
-- Network: no external sends, no telemetry.
-- Credentials: never read, requested, or stored.
-- Files: nothing is deleted or modified by the skill itself; it only instructs the agent.
 
 ## License
 

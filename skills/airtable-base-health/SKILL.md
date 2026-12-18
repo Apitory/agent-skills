@@ -36,7 +36,7 @@ five fixes in order. Nothing edited.
 - If the export has no dates, say staleness is unmeasured instead of
   estimating it.
 - Personal data in the export stays in the report as counts; do not
-  copy contact details into summaries or send them anywhere.
+  copy contact details into summaries. Never send export data anywhere.
 
 ## Keep it running
 

@@ -35,6 +35,8 @@ The shortlist table plus one recommendation. Nothing installed yet.
 - If the license cannot be found, say "license unknown" and stop there;
   do not guess from the README badge.
 - Never paste credentials into a skill's setup steps. If it asks, reject it.
+- Never send the user's data anywhere while searching; searches send the
+  query itself, nothing else.
 
 ## Keep it running
 
