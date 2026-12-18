@@ -481,6 +481,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [refund-reason-ledger](skills/refund-reason-ledger/SKILL.md): Track refund reasons and costs in one ledger. Use when refunds feel random but keep repeating. Can total cost by reason and product; cannot approve refunds or judge disputes.
 - [vendor-quote-compare](skills/vendor-quote-compare/SKILL.md): Compare vendor quotes on total cost and terms. Use when the cheapest quote hides extra fees. Can line up price, terms, and risks side by side; cannot sign contracts or negotiate for you.
 
+- [payroll-check-sheet](skills/payroll-check-sheet/SKILL.md): Check payroll inputs for missing hours and odd changes. Use when pay day brings corrections and complaints. Can flag gaps and unusual shifts; cannot run payroll or give tax advice.
+- [meeting-cost-ledger](skills/meeting-cost-ledger/SKILL.md): Estimate meeting cost from time and attendee count. Use when calendars fill and work time shrinks. Can total hours by meeting and team; cannot judge people or cancel meetings alone.
+- [document-find-index](skills/document-find-index/SKILL.md): Build a findable index of key business documents. Use when staff waste time hunting files. Can map topics to file names and owners; cannot read private files or set permissions.
+- [approval-delay-ledger](skills/approval-delay-ledger/SKILL.md): Track where approvals wait and what they block. Use when work stalls on a simple yes. Can rank waiting items by age and cost; cannot approve spending or sign for others.
+- [customer-onboarding-stuck](skills/customer-onboarding-stuck/SKILL.md): Find new customers stuck in onboarding steps. Use when signups never reach first value. Can map step drop-off and draft nudges; cannot message customers or change product flows alone.
+- [warranty-claim-ledger](skills/warranty-claim-ledger/SKILL.md): Track warranty claims, deadlines, and outcomes. Use when claim windows close before anyone files. Can list open claims by deadline and value; cannot decide coverage or file claims as you.
+- [delivery-failure-ledger](skills/delivery-failure-ledger/SKILL.md): Track failed deliveries and their repeat causes. Use when redelivery costs keep stacking up. Can group failures by cause and area; cannot reroute drivers or promise refunds.
+- [ad-spend-waste-check](skills/ad-spend-waste-check/SKILL.md): Find ad spend with no clicks, leads, or sales behind it. Use when ad bills grow but results stay flat. Can rank campaigns by cost per result; cannot run ads or guarantee returns.
+- [meeting-noshow-ledger](skills/meeting-noshow-ledger/SKILL.md): Track appointment no-shows and their cost. Use when empty slots waste paid staff time. Can group no-shows by service and reminder type; cannot charge fees or message clients alone.
+- [contract-clause-index](skills/contract-clause-index/SKILL.md): Index key clauses across contracts for fast lookup. Use when renewal, exit, or fee terms hide in long files. Can map clause topics to contract and page notes; cannot give legal advice or interpret disputes.
+- [tax-doc-readiness](skills/tax-doc-readiness/SKILL.md): Check that tax documents are gathered and complete. Use when filing season starts with missing papers. Can list needed documents and gaps; cannot give tax advice or file returns.
+- [insurance-renewal-check](skills/insurance-renewal-check/SKILL.md): Prepare insurance renewals with coverage and cost changes. Use when renewal quotes arrive with little time to compare. Can list policies, dates, and change notes; cannot recommend coverage or bind policies.
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -1035,6 +1048,31 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - refund-reason-ledger: Pain: One product drives most refunds. Ask: "Show refund cost by product." Flow: Rank products and draft a quality check.
 - vendor-quote-compare: Pain: Three quotes, all priced differently. Ask: "Compare these vendor quotes fairly." Flow: Normalize terms, flag fees, rank total cost.
 - vendor-quote-compare: Pain: The cheap quote excludes delivery. Ask: "Check what each quote really includes." Flow: List exclusions and true total cost.
+
+- payroll-check-sheet: Pain: Every pay day someone finds an error. Ask: "Check payroll inputs before submission." Flow: Flag gaps and odd changes for review.
+- payroll-check-sheet: Pain: Hours look double-counted for one team. Ask: "Review these hours for duplicates." Flow: Compare with last period and list suspects.
+- meeting-cost-ledger: Pain: Our week is all meetings, no work. Ask: "Price our recurring meetings in hours." Flow: Total person-hours and rank cut candidates.
+- meeting-cost-ledger: Pain: One weekly meeting has twenty people. Ask: "Check the cost of this meeting series." Flow: Show monthly hours and smaller options.
+- document-find-index: Pain: Staff ask where everything is, every week. Ask: "Index our key documents." Flow: Group by topic and owner, flag stale copies.
+- document-find-index: Pain: Three versions of one policy exist. Ask: "Find duplicate policy documents." Flow: List versions and mark the likely current one.
+- approval-delay-ledger: Pain: Purchases wait a week for a yes. Ask: "List approvals stuck right now." Flow: Rank by age and blocked work, draft nudges.
+- approval-delay-ledger: Pain: Nobody knows who approves this. Ask: "Find approvals with no owner." Flow: Flag owner gaps and suggest a named backup.
+- customer-onboarding-stuck: Pain: Half our signups never finish setup. Ask: "Find where onboarding stalls." Flow: Count drop-off per step and draft nudges.
+- customer-onboarding-stuck: Pain: Big accounts stall at data import. Ask: "List stuck high-value accounts." Flow: Rank by value and draft personal help notes.
+- warranty-claim-ledger: Pain: A machine broke a month after warranty ended. Ask: "List warranty claims we should file now." Flow: Rank by deadline and value with checklists.
+- warranty-claim-ledger: Pain: Claim documents are missing at filing time. Ask: "Check claim readiness for this equipment." Flow: List needed proof and gaps per claim.
+- delivery-failure-ledger: Pain: Drivers return to the same streets twice. Ask: "Group delivery failures by cause." Flow: Total cost per cause and draft fixes.
+- delivery-failure-ledger: Pain: Wrong addresses drive most failures. Ask: "Check address errors in failures." Flow: Rank error types and suggest a checkout check.
+- ad-spend-waste-check: Pain: Ad bills rise, sales do not. Ask: "Find wasted ad spend this month." Flow: Rank cost per result and flag zero-result spend.
+- ad-spend-waste-check: Pain: One campaign eats half the budget. Ask: "Check this campaign against results." Flow: Show cost trend and test options.
+- meeting-noshow-ledger: Pain: Friday slots keep ending empty. Ask: "Track no-shows by service and time." Flow: Group causes, value lost slots, draft fixes.
+- meeting-noshow-ledger: Pain: Reminders go out but people still skip. Ask: "Check which reminders work best." Flow: Compare attendance by reminder type.
+- contract-clause-index: Pain: We missed a renewal notice window. Ask: "Index renewal clauses across contracts." Flow: Table dates, notice windows, and owners.
+- contract-clause-index: Pain: Fee increase terms are buried somewhere. Ask: "Find fee clauses in our contracts." Flow: List each fee term with its source note.
+- tax-doc-readiness: Pain: Our accountant waits on three documents. Ask: "Check tax document readiness." Flow: Mark received and missing, draft requests.
+- tax-doc-readiness: Pain: Platform income papers never arrived. Ask: "List missing income documents." Flow: Rank gaps and draft sender requests.
+- insurance-renewal-check: Pain: Premium jumped and cover shrank. Ask: "Check this insurance renewal." Flow: Compare old and new terms side by side.
+- insurance-renewal-check: Pain: Three policies renew the same month. Ask: "List upcoming insurance renewals." Flow: Rank by date and cost with prep notes.
 
 ## License
 

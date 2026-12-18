@@ -333,6 +333,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [refund-reason-ledger](skills/refund-reason-ledger/SKILL.md) | When refunds keep rising | Refund list with reasons | Cost ledger by cause | Approving or denying refunds |
 | [vendor-quote-compare](skills/vendor-quote-compare/SKILL.md) | When choosing a vendor | Quote documents or summaries | Comparison table with questions | Signing contracts or negotiating |
 
+| [payroll-check-sheet](skills/payroll-check-sheet/SKILL.md) | Before each pay run | Hours, rates, and change notes | Check sheet with flagged items | Running payroll or tax advice |
+| [meeting-cost-ledger](skills/meeting-cost-ledger/SKILL.md) | When calendars feel full | Meeting list with attendees | Hour-cost ledger and cut list | Judging people or solo cancellations |
+| [document-find-index](skills/document-find-index/SKILL.md) | When file hunting wastes time | Document names and locations | One-page find index | Reading private files or permissions |
+| [approval-delay-ledger](skills/approval-delay-ledger/SKILL.md) | When work waits on a yes | Pending approval list | Ranked queue with nudge drafts | Approving on behalf of others |
+| [customer-onboarding-stuck](skills/customer-onboarding-stuck/SKILL.md) | When signups do not activate | Step list and progress notes | Stuck report with nudge drafts | Messaging customers without review |
+| [warranty-claim-ledger](skills/warranty-claim-ledger/SKILL.md) | When equipment breaks or deadlines near | Product and warranty details | Claim ledger with filing checklists | Coverage decisions or claim filing |
+| [delivery-failure-ledger](skills/delivery-failure-ledger/SKILL.md) | When redelivery costs rise | Failure notes with reasons | Cause ledger with cost totals | Rerouting drivers or refund promises |
+| [ad-spend-waste-check](skills/ad-spend-waste-check/SKILL.md) | When ad results feel flat | Campaign spend and result notes | Waste report with action candidates | Running ads or return guarantees |
+| [meeting-noshow-ledger](skills/meeting-noshow-ledger/SKILL.md) | When empty slots pile up | Appointment and attendance list | No-show ledger with lost value | Charging fees or client messages |
+| [contract-clause-index](skills/contract-clause-index/SKILL.md) | When contract terms are hard to find | Contract list or summaries | Clause index with key dates | Legal advice or dispute calls |
+| [tax-doc-readiness](skills/tax-doc-readiness/SKILL.md) | Before filing season | Accountant document list | Readiness checklist with gaps | Tax advice or filing returns |
+| [insurance-renewal-check](skills/insurance-renewal-check/SKILL.md) | When renewal quotes arrive | Policy and quote summaries | Renewal table with change flags | Coverage recommendations or binding |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -619,10 +632,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [refund-reason-ledger](skills/refund-reason-ledger/SKILL.md) | Refunds doubled but nobody knows why. | "Build a refund reason ledger." |
 | [vendor-quote-compare](skills/vendor-quote-compare/SKILL.md) | Three quotes, all priced differently. | "Compare these vendor quotes fairly." |
 
+| [payroll-check-sheet](skills/payroll-check-sheet/SKILL.md) | Every pay day someone finds an error. | "Check payroll inputs before submission." |
+| [meeting-cost-ledger](skills/meeting-cost-ledger/SKILL.md) | Our week is all meetings, no work. | "Price our recurring meetings in hours." |
+| [document-find-index](skills/document-find-index/SKILL.md) | Staff ask where everything is, every week. | "Index our key documents." |
+| [approval-delay-ledger](skills/approval-delay-ledger/SKILL.md) | Purchases wait a week for a yes. | "List approvals stuck right now." |
+| [customer-onboarding-stuck](skills/customer-onboarding-stuck/SKILL.md) | Half our signups never finish setup. | "Find where onboarding stalls." |
+| [warranty-claim-ledger](skills/warranty-claim-ledger/SKILL.md) | A machine broke a month after warranty ended. | "List warranty claims we should file now." |
+| [delivery-failure-ledger](skills/delivery-failure-ledger/SKILL.md) | Drivers return to the same streets twice. | "Group delivery failures by cause." |
+| [ad-spend-waste-check](skills/ad-spend-waste-check/SKILL.md) | Ad bills rise, sales do not. | "Find wasted ad spend this month." |
+| [meeting-noshow-ledger](skills/meeting-noshow-ledger/SKILL.md) | Friday slots keep ending empty. | "Track no-shows by service and time." |
+| [contract-clause-index](skills/contract-clause-index/SKILL.md) | We missed a renewal notice window. | "Index renewal clauses across contracts." |
+| [tax-doc-readiness](skills/tax-doc-readiness/SKILL.md) | Our accountant waits on three documents. | "Check tax document readiness." |
+| [insurance-renewal-check](skills/insurance-renewal-check/SKILL.md) | Premium jumped and cover shrank. | "Check this insurance renewal." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-280 skills as one plugin:
+292 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
