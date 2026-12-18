@@ -102,6 +102,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [morning-exit-check](skills/morning-exit-check/SKILL.md) | Mornings end in dashes back inside for forgotten items | Today's destinations, your repeat misses | Checklist by door, bag, pocket, repeat misses on top | Confirm bag contents; remind in real time |
 | [duplicate-buy-check](skills/duplicate-buy-check/SKILL.md) | Cupboards hold doubles; shopping from memory fails | Shopping list, rough stock of staples | Duplicates flagged, skip-or-shrink calls, stock note updated | See your cupboards; track unmentioned purchases |
 | [promise-keeper-ledger](skills/promise-keeper-ledger/SKILL.md) | Casual promises slip and trust pays for it | Promises you remember, who and by when | Ledger by due date, firmness marked, overdue flagged | Discover unnoted promises; make you keep them |
+| [allergy-prep-card](skills/allergy-prep-card/SKILL.md) | An allergy request arrives; a set menu needs checking before service | Guest allergy note, dishes ordered, ingredient lists | Prep card with marked dishes, unknowns, confirmation line | Guarantee allergen-free; judge medical safety |
+| [color-history-summary](skills/color-history-summary/SKILL.md) | A client returns; the last formula is in someone's memory | Visit notes with consent, initials only | Dated formulas, reactions, gaps, watch points | Predict color results; judge chemical safety |
+| [viewing-compare-sheet](skills/viewing-compare-sheet/SKILL.md) | Viewings blur together; every place sounds the same | Viewing notes with dates, rents, impressions | Side-by-side sheet, deal-breakers, agent questions | Verify listings or terms; judge contracts |
+| [incident-note-calm](skills/incident-note-calm/SKILL.md) | An incident or near-miss must be recorded the same day | Rough memories, times, who was present (initials) | Timeline, seen versus guessed, actions, open questions | Diagnose; assign blame; replace official reporting |
+| [student-miss-pattern](skills/student-miss-pattern/SKILL.md) | The same mistake returns in new clothes | Recent wrong answers with correct ones, initials only | Miss groups with counts, biggest pattern, drills | Diagnose learning difficulties; promise grades |
+| [inventory-deadstock-note](skills/inventory-deadstock-note/SKILL.md) | Shelves full but cash thin; seasonal stock missed | Stock list with quantities and last-sold dates | Ranked dead stock, cost tied up, next moves | Predict sales; set prices; order stock |
 
 ## Examples
 
@@ -158,11 +164,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [morning-exit-check](skills/morning-exit-check/SKILL.md) | You keep forgetting your charger on office days. | "Build my leaving checklist for an office day. I always forget the charger and my access card." |
 | [duplicate-buy-check](skills/duplicate-buy-check/SKILL.md) | The cupboard holds three unopened bottles of the same thing. | "Here is my shopping list and what I think is in the cupboard. Flag likely duplicates before I go." |
 | [promise-keeper-ledger](skills/promise-keeper-ledger/SKILL.md) | You promised a friend a book recommendation weeks ago. | "Here are the small promises I remember making. Ledger them by due date and flag what is overdue." |
+| [allergy-prep-card](skills/allergy-prep-card/SKILL.md) | A guest mentions a nut allergy as the order is taken. | "Here is tonight's order and the guest's allergy note. Build the prep card with dishes marked and unknowns listed." |
+| [color-history-summary](skills/color-history-summary/SKILL.md) | A returning client cannot remember what was used last spring. | "Here are my visit notes for this client, initials only. Summarize formulas, dates, and reactions on one page." |
+| [viewing-compare-sheet](skills/viewing-compare-sheet/SKILL.md) | Four viewings in one weekend and they already blur. | "Here are my notes from four viewings. Build a compare sheet with deal-breakers marked and commute as timed." |
+| [incident-note-calm](skills/incident-note-calm/SKILL.md) | A toddler fell at the park and the report is due today. | "Here is what I remember, unsorted. Build a calm incident note with timeline and seen versus guessed separated." |
+| [student-miss-pattern](skills/student-miss-pattern/SKILL.md) | Math scores stall despite more practice problems. | "Here are twenty recent wrong answers with the correct ones. Group the misses by kind and count them." |
+| [inventory-deadstock-note](skills/inventory-deadstock-note/SKILL.md) | The back shelf is full and the till is quiet. | "Here is my stock list with last-sold dates. Rank dead stock by days unsold and cost tied up." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-64 skills as one plugin:
+70 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
