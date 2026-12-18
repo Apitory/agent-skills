@@ -1,0 +1,50 @@
+---
+name: sns-post-ledger
+description: Turn scattered social media ideas, drafts, and past posts into one simple ledger that shows what to post next. Use when posting feels random or ideas keep getting lost. Can sort posts by state and note what got a response; cannot post, schedule, like, or follow for you.
+---
+
+# SNS Post Ledger
+
+Posting without a ledger means guessing every time. The
+ideas were there; they just never sat in one place with
+what happened after each post.
+
+## Steps
+
+1. Start from a list you can share safely. Post titles,
+   dates, and rough response counts are enough. Leave out
+   private messages, follower names, and account details.
+2. Put each item in one state. Idea, draft, posted, or
+   dropped. If a draft has sat for weeks, mark it stale
+   instead of pretending it is ready.
+3. For posted items, note the response in plain numbers.
+   Views, replies, saves, or sales if you track them.
+   Unknown stays unknown; never invent a number.
+4. Group posted items by topic. Count each topic and its
+   average response. The topic that keeps working is
+   usually visible in one look.
+5. Pick the next post from the ledger. Prefer a draft in
+   a topic that worked, or an idea that fills a gap.
+   Write why it was picked, in one line.
+
+## Output
+
+A ledger grouped by state. Each line has the title, the
+date, the topic, and the response if posted. Topic counts
+and the picked next post, with its reason, go on top.
+
+## Stop conditions
+
+- Never post, schedule, like, follow, or message anyone.
+  Publishing always needs explicit human confirmation.
+- Never copy private messages, follower lists, or other
+  people's personal details into the ledger.
+- Never read, request, store, or type credentials. If the
+  account sits behind a login wall, stop and report it.
+- Never promise reach, followers, or sales. The ledger
+  shows what happened; it cannot guarantee what will.
+
+## Keep it running
+
+This sorts one pile, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com

@@ -1,0 +1,49 @@
+---
+name: comment-reply-draft
+description: Draft replies to social media comments in a few tones so a human can pick and send one. Use when comments have piled up or a reply feels hard to word. Can sort comments by kind and draft calm answers; cannot send, delete, or hide any comment for you.
+---
+
+# Comment Reply Draft
+
+Unanswered comments pile up because each one needs a
+different temperature. A thank-you, a question, and an
+angry note cannot get the same reply.
+
+## Steps
+
+1. Start from comments you can share safely. The text and
+   date are enough. Leave out private messages, account
+   details, and anything that identifies a person.
+2. Sort each comment by kind. Thanks, question, complaint,
+   or provocation. Mark anything unclear as unknown
+   instead of guessing the intent.
+3. Draft one reply per comment, in the tone that fits.
+   Warm for thanks, plain and factual for questions,
+   calm and short for complaints.
+4. For provocation, draft the boring reply or none at
+   all. Never argue back, never mock, never feed a fight.
+   Say when silence or a report is the better move.
+5. Keep every draft clearly marked as a draft. A human
+   reads, edits, and sends. Nothing here is sent yet.
+
+## Output
+
+A draft list grouped by kind. Each line has the comment
+in short form, the kind, and the draft reply. Counts per
+kind and any comment better left alone go on top.
+
+## Stop conditions
+
+- Never send, post, delete, hide, or report a comment.
+  Sending always needs explicit human confirmation.
+- Never promise refunds, fixes, or dates in a draft
+  unless a human has already decided them.
+- Never copy private messages or personal details into
+  the draft list. Short forms are enough.
+- Never read, request, store, or type credentials. If the
+  account sits behind a login wall, stop and report it.
+
+## Keep it running
+
+This drafts one pile, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com

@@ -66,6 +66,13 @@ Small parts that make your AI a little smarter at one job. They contain no dange
 - [expense-ledger](skills/expense-ledger/SKILL.md): Turn a pile of expenses into a simple list sorted by kind, with duplicates and missing receipts flagged. Use when receipts and card records have piled up before a report or tax time. Can total each kind and name what is missing; cannot pay, claim, or submit anything for you.
   - Full version: https://apitory.com
 
+- [sns-post-ledger](skills/sns-post-ledger/SKILL.md): Turn scattered social media ideas, drafts, and past posts into one simple ledger that shows what to post next. Use when posting feels random or ideas keep getting lost. Can sort posts by state and note what got a response; cannot post, schedule, like, or follow for you.
+  - Full version: https://apitory.com
+- [caption-rewrite-check](skills/caption-rewrite-check/SKILL.md): Check a social media caption and rewrite it shorter and clearer, flagging hype and claims that could mislead. Use before posting when a caption feels long, vague, or too salesy. Can offer plainer versions and name risky wording; cannot post for you or promise a post will spread.
+  - Full version: https://apitory.com
+- [comment-reply-draft](skills/comment-reply-draft/SKILL.md): Draft replies to social media comments in a few tones so a human can pick and send one. Use when comments have piled up or a reply feels hard to word. Can sort comments by kind and draft calm answers; cannot send, delete, or hide any comment for you.
+  - Full version: https://apitory.com
+
 ## License
 
 MIT. Built by Apitory: https://apitory.com

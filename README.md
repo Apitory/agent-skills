@@ -61,11 +61,14 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [email-inbox-ledger](skills/email-inbox-ledger/SKILL.md) | Unread mail piled up; cannot tell what needs a reply | Subjects, dates, senders (no personal details) | Three piles with counts, longest wait first, one next step each | Send, delete, archive, or file mail |
 | [calendar-conflict-check](skills/calendar-conflict-check/SKILL.md) | A busy week is coming; checking for clashes before they happen | Appointments with times and places | Findings ledger of overlaps, tight gaps, missing preparation | Move, cancel, or book events |
 | [expense-ledger](skills/expense-ledger/SKILL.md) | Receipts piled up before a report or tax time | Expense list with dates, amounts, receipt status | Totals by kind, duplicate flags, missing-receipt list | Pay, claim, or submit expenses |
+| [comment-reply-draft](skills/comment-reply-draft/SKILL.md) | Comments piled up; a reply is hard to word; a thread is heating up | Comment text and dates (no personal details) | Drafts grouped by kind and tone, counts, leave-alone notes | Send, delete, hide, or report comments |
+| [caption-rewrite-check](skills/caption-rewrite-check/SKILL.md) | A caption feels long, vague, or too salesy; before posting | The draft caption and any proof behind its claims | Flagged hype with reasons, two shorter rewrites with counts | Post or edit live posts; invent proof; promise spread |
+| [sns-post-ledger](skills/sns-post-ledger/SKILL.md) | Posting feels random; ideas keep getting lost; deciding what to post next | Ideas, drafts, past posts with dates and response counts | Ledger by state and topic, next post picked with its reason | Post, schedule, like, follow; promise reach or sales |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-25 skills as one plugin:
+28 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

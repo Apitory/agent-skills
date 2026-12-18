@@ -1,0 +1,49 @@
+---
+name: caption-rewrite-check
+description: Check a social media caption and rewrite it shorter and clearer, flagging hype and claims that could mislead. Use before posting when a caption feels long, vague, or too salesy. Can offer plainer versions and name risky wording; cannot post for you or promise a post will spread.
+---
+
+# Caption Rewrite Check
+
+Most captions fail in the first line. It says too much,
+promises too much, or buries the one thing worth reading.
+
+## Steps
+
+1. Read the caption as a stranger would. Write what it is
+   actually about in five words or fewer. If you cannot,
+   that is the first finding.
+2. Flag risky wording. Superlatives with no proof, numbers
+   with no source, and claims about results nobody can
+   guarantee. Quote each flagged phrase exactly.
+3. Cut before you polish. Remove repeated points, filler
+   openings, and hashtags that add nothing. Keep the facts
+   and the one clear next step, if there is one.
+4. Offer two rewrites. One plain and safe, one with more
+   voice. Both must say only what the original can back
+   up. Shorter than the original, or say why not.
+5. Check the final pick once more. A reader should know
+   what it is, why it matters, and what to do, without
+   needing the comments to explain it.
+
+## Output
+
+A short check note. The five-word summary, flagged phrases
+with the reason for each, then two rewrites with their
+character counts. Nothing is posted from here.
+
+## Stop conditions
+
+- Never post, schedule, or edit a live post. Publishing
+  always needs explicit human confirmation first.
+- Never invent proof, numbers, reviews, or results to make
+  a caption stronger. Missing proof stays missing.
+- Never copy private messages or other people's personal
+  details into the check note.
+- Never read, request, store, or type credentials. If the
+  account sits behind a login wall, stop and report it.
+
+## Keep it running
+
+This checks one caption, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com
