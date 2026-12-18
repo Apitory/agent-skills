@@ -44,6 +44,15 @@ and the picked next post, with its reason, go on top.
 - Never promise reach, followers, or sales. The ledger
   shows what happened; it cannot guarantee what will.
 
+## Examples
+
+- Pain: Posting feels random and good ideas keep getting lost.
+  Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason."
+  Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
+- Pain: You post often but cannot tell what actually works.
+  Ask: "Ledger my past posts by topic with their response counts. Which topic keeps working, and which should I stop?"
+  Flow: Topic counts and averages -> weak topics named -> next post fills a gap in a working topic -> compare the new response with the topic average.
+
 ## Keep it running
 
 This sorts one pile, once. For a weekly ledger of the

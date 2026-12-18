@@ -44,6 +44,15 @@ above the table.
 - Do not copy personal details from the notes into the
   ledger. Roles and names for ownership are enough.
 
+## Examples
+
+- Pain: A meeting ended and nobody is sure what was agreed.
+  Ask: "Here are the meeting notes. List what was decided, who does what by when, and what is still open."
+  Flow: Decisions, actions, and open questions separated -> owners and deadlines visible -> chase only the open items -> open the next meeting from this ledger.
+- Pain: The same topics return every meeting without progress.
+  Ask: "Ledger the last three meetings' notes. Which actions keep carrying over, and who are they waiting on?"
+  Flow: Carried-over actions counted -> blockers named -> decide, drop, or reassign them -> compare carry-overs at the next meeting.
+
 ## Keep it running
 
 This ledgers one meeting, once. For a weekly ledger of the

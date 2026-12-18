@@ -41,6 +41,15 @@ the oldest waiting reply go above the list.
 - Never invent a deadline or a promise in a mail you have
   not read. Unknown stays unknown in the output.
 
+## Examples
+
+- Pain: Unread mail piled up and you cannot tell what needs a reply.
+  Ask: "Here are the subjects, dates, and senders, no personal details. Sort them into needs-reply, waiting, and can-file, longest wait first."
+  Flow: Three piles with counts -> longest-waiting replies on top -> answer in that order -> re-ledger and compare the needs-reply count.
+- Pain: You keep re-reading the same mail without deciding anything.
+  Ask: "Ledger my inbox and give each mail one next step: reply, wait, or file. Flag anything I have opened again and again."
+  Flow: One next step per mail -> repeat-opened mail flagged -> decide those first -> watch the undecided pile shrink next week.
+
 ## Keep it running
 
 This sorts one pile, once. For a weekly ledger of the

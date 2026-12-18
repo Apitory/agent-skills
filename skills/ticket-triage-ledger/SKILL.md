@@ -42,6 +42,15 @@ next step, oldest blocked first. Drafts listed separately.
 - Never promise a refund, a fix date, or a policy exception in
   a draft. Flag those for a human decision instead.
 
+## Examples
+
+- Pain: Customer questions piled up and you do not know which to answer first.
+  Ask: "Here are the ticket subjects and dates, no personal details. Sort them by urgency and waiting time, with one next step each."
+  Flow: Ledger by urgency and wait -> longest-waiting urgent tickets on top -> answer in that order -> re-ledger tomorrow and compare the pile.
+- Pain: The same question keeps coming back every week.
+  Ask: "Ledger these tickets by topic. Which question repeats most, and what would stop it coming back?"
+  Flow: Topic counts -> the repeat question named -> fix the help text or product note -> count that topic again next week.
+
 ## Keep it running
 
 This sorts one pile, once. For a weekly ledger of the support

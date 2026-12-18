@@ -6,6 +6,8 @@ Small skills for AI coding agents, checked against the promises below before rel
 
 Small parts that make your AI a little smarter at one job. They contain no dangerous programs, and no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
 
+Tools for improvement. No guarantees — your AI does the work; these parts teach it how to go about it.
+
 [日本語版 README](README.ja.md) · [README en español](README.es.md) · [繁體中文版 README](README.zh-TW.md)
 
 ## Clean by design
@@ -28,7 +30,7 @@ whole and check the wording against them before installing anything:
 - **License and sources stated.** MIT throughout. Where a skill was inspired
   by an existing one, the source and its license are credited in one line.
 - **Small on purpose.** One pain per skill, at most 80 lines (the longest
-  today is 52). Short enough to read whole before you trust it.
+  today is 59). Short enough to read whole before you trust it.
 
 If a skill ever breaks one of these, that is a bug. Please report it.
 
@@ -64,6 +66,26 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [comment-reply-draft](skills/comment-reply-draft/SKILL.md) | Comments piled up; a reply is hard to word; a thread is heating up | Comment text and dates (no personal details) | Drafts grouped by kind and tone, counts, leave-alone notes | Send, delete, hide, or report comments |
 | [caption-rewrite-check](skills/caption-rewrite-check/SKILL.md) | A caption feels long, vague, or too salesy; before posting | The draft caption and any proof behind its claims | Flagged hype with reasons, two shorter rewrites with counts | Post or edit live posts; invent proof; promise spread |
 | [sns-post-ledger](skills/sns-post-ledger/SKILL.md) | Posting feels random; ideas keep getting lost; deciding what to post next | Ideas, drafts, past posts with dates and response counts | Ledger by state and topic, next post picked with its reason | Post, schedule, like, follow; promise reach or sales |
+
+## Examples
+
+Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this.
+
+| Skill | Pain | Ask your AI |
+|---|---|---|
+| [sns-post-ledger](skills/sns-post-ledger/SKILL.md) | Posting feels random and good ideas keep getting lost. | "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." |
+| [caption-rewrite-check](skills/caption-rewrite-check/SKILL.md) | A caption reads long and salesy, and you hesitate to post it. | "Check this caption. Flag anything exaggerated or unproven, then give me two shorter, plainer versions." |
+| [comment-reply-draft](skills/comment-reply-draft/SKILL.md) | Comments piled up and every reply feels hard to word. | "Here are the comments. Sort them by kind and draft a calm reply for each. I will check and send them myself." |
+| [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | The same people keep getting picked for the rotation. | "Here are the members, the period, and who cannot do which days. Draft the roster and count each person's load." |
+| [ticket-triage-ledger](skills/ticket-triage-ledger/SKILL.md) | Customer questions piled up and you do not know which to answer first. | "Here are the ticket subjects and dates, no personal details. Sort them by urgency and waiting time, with one next step each." |
+| [task-ledger](skills/task-ledger/SKILL.md) | Tasks are scattered and you cannot tell what is actually stuck. | "Here is my task list with dates. Ledger it by deadline and who each task waits on, and show how long each has sat still." |
+| [shopify-store-check](skills/shopify-store-check/SKILL.md) | Launch day is close and you fear a missing setting will cost sales. | "Here are my products, stock, shipping zones, and policies. Check the store and list gaps by customer impact, blockers first." |
+| [meeting-action-ledger](skills/meeting-action-ledger/SKILL.md) | A meeting ended and nobody is sure what was agreed. | "Here are the meeting notes. List what was decided, who does what by when, and what is still open." |
+| [invoice-ledger](skills/invoice-ledger/SKILL.md) | Invoices piled up and you cannot tell what is late. | "Here is my invoice list with amounts and due dates. Sort it by due date and total what is overdue and due soon." |
+| [spreadsheet-cleanup-ledger](skills/spreadsheet-cleanup-ledger/SKILL.md) | A sheet grew messy and you do not know where to start cleaning. | "Here is a copy of the sheet. Count duplicates, empty cells, and names written in different ways. Do not change the original." |
+| [email-inbox-ledger](skills/email-inbox-ledger/SKILL.md) | Unread mail piled up and you cannot tell what needs a reply. | "Here are the subjects, dates, and senders, no personal details. Sort them into needs-reply, waiting, and can-file, longest wait first." |
+| [calendar-conflict-check](skills/calendar-conflict-check/SKILL.md) | A busy week is coming and clashes will only show up on the day. | "Here are my appointments with times and places. Flag overlaps, tight travel gaps, and anything needing preparation." |
+| [expense-ledger](skills/expense-ledger/SKILL.md) | Receipts piled up before a report and some are missing. | "Here is my expense list with dates, amounts, and receipt status. Total each kind and list duplicates and missing receipts." |
 
 ## Install
 

@@ -41,6 +41,15 @@ One line at the end: filled X of Y slots, Z unfilled and why.
 - Fairness is counted, not judged: report the numbers, let the team decide.
 - Never read or ask for credentials, and never send roster data anywhere else.
 
+## Examples
+
+- Pain: The same people keep getting picked for the rotation.
+  Ask: "Here are the members, the period, and who cannot do which days. Draft the roster and count each person's load."
+  Flow: Draft roster with load counts -> imbalance and gaps flagged -> adjust the heaviest slots -> compare next period's counts.
+- Pain: A new month starts and the roster has empty slots nobody noticed.
+  Ask: "Build next month's roster from this member list and these constraints. Show every unfilled slot clearly."
+  Flow: Roster drafted -> gaps listed, not hidden -> fill or swap with the lightest members -> keep the counts for the next period.
+
 ## Keep it running
 
 This drafts one roster on request. For a duty ledger that lives on the

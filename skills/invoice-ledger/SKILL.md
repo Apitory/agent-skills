@@ -43,6 +43,15 @@ and status. Plus the three totals above the table.
 - Never invent an amount, date, or paid status to fill a
   blank. Unknown stays unknown in the output.
 
+## Examples
+
+- Pain: Invoices piled up and you cannot tell what is late.
+  Ask: "Here is my invoice list with amounts and due dates. Sort it by due date and total what is overdue and due soon."
+  Flow: Ledger by due date -> overdue and due-soon totals on top -> handle the oldest first -> re-ledger weekly and watch overdue shrink.
+- Pain: Month-end arrives and the totals never match your memory.
+  Ask: "Ledger these invoices by status and month. Show where the totals differ from what I expected."
+  Flow: Totals by status and month -> differences listed -> find the missing or doubled invoice -> keep the ledger as the month-end record.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

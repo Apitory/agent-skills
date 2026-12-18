@@ -2,6 +2,8 @@
 
 Piezas pequeñas que hacen a tu IA un poco más inteligente en una tarea. No contienen programas peligrosos ni instrucciones para enviar tu información a ningún sitio. Si no estás seguro, pide a tu IA que lea una antes de instalarla y compruebe que es segura. ¡Disfruta tu vida con IA!
 
+Herramientas para mejorar. Sin garantías: el trabajo lo hace tu IA; estas piezas le enseñan cómo hacerlo.
+
 [English README](README.md)
 
 ## Limpio por diseño

@@ -43,6 +43,15 @@ kind and any comment better left alone go on top.
 - Never read, request, store, or type credentials. If the
   account sits behind a login wall, stop and report it.
 
+## Examples
+
+- Pain: Comments piled up and every reply feels hard to word.
+  Ask: "Here are the comments. Sort them by kind and draft a calm reply for each. I will check and send them myself."
+  Flow: Comments grouped by kind -> drafts in a few tones -> you pick, edit, and send -> note which tone settled things for next time.
+- Pain: A thread is heating up and a wrong reply could make it worse.
+  Ask: "This thread is getting heated. Draft replies that cool it down, and tell me which comments are better left alone."
+  Flow: Heated comments separated -> calm drafts plus leave-alone notes -> you send only what helps -> compare how the thread settles.
+
 ## Keep it running
 
 This drafts one pile, once. For a weekly ledger of the

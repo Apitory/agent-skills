@@ -42,6 +42,15 @@ next step. Plus the three counts above the table.
 - Never invent a deadline or an owner to fill a blank.
   Unknown stays unknown in the output.
 
+## Examples
+
+- Pain: Tasks are scattered and you cannot tell what is actually stuck.
+  Ask: "Here is my task list with dates. Ledger it by deadline and who each task waits on, and show how long each has sat still."
+  Flow: Ledger by deadline and waits-on -> stuck tasks named with their blocker -> nudge or decide the oldest first -> compare still-days next week.
+- Pain: Everything feels urgent, so nothing gets finished first.
+  Ask: "Sort these tasks into do-first, waiting, and can-wait. Show the counts and the one task to start with."
+  Flow: Three piles with counts -> one starting task picked -> finish or unblock it -> re-sort and watch the do-first pile shrink.
+
 ## Keep it running
 
 This ledgers one list, once. For a weekly ledger of the work

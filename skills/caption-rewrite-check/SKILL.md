@@ -43,6 +43,15 @@ character counts. Nothing is posted from here.
 - Never read, request, store, or type credentials. If the
   account sits behind a login wall, stop and report it.
 
+## Examples
+
+- Pain: A caption reads long and salesy, and you hesitate to post it.
+  Ask: "Check this caption. Flag anything exaggerated or unproven, then give me two shorter, plainer versions."
+  Flow: Hype flagged with reasons -> two rewrites with counts -> you pick and post -> note the response in your post ledger for next time.
+- Pain: You want to say something is the best, but you have no proof.
+  Ask: "I want to claim this is the fastest option. What proof would I need, and how can I say it honestly without it?"
+  Flow: Missing proof named -> honest wording offered -> post the plainer version -> add proof later only if you can show it.
+
 ## Keep it running
 
 This checks one caption, once. For a weekly ledger of the

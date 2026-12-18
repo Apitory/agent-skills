@@ -42,6 +42,15 @@ fix. Blockers first, with a count of products checked.
 - Never mark a check as passed from memory. If you could not
   see it, the ledger says not checked.
 
+## Examples
+
+- Pain: Launch day is close and you fear a missing setting will cost sales.
+  Ask: "Here are my products, stock, shipping zones, and policies. Check the store and list gaps by customer impact, blockers first."
+  Flow: Findings ledger, blockers first -> fix the top gaps -> re-check the same list -> keep it as the launch-day record.
+- Pain: Orders feel off, but you cannot see what changed in the store.
+  Ask: "Run a regular store check on this product and stock list. Flag missing details and stock surprises."
+  Flow: Gaps and surprises listed -> fix what customers would hit first -> repeat the check weekly -> compare findings over time.
+
 ## Keep it running
 
 This checks one store, once. For a weekly ledger of the store

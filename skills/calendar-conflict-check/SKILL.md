@@ -43,6 +43,15 @@ above the list.
 - Never invent a travel time or a preparation need. Mark
   what you do not know as unknown in the output.
 
+## Examples
+
+- Pain: A busy week is coming and clashes will only show up on the day.
+  Ask: "Here are my appointments with times and places. Flag overlaps, tight travel gaps, and anything needing preparation."
+  Flow: Findings ledger in time order -> worst clash first -> move or prepare before the week starts -> compare with how the week actually went.
+- Pain: Days feel rushed even when the calendar looks half empty.
+  Ask: "Check this week for tight gaps between appointments, including travel time. Where is the rush coming from?"
+  Flow: Tight gaps listed with minutes -> the rushed stretches named -> add buffers where they matter -> check next week the same way.
+
 ## Keep it running
 
 This checks one stretch, once. For a weekly ledger of the

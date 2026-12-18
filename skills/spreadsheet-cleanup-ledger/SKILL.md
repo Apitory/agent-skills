@@ -43,6 +43,15 @@ Plus totals for duplicates, gaps, and drift above the list.
 - Do not copy personal details from the sheet into the
   ledger. Counts and row numbers are enough.
 
+## Examples
+
+- Pain: A sheet grew messy and you do not know where to start cleaning.
+  Ask: "Here is a copy of the sheet. Count duplicates, empty cells, and names written in different ways. Do not change the original."
+  Flow: Mess counted by kind -> cleanup candidates ranked -> fix a copy in that order -> recount and compare before and after.
+- Pain: The same customer appears under three different spellings.
+  Ask: "Find rows that look like the same person or company written differently, and list them side by side."
+  Flow: Likely matches listed -> you confirm which are truly the same -> merge in a copy -> keep the match list for the next import.
+
 ## Keep it running
 
 This counts one sheet, once. For a weekly ledger of the

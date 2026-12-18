@@ -41,6 +41,15 @@ and the missing-receipt list go with the table.
 - Never invent an amount, a purpose, or a receipt. What
   is missing stays marked missing in the output.
 
+## Examples
+
+- Pain: Receipts piled up before a report and some are missing.
+  Ask: "Here is my expense list with dates, amounts, and receipt status. Total each kind and list duplicates and missing receipts."
+  Flow: Totals by kind -> duplicates and missing receipts flagged -> find or note the missing ones -> keep the ledger with the report.
+- Pain: Tax time comes and card records do not match your notes.
+  Ask: "Ledger these expenses by month and kind. Show where card records and my notes disagree."
+  Flow: Monthly totals -> disagreements listed -> resolve the largest first -> compare next month before it piles up.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the
