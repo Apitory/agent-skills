@@ -242,6 +242,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [photo-loss-check](skills/photo-loss-check/SKILL.md) | Before phone replacement; after scares | Photo sets by place | Loss check with copy counts and rescue order | Recover deleted photos or delete anything |
 | [legal-deadline-index](skills/legal-deadline-index/SKILL.md) | Papers piling up; renewals; official notices | Documents with dates and kinds | Deadline index with warning windows | Give legal advice or interpret clauses |
 
+| [lead-response-triage](skills/lead-response-triage/SKILL.md) | New inquiries are waiting and order matters | Lead list with time, source, and request text | Ranked list, draft replies, follow-up times | Sending messages or promising price and dates |
+| [quote-followup-ledger](skills/quote-followup-ledger/SKILL.md) | Quotes have been sent and replies are pending | Quote list with amounts and sent dates | Aged ledger, draft nudges, next follow-up dates | Changing prices or accepting work for you |
+| [unpaid-invoice-check](skills/unpaid-invoice-check/SKILL.md) | Invoices are past due and cash flow matters | Unpaid invoice list with amounts and due dates | Ranked overdue list and draft chase notes | Collecting payment or taking legal steps |
+| [invoice-mismatch-check](skills/invoice-mismatch-check/SKILL.md) | A supplier bill needs checking before payment | Invoice plus order, quote, or delivery note | Match report, disputed total, draft query | Paying the bill or filing a formal dispute |
+| [contract-renewal-watch](skills/contract-renewal-watch/SKILL.md) | Contracts and subscriptions renew on scattered dates | Contract list with costs, end dates, notice periods | Renewal calendar, decision deadlines, draft notes | Signing or cancelling contracts for you |
+| [document-expiry-watch](skills/document-expiry-watch/SKILL.md) | Permits, certificates, or insurance may lapse | Document list with holders and expiry dates | Urgency list, owners, draft reminders | Renewing documents or certifying compliance |
+| [stockout-priority](skills/stockout-priority/SKILL.md) | Stock is low and reorder choices compete for cash | Stock, daily sales, and lead times per item | Ranked reorder list with suggested quantities | Placing orders or promising availability |
+| [deadstock-alert](skills/deadstock-alert/SKILL.md) | Stock sits unsold while cash and space are tight | Item list with cost, quantity, last sale date | Ranked deadstock list and clearance plan | Final pricing, write-offs, or disposal |
+| [supplier-price-drift](skills/supplier-price-drift/SKILL.md) | Margins shrink and supplier prices may have crept up | Current and past prices with dates | Drift report ranked by extra cost, draft queries | Renegotiating contracts or switching suppliers |
+| [shift-gap-fill](skills/shift-gap-fill/SKILL.md) | Shifts are unfilled and cover is needed soon | Open shifts plus staff availability and skills | Ranked cover options and draft ask messages | Assigning shifts or breaking rest and hours rules |
+| [complaint-first-response](skills/complaint-first-response/SKILL.md) | A complaint just arrived and needs a first reply | Complaint text and your service rules | Draft reply and internal fact checklist | Admitting legal fault or approving compensation |
+| [audit-evidence-index](skills/audit-evidence-index/SKILL.md) | An audit or evidence request has arrived | Request list and available documents | Evidence index, gap list, cover draft | Creating evidence or certifying compliance |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -437,10 +450,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [photo-loss-check](skills/photo-loss-check/SKILL.md) | My phone is dying and ten years of photos are on it. | "Here is where my photos live. Check copy counts and draft the rescue order." |
 | [legal-deadline-index](skills/legal-deadline-index/SKILL.md) | Contracts and notices are piling up unread. | "Here are the documents with dates. Index every deadline by date and kind." |
 
+| [lead-response-triage](skills/lead-response-triage/SKILL.md) | Three quote requests arrived overnight and two look urgent | "Sort these leads and draft replies" |
+| [quote-followup-ledger](skills/quote-followup-ledger/SKILL.md) | Nine quotes are open and I do not know which to chase | "Rank my open quotes" |
+| [unpaid-invoice-check](skills/unpaid-invoice-check/SKILL.md) | Six invoices are overdue and cash is tight | "Who do I chase first" |
+| [invoice-mismatch-check](skills/invoice-mismatch-check/SKILL.md) | This invoice is higher than the quote | "Check it line by line" |
+| [contract-renewal-watch](skills/contract-renewal-watch/SKILL.md) | Our software contracts renew all through the year | "Build a renewal watch list" |
+| [document-expiry-watch](skills/document-expiry-watch/SKILL.md) | Staff certificates expire at different times | "Which renewals are urgent" |
+| [stockout-priority](skills/stockout-priority/SKILL.md) | Twenty items are low and cash covers only some | "What do I reorder first" |
+| [deadstock-alert](skills/deadstock-alert/SKILL.md) | The storeroom is full but best sellers have no space | "What is dead stock here" |
+| [supplier-price-drift](skills/supplier-price-drift/SKILL.md) | Food costs keep rising but orders look the same | "Where is the drift" |
+| [shift-gap-fill](skills/shift-gap-fill/SKILL.md) | Two weekend shifts are unfilled | "Who can cover them" |
+| [complaint-first-response](skills/complaint-first-response/SKILL.md) | A customer says the repair failed again | "Draft our first reply" |
+| [audit-evidence-index](skills/audit-evidence-index/SKILL.md) | An auditor sent 40 evidence requests | "Build our evidence index" |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-196 skills as one plugin:
+208 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
