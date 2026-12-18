@@ -10,6 +10,9 @@ AIコーディングエージェント向けの、小さくて監査済みのス
 | スキル | 内容 |
 |---|---|
 | [no-failure-loop](skills/no-failure-loop/SKILL.md) | 同じ失敗を繰り返すのを止める。同じ方法は2回まで。詰まったら公式ドキュメントとGitHubの既存解決策を探し、理由と制限を説明してから1回試し、うまくいったら記録する。委任時の指示文と「完了と言う前の点検」付き |
+| [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md) | CI履歴から本当にflakyなテストを見つけ、失敗回数と再実行で無駄になった時間で順位付けする。証拠が先、隔離は最後 |
+| [dependabot-triage](skills/dependabot-triage/SKILL.md) | 溜まったDependabot／Renovate PRを、リスクと手間で分けて安全なマージ順に並べる。並べるだけで、勝手にマージしない |
+| [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md) | レビュー待ちで止まっているPRと、待ち先・待ち日数を一覧化し、待ち時間順に並べる。責めるのではなく待ちを名指しする |
 
 ## インストール
 

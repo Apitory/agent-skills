@@ -11,6 +11,9 @@ Small, audited skills for AI coding agents. One pain per skill, plain Markdown, 
 | Skill | What it does |
 |---|---|
 | [no-failure-loop](skills/no-failure-loop/SKILL.md) | Stops an agent from retrying the same failing method. Two attempts, then search official docs and GitHub, explain, try once, record what worked. Includes a delegation clause and a "before saying done" check. |
+| [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md) | Finds which tests are actually flaky from CI history and ranks them by rerun cost, with failure counts and wasted minutes. Evidence first, quarantine last. |
+| [dependabot-triage](skills/dependabot-triage/SKILL.md) | Triages a pile of open Dependabot or Renovate PRs into a safe merge order, grouped by risk and effort. Sorts the pile; merges nothing without your say-so. |
+| [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md) | Lists pull requests stuck waiting for review, who they are waiting on, and how long — ranked by waiting time. Names the wait, not the blame. |
 
 ## Install
 
