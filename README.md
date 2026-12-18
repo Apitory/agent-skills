@@ -203,6 +203,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [password-hygiene-check](skills/password-hygiene-check/SKILL.md) | Accounts multiply; breach notice | Account kinds, reuse honesty | Hygiene ledger with fix order | Read, store, or type passwords |
 | [backup-routine-ledger](skills/backup-routine-ledger/SKILL.md) | Files matter; backups are hope | File kinds, backup places | Routine ledger with restore dates | Back up, delete, or restore files |
 
+| [student-deadline-ledger](skills/student-deadline-ledger/SKILL.md) | Deadlines pile up; term starting | Assignments with due dates | Ledger by date with clash flags | Do homework or promise grades |
+| [new-employee-question-log](skills/new-employee-question-log/SKILL.md) | First months of a job | Questions and answers so far | Log with repeats and starter manual | Judge performance or message coworkers |
+| [manager-feedback-prep](skills/manager-feedback-prep/SKILL.md) | Before reviews or hard talks | Dated notes per person | Prep sheet with drafted points | Rate performance or decide pay |
+| [part-time-shift-swap](skills/part-time-shift-swap/SKILL.md) | Shift clashes with life | Shifts, coworkers by role | Swap ledger with drafted requests | Message coworkers or change roster |
+| [cram-school-ledger](skills/cram-school-ledger/SKILL.md) | Cram school evenings collide | Class days, homework, schedules | Ledger with pickup duty | Do homework or judge the child |
+| [club-budget-ledger](skills/club-budget-ledger/SKILL.md) | Fees, events, treasurer handover | Receipts and fee records | Budget ledger with balance | Collect money or audit anyone |
+| [dorm-life-check](skills/dorm-life-check/SKILL.md) | Moving into a dorm; friction starts | Room setup, friction points | Ledger with draft agreements | Enforce rules or settle disputes |
+| [internship-application-ledger](skills/internship-application-ledger/SKILL.md) | Application season | Targets and deadlines | Ledger by deadline and stage | Apply or promise an offer |
+| [thesis-progress-ledger](skills/thesis-progress-ledger/SKILL.md) | Thesis term; writing stalls | Chapters, data, feedback notes | Progress ledger with targets | Write thesis or invent results |
+| [retirement-life-plan-memo](skills/retirement-life-plan-memo/SKILL.md) | Retirement nearing or started | Income kinds, fixed costs | Memo with rhythm and unknowns | Give financial advice |
+| [grandchild-visit-plan](skills/grandchild-visit-plan/SKILL.md) | Before visits or holidays | Ages, interests, parent rules | Visit plan with backup | Judge parenting or override rules |
+| [hospital-visit-prep](skills/hospital-visit-prep/SKILL.md) | Before appointments or referrals | Symptoms, medicines, past results | Prep sheet with top questions | Diagnose or interpret results |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -359,10 +372,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [password-hygiene-check](skills/password-hygiene-check/SKILL.md) | I use two passwords everywhere and a breach notice just arrived. | "Help me build a password hygiene ledger by account kind. I will not share any passwords." |
 | [backup-routine-ledger](skills/backup-routine-ledger/SKILL.md) | My photos live on one laptop and I keep meaning to back them up. | "Here is what I have and where. Build a backup routine ledger with cycles." |
 
+| [student-deadline-ledger](skills/student-deadline-ledger/SKILL.md) | Three reports are due the same week and I found out today. | "Here are my assignments and due dates. Ledger them and flag the clash weeks." |
+| [new-employee-question-log](skills/new-employee-question-log/SKILL.md) | I keep asking where things are and feel like a burden. | "Here are my questions from this month. Ledger them and flag the repeats." |
+| [manager-feedback-prep](skills/manager-feedback-prep/SKILL.md) | Reviews are coming and I only remember last week. | "Here are my notes on each person. Ledger dated examples and flag the gaps." |
+| [part-time-shift-swap](skills/part-time-shift-swap/SKILL.md) | My exam lands on my shift and nobody owes me a favor. | "Here are my shifts and coworkers by role. Draft swap requests with offers back." |
+| [cram-school-ledger](skills/cram-school-ledger/SKILL.md) | Homework from cram school keeps slipping to Sunday night. | "Here are class days and homework. Ledger state by subject and flag heavy days." |
+| [club-budget-ledger](skills/club-budget-ledger/SKILL.md) | Our treasurer graduates and nobody knows the real balance. | "Here are receipts and fee records. Ledger them and reconcile the balance." |
+| [dorm-life-check](skills/dorm-life-check/SKILL.md) | My roommate and I keep clashing over cleaning and guests. | "Here is our room setup and friction points. Draft agreements and chore turns." |
+| [internship-application-ledger](skills/internship-application-ledger/SKILL.md) | Twenty applications and I lost track of deadlines. | "Here are my targets and deadlines. Ledger them by date and stage." |
+| [thesis-progress-ledger](skills/thesis-progress-ledger/SKILL.md) | My thesis is all research and no chapters. | "Here are my chapters and data state. Ledger both and set weekly writing targets." |
+| [retirement-life-plan-memo](skills/retirement-life-plan-memo/SKILL.md) | Retirement is next year and everything feels vague. | "Here are my income kinds and fixed costs. Draft a plain monthly memo." |
+| [grandchild-visit-plan](skills/grandchild-visit-plan/SKILL.md) | Visits end with everyone tired and screens winning. | "Here are ages and interests. Draft one anchor activity with a quiet backup." |
+| [hospital-visit-prep](skills/hospital-visit-prep/SKILL.md) | I always forget my main question at the hospital. | "Here are my symptoms and medicines. Draft a prep sheet with top questions." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-160 skills as one plugin:
+172 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

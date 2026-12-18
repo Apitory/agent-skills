@@ -339,6 +339,31 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [backup-routine-ledger](skills/backup-routine-ledger/SKILL.md): Ledger what is backed up, where, and when it was last restored in a test. Use when photos, documents, or work files matter and backups are a hope. Can ledger sources, destinations, cycles, and restore-test dates; cannot back up, delete, or restore anything itself, or judge what is worth keeping.
   - Full version: https://apitory.com
 
+- [student-deadline-ledger](skills/student-deadline-ledger/SKILL.md): Ledger student assignment deadlines across classes so nothing is discovered the night before. Use when deadlines pile up, a term starts, or grades slip from late work. Can ledger subjects, due dates, weight, and state; cannot do the homework, submit anything, or promise grades.
+  - Full version: https://apitory.com
+- [new-employee-question-log](skills/new-employee-question-log/SKILL.md): Log a new employee questions, answers, and who to ask, so the same question is not asked three times. Use in the first months of a job, after onboarding, or when everything is unwritten rules. Can ledger questions, answers, and owners; cannot judge performance, message coworkers, or replace asking a human.
+  - Full version: https://apitory.com
+- [manager-feedback-prep](skills/manager-feedback-prep/SKILL.md): Prepare manager feedback talks from dated notes so praise and corrections are specific, not vibes. Use before one-on-ones, reviews, or a hard conversation. Can ledger examples, dates, and agreed next steps; cannot rate performance, decide promotion or pay, or deliver the feedback.
+  - Full version: https://apitory.com
+- [part-time-shift-swap](skills/part-time-shift-swap/SKILL.md): Draft part-time shift swap requests and track who owes whom a shift. Use when a shift clashes with school, family, or another job. Can ledger shifts, swap candidates, and favors owed; cannot message coworkers, change the official roster, or guarantee approval.
+  - Full version: https://apitory.com
+- [cram-school-ledger](skills/cram-school-ledger/SKILL.md): Ledger cram school homework, class days, and pickup times so evenings stop colliding. Use when a child starts cram school, homework slips, or pickups get missed. Can ledger classes, homework state, and pickup duty; cannot do the homework, message teachers, or judge the child.
+  - Full version: https://apitory.com
+- [club-budget-ledger](skills/club-budget-ledger/SKILL.md): Ledger a club or circle budget so fees, receipts, and balances survive officer changes. Use when collecting fees, planning an event, or handing over treasurer duty. Can ledger income, spending, and receipts by event; cannot collect money, hold funds, or audit anyone.
+  - Full version: https://apitory.com
+- [dorm-life-check](skills/dorm-life-check/SKILL.md): Check dorm life basics so shared rooms, laundry, and quiet hours stop causing friction. Use when moving into a dorm, sharing a room, or complaints start. Can ledger shared items, chores, and agreements; cannot enforce rules, message roommates, or settle disputes.
+  - Full version: https://apitory.com
+- [internship-application-ledger](skills/internship-application-ledger/SKILL.md): Ledger internship applications, deadlines, and interview stages so none expire quietly. Use during application season, when replies scatter across inboxes. Can ledger companies, deadlines, and stages without personal details; cannot apply, write essays for you, or promise an offer.
+  - Full version: https://apitory.com
+- [thesis-progress-ledger](skills/thesis-progress-ledger/SKILL.md): Ledger thesis or research progress so chapters, data, and advisor feedback stop drifting. Use during a thesis term, before advisor meetings, or when writing stalls. Can ledger chapters, tasks, and feedback state; cannot write the thesis, invent results, or promise graduation.
+  - Full version: https://apitory.com
+- [retirement-life-plan-memo](skills/retirement-life-plan-memo/SKILL.md): Memo retirement life plans across money, health routines, housing, and time, in plain order. Use when retirement nears, after leaving work, or when days feel unstructured. Can ledger income kinds, fixed costs, and weekly rhythm; cannot give financial advice, predict markets, or decide for you.
+  - Full version: https://apitory.com
+- [grandchild-visit-plan](skills/grandchild-visit-plan/SKILL.md): Plan grandchild visits so time together is easy, safe, and not exhausting for anyone. Use before visits, holidays, or when grandchildren age into new interests. Can ledger interests, allergies noted by parents, and activity ideas; cannot judge parenting, message family, or replace parent rules.
+  - Full version: https://apitory.com
+- [hospital-visit-prep](skills/hospital-visit-prep/SKILL.md): Prepare hospital visits so symptoms, medicines, and questions are not forgotten in the room. Use before appointments, referrals, or when several doctors are involved. Can ledger symptoms with dates, medicine names, and questions; cannot diagnose, interpret results, or give medical advice.
+  - Full version: https://apitory.com
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -643,6 +668,31 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - password-hygiene-check: Pain: I got a password manager and do not know where to start. Ask: "Here are my account kinds. Ledger reuse and two-factor status and order the fixes." Flow: Kinds listed -> risks ranked -> mail first -> sittings planned.
 - backup-routine-ledger: Pain: My photos live on one laptop and I keep meaning to back them up. Ask: "Here is what I have and where. Build a backup routine ledger with cycles." Flow: Sources listed -> destinations mapped -> single points flagged -> rhythm drafted.
 - backup-routine-ledger: Pain: I have backups everywhere and trust none of them. Ask: "Here are my backup places and dates. Ledger restore tests and flag the unverified ones." Flow: Places listed -> tests dated -> unverified flagged -> test order drafted.
+
+- student-deadline-ledger: Pain: Three reports are due the same week and I found out today. Ask: "Here are my assignments and due dates. Ledger them and flag the clash weeks." Flow: Assignments listed -> dates sorted -> clashes flagged -> first steps named.
+- student-deadline-ledger: Pain: I keep losing small points for late homework. Ask: "Here is my late work this term. Ledger it by subject and show the pattern." Flow: Late items listed -> subjects counted -> pattern named -> weekly review set.
+- new-employee-question-log: Pain: I keep asking where things are and feel like a burden. Ask: "Here are my questions from this month. Ledger them and flag the repeats." Flow: Questions listed -> repeats flagged -> answers written -> manual drafted.
+- new-employee-question-log: Pain: Onboarding ended and I still do not know the unwritten rules. Ask: "Here is what confused me this week. Sort it into tools, people, and rules." Flow: Confusions listed -> kinds sorted -> owners named -> questions drafted.
+- manager-feedback-prep: Pain: Reviews are coming and I only remember last week. Ask: "Here are my notes on each person. Ledger dated examples and flag the gaps." Flow: Notes listed -> dates checked -> gaps flagged -> points drafted.
+- manager-feedback-prep: Pain: A hard conversation keeps getting postponed. Ask: "Here is what happened and when. Draft it as observation, effect, and ask." Flow: Facts listed -> labels removed -> ask drafted -> date set.
+- part-time-shift-swap: Pain: My exam lands on my shift and nobody owes me a favor. Ask: "Here are my shifts and coworkers by role. Draft swap requests with offers back." Flow: Shifts listed -> candidates matched -> requests drafted -> favors tracked.
+- part-time-shift-swap: Pain: I covered three shifts and got none back. Ask: "Here is my swap history. Ledger favors owed and draft a fair ask." Flow: History listed -> balance counted -> ask drafted -> roster checked.
+- cram-school-ledger: Pain: Homework from cram school keeps slipping to Sunday night. Ask: "Here are class days and homework. Ledger state by subject and flag heavy days." Flow: Classes listed -> homework counted -> heavy days flagged -> week rebalanced.
+- cram-school-ledger: Pain: Pickups get missed when work runs late. Ask: "Here are class end times and our schedules. Draft pickup duty with backups." Flow: End times listed -> duty assigned -> backups named -> week checked.
+- club-budget-ledger: Pain: Our treasurer graduates and nobody knows the real balance. Ask: "Here are receipts and fee records. Ledger them and reconcile the balance." Flow: Records listed -> events separated -> balance checked -> handover drafted.
+- club-budget-ledger: Pain: Event spending always exceeds the fees collected. Ask: "Here are past events with costs and fees. Ledger the gap per event." Flow: Events listed -> gaps counted -> fee math drafted -> next event capped.
+- dorm-life-check: Pain: My roommate and I keep clashing over cleaning and guests. Ask: "Here is our room setup and friction points. Draft agreements and chore turns." Flow: Setup listed -> friction named -> agreements drafted -> turns assigned.
+- dorm-life-check: Pain: Shared food keeps disappearing from the fridge. Ask: "Here is what we share and buy. Ledger communal versus personal items." Flow: Items listed -> kinds separated -> labels planned -> costs split.
+- internship-application-ledger: Pain: Twenty applications and I lost track of deadlines. Ask: "Here are my targets and deadlines. Ledger them by date and stage." Flow: Targets listed -> dates sorted -> stages marked -> week planned.
+- internship-application-ledger: Pain: Interviews clash with classes every week. Ask: "Here are interview dates and my class schedule. Flag the clashes." Flow: Dates listed -> clashes flagged -> reschedule drafts made -> week checked.
+- thesis-progress-ledger: Pain: My thesis is all research and no chapters. Ask: "Here are my chapters and data state. Ledger both and set weekly writing targets." Flow: Chapters listed -> gap named -> targets set -> advisor date planned.
+- thesis-progress-ledger: Pain: Advisor feedback keeps contradicting itself in my memory. Ask: "Here are meeting notes with dates. Ledger what was agreed each time." Flow: Notes listed -> agreements dated -> changes tracked -> questions drafted.
+- retirement-life-plan-memo: Pain: Retirement is next year and everything feels vague. Ask: "Here are my income kinds and fixed costs. Draft a plain monthly memo." Flow: Kinds listed -> costs totaled -> unknowns named -> questions assigned.
+- retirement-life-plan-memo: Pain: My days lost structure after leaving work. Ask: "Here is my current week. Map rhythm and empty time honestly." Flow: Week mapped -> empty time named -> anchors drafted -> review set.
+- grandchild-visit-plan: Pain: Visits end with everyone tired and screens winning. Ask: "Here are ages and interests. Draft one anchor activity with a quiet backup." Flow: Interests listed -> anchor picked -> backup drafted -> energy budgeted.
+- grandchild-visit-plan: Pain: I forget what each grandchild is into now. Ask: "Here are notes from past visits. Ledger interests and what worked." Flow: Notes listed -> interests updated -> boredom flagged -> next plan drafted.
+- hospital-visit-prep: Pain: I always forget my main question at the hospital. Ask: "Here are my symptoms and medicines. Draft a prep sheet with top questions." Flow: Symptoms dated -> medicines listed -> questions ranked -> documents ordered.
+- hospital-visit-prep: Pain: Several doctors and nobody sees the whole picture. Ask: "Here are my visits and results by date. Ledger the timeline for the next doctor." Flow: Visits listed -> timeline built -> gaps flagged -> summary drafted.
 
 ## License
 
