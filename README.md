@@ -216,6 +216,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [grandchild-visit-plan](skills/grandchild-visit-plan/SKILL.md) | Before visits or holidays | Ages, interests, parent rules | Visit plan with backup | Judge parenting or override rules |
 | [hospital-visit-prep](skills/hospital-visit-prep/SKILL.md) | Before appointments or referrals | Symptoms, medicines, past results | Prep sheet with top questions | Diagnose or interpret results |
 
+| [bakery-waste-ledger](skills/bakery-waste-ledger/SKILL.md) | Closing the shop; planning tomorrow's bake | Closing counts by item and day | Waste ledger with ratio and bake adjustment | Order ingredients or guarantee sales |
+| [flower-shop-order-ledger](skills/flower-shop-order-ledger/SKILL.md) | Taking orders; planning market buys | Orders with dates, sizes, states | Order ledger with stem counts and delivery draft | Order flowers or promise delivery times |
+| [bookstore-recommend-ledger](skills/bookstore-recommend-ledger/SKILL.md) | Choosing face-out titles; rotating shelves | Picks with spots, dates, sales | Recommend ledger with sell-through and rotation | Order stock or guarantee sales |
+| [repair-shop-intake-ledger](skills/repair-shop-intake-ledger/SKILL.md) | Accepting repairs; checking overdue jobs | Intake records with dates and states | Intake ledger with overdue flags and update drafts | Diagnose faults or quote prices |
+| [laundry-shop-tag-check](skills/laundry-shop-tag-check/SKILL.md) | Intake; before washing batches; pickup mismatch | Tag numbers, item kinds, dates | Tag ledger with gap, duplicate, overdue flags | Settle lost-item claims |
+| [barber-booking-ledger](skills/barber-booking-ledger/SKILL.md) | Taking bookings; planning the day | Bookings by time, chair, state | Booking ledger with overlaps and no-show counts | Message customers or take payment |
+| [clinic-reception-memo](skills/clinic-reception-memo/SKILL.md) | Planning the day; reception handover | Appointments by kind, room, state | Reception ledger with turn and wait flags | Give medical advice or diagnose |
+| [pet-salon-record](skills/pet-salon-record/SKILL.md) | Intake; before a groom; returning regulars | Visit records with coat and caution notes | Salon record with caution flags and overdue counts | Diagnose health problems |
+| [farm-stand-stock-ledger](skills/farm-stand-stock-ledger/SKILL.md) | Stocking the stand; planning harvest | Stock by crop, date, quantity | Stock ledger with age and sell-through | Promise freshness or certify safety |
+| [hotel-cleaning-check](skills/hotel-cleaning-check/SKILL.md) | Assigning floors; early check-ins; audits | Room states, priorities, inspection notes | Cleaning ledger with queue and missed-spot counts | Promise a room is ready |
+| [warehouse-pick-check](skills/warehouse-pick-check/SKILL.md) | Releasing pick waves; wrong-shipment checks | Pick lines, locations, error records | Pick ledger with gap and error-kind counts | Certify orders or direct equipment |
+| [construction-daily-report](skills/construction-daily-report/SKILL.md) | Day end; progress meetings; delay explanations | Work notes, deliveries, crew counts | Daily report draft with named delays | Judge safety or certify progress |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -385,10 +398,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [grandchild-visit-plan](skills/grandchild-visit-plan/SKILL.md) | Visits end with everyone tired and screens winning. | "Here are ages and interests. Draft one anchor activity with a quiet backup." |
 | [hospital-visit-prep](skills/hospital-visit-prep/SKILL.md) | I always forget my main question at the hospital. | "Here are my symptoms and medicines. Draft a prep sheet with top questions." |
 
+| [bakery-waste-ledger](skills/bakery-waste-ledger/SKILL.md) | Every evening the same three breads are left over. | "Here are this week's closing counts by item. Ledger the waste and show which bake counts to trim." |
+| [flower-shop-order-ledger](skills/flower-shop-order-ledger/SKILL.md) | Mother's Day orders pile up and I fear one will slip. | "Here are the orders with dates and sizes. Ledger them and flag anything missing." |
+| [bookstore-recommend-ledger](skills/bookstore-recommend-ledger/SKILL.md) | The recommendation shelf has not changed in two months. | "Here are the current picks with start dates and sales. Ledger them and flag what to rotate." |
+| [repair-shop-intake-ledger](skills/repair-shop-intake-ledger/SKILL.md) | Items sit for weeks and customers call before we notice. | "Here are intake records with dates and states. Ledger them and flag the overdue ones." |
+| [laundry-shop-tag-check](skills/laundry-shop-tag-check/SKILL.md) | A customer says a shirt is missing and we cannot trace it. | "Here are intake tags and finished items. Match them and flag every gap." |
+| [barber-booking-ledger](skills/barber-booking-ledger/SKILL.md) | Saturday double-bookings keep happening at the same hour. | "Here are Saturday bookings by chair. Ledger them and flag overlaps." |
+| [clinic-reception-memo](skills/clinic-reception-memo/SKILL.md) | Afternoon appointments always start late. | "Here are appointment times, kinds, and room states. Ledger where the delay builds." |
+| [pet-salon-record](skills/pet-salon-record/SKILL.md) | A nervous dog returns and nobody remembers what calmed him. | "Here are past visit records for this pet. Summarize cautions and what worked." |
+| [farm-stand-stock-ledger](skills/farm-stand-stock-ledger/SKILL.md) | Leafy greens wilt unsold every week. | "Here are stock and sales by crop and day. Ledger sell-through and flag the wilt pattern." |
+| [hotel-cleaning-check](skills/hotel-cleaning-check/SKILL.md) | Early check-ins keep getting rooms that are not ready. | "Here are room states and arrival times. Ledger the queue by priority." |
+| [warehouse-pick-check](skills/warehouse-pick-check/SKILL.md) | Wrong items keep shipping from one aisle. | "Here are mispick records by location and kind. Ledger the pattern." |
+| [construction-daily-report](skills/construction-daily-report/SKILL.md) | A delay dispute needs last Tuesday's facts. | "Here are the daily notes for that week. Ledger work, deliveries, and delays by day." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-172 skills as one plugin:
+184 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
