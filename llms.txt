@@ -13,7 +13,7 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - credentials: never read, requested, stored, or typed
 - default_mode: read-only (delete/merge/send/submit/pay require explicit human confirmation)
 - license: MIT (inspired-by sources credited in one line per skill)
-- size: one pain per skill, at most 80 lines
+- size: one pain per skill, kept as short as the job allows
 
 ## Skills
 - [no-failure-loop](skills/no-failure-loop/SKILL.md): Stop an AI coding agent from retrying the same failing method. Use when a task, command, build, login, or submission fails, when work is delegated, or before reporting anything as done. Can cap retries at two, force a search of official docs and GitHub, and require evidence before "done"; cannot fix the root cause itself or grant missing access.

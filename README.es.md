@@ -13,7 +13,7 @@ Herramientas para mejorar tu trabajo junto con tu IA. El trabajo lo hace tu IA; 
 - **Credenciales intactas.** Ninguna instrucción lee, pide, guarda ni escribe credenciales. Ante un muro de acceso, la skill se detiene y lo informa.
 - **Solo lectura por defecto.** Borrar, fusionar, enviar, presentar o pagar siempre requiere confirmación humana explícita primero.
 - **Licencia y fuentes declaradas.** Todo MIT. Si una skill se inspiró en otra, la fuente y su licencia se citan en una línea.
-- **Pequeñas a propósito.** Una tarea por skill, máximo 80 líneas. Lo bastante cortas para leerlas enteras antes de confiar.
+- **Pequeñas a propósito.** Un problema por skill, tan corto como el trabajo lo permite.
 
 ## Instalación
 

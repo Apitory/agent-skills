@@ -29,8 +29,8 @@ whole and check the wording against them before installing anything:
   paying always needs explicit human confirmation first.
 - **License and sources stated.** MIT throughout. Where a skill was inspired
   by an existing one, the source and its license are credited in one line.
-- **Small on purpose.** One pain per skill, at most 80 lines (the longest
-  today is 59). Short enough to read whole before you trust it.
+- **Small on purpose.** One pain per skill, kept as short as the job
+  allows. If you're unsure, ask your AI to read one before installing.
 
 If a skill ever breaks one of these, that is a bug. Please report it.
 
