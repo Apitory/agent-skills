@@ -72,6 +72,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [pantry-stock-ledger](skills/pantry-stock-ledger/SKILL.md) | Food expires unused; shopping buys doubles | Shelf list with amounts and expiry dates | Stock ledger, use-first list, shopping list from gaps | Order groceries or pay for anything |
 | [job-application-ledger](skills/job-application-ledger/SKILL.md) | Applications pile up across sites; replies get lost | Company, role, date, stage (no personal details) | Ledger by stage with waiting days and next step | Apply, send messages, promise a hire |
 | [contract-reading-check](skills/contract-reading-check/SKILL.md) | A contract is long; signing or renewal is near | Contract text, no personal details | Money clauses, binding dates, unclear clauses, ranked questions | Give legal advice; sign anything |
+| [subscription-audit-ledger](skills/subscription-audit-ledger/SKILL.md) | Card charges pile up; a trial may have turned paid; before a yearly renewal | Repeating charges with amounts and dates, no card numbers | Ledger with monthly and yearly totals, forgotten ones ranked for review | Cancel, pay, or log in to any service |
+| [home-maintenance-ledger](skills/home-maintenance-ledger/SKILL.md) | Something broke; a season change is coming; warranties are ending | Receipts, notes, and dates of repairs and checks | Ledger by item with ages, overdue checks, warranties ending soon | Book tradespeople, order parts, judge safety |
+| [pet-care-ledger](skills/pet-care-ledger/SKILL.md) | A vet visit is coming; a vaccination is due; feeding feels off | Visit, vaccination, food, and weight notes with dates | Dated history with next due dates and recent changes named | Diagnose, prescribe, replace a veterinarian |
+| [gift-planning-ledger](skills/gift-planning-ledger/SKILL.md) | Birthdays and holidays approach; gift spending feels out of hand | Past gifts given and received, occasions, rough costs | Ledger by person with totals, thank-yous owed, next dates and budgets | Buy, wrap, or send anything |
+| [moving-checklist-ledger](skills/moving-checklist-ledger/SKILL.md) | A move date is set; paperwork, utilities, and packing compete | Move date, contracts, letters, room list | Tasks by deadline with blockers, this week first, box list by room | File forms, book movers, change contracts |
+| [habit-ledger](skills/habit-ledger/SKILL.md) | A habit keeps starting and stopping; motivation feels unreliable | Daily marks and short notes | Weekly counts, repeating blocker named, one change for next week | Judge your health; replace professional advice |
 
 ## Examples
 
@@ -98,11 +104,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [pantry-stock-ledger](skills/pantry-stock-ledger/SKILL.md) | Food expires unused while shopping buys doubles. | "Here is what is on my shelves with rough amounts and expiry dates. Ledger it and build a use-first list." |
 | [job-application-ledger](skills/job-application-ledger/SKILL.md) | Applications piled up across sites and replies get lost. | "Here are my applications with company, role, date, and stage, no personal details. Ledger them and show what needs action first." |
 | [contract-reading-check](skills/contract-reading-check/SKILL.md) | A long contract arrived and signing is near. | "Here is the contract text, no personal details. Ledger the clauses that cost money or lock me in, and what is unclear." |
+| [subscription-audit-ledger](skills/subscription-audit-ledger/SKILL.md) | Card charges keep coming and you cannot name half of them. | "Here are my repeating charges with amounts and dates, no card numbers. Ledger them and show which ones I may have forgotten." |
+| [home-maintenance-ledger](skills/home-maintenance-ledger/SKILL.md) | Something broke and nobody remembers when it was last fixed. | "Here are my repair receipts and notes with dates. Ledger them by item and show how old each big thing is." |
+| [pet-care-ledger](skills/pet-care-ledger/SKILL.md) | The vet asks when the appetite changed and you cannot say. | "Here are my notes on feeding, weight, and vet visits with dates. Ledger them and show what changed and when." |
+| [gift-planning-ledger](skills/gift-planning-ledger/SKILL.md) | A birthday is near and you cannot remember last year's gift. | "Here are the gifts I gave this person over the years with dates. Ledger them so I do not repeat myself." |
+| [moving-checklist-ledger](skills/moving-checklist-ledger/SKILL.md) | The move date is set and fifty procedures compete for attention. | "Here is my move date and everything I know so far. Build a ledger of tasks by deadline and show this week first." |
+| [habit-ledger](skills/habit-ledger/SKILL.md) | A habit starts strong every Monday and dies by Thursday. | "Here are my daily marks and notes for three weeks. Ledger them and show what the missed days have in common." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-34 skills as one plugin:
+40 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
