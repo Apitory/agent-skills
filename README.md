@@ -6,7 +6,7 @@ Small skills for AI coding agents, checked against the promises below before rel
 
 Small parts that make your AI a little smarter at one job. They contain no dangerous programs, and no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
 
-[日本語版 README](README.ja.md)
+[日本語版 README](README.ja.md) · [README en español](README.es.md) · [繁體中文版 README](README.zh-TW.md)
 
 ## Clean by design
 
@@ -58,6 +58,9 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [meeting-action-ledger](skills/meeting-action-ledger/SKILL.md) | A meeting ended; nobody is sure what was agreed | Meeting notes | Decisions, actions with owner and deadline, open questions apart | Decide for the group; send reminders |
 | [invoice-ledger](skills/invoice-ledger/SKILL.md) | Invoices piled up; cannot tell what is late | Invoice list with amounts and due dates | Ledger by due date with overdue and due-soon totals | Pay or approve payments; chase anyone |
 | [spreadsheet-cleanup-ledger](skills/spreadsheet-cleanup-ledger/SKILL.md) | A sheet grew messy; do not know where to start | A copy or export of the sheet | Counts of duplicates, gaps, spelling drift, ranked fixes | Edit, merge, or delete rows in the original |
+| [email-inbox-ledger](skills/email-inbox-ledger/SKILL.md) | Unread mail piled up; cannot tell what needs a reply | Subjects, dates, senders (no personal details) | Three piles with counts, longest wait first, one next step each | Send, delete, archive, or file mail |
+| [calendar-conflict-check](skills/calendar-conflict-check/SKILL.md) | A busy week is coming; checking for clashes before they happen | Appointments with times and places | Findings ledger of overlaps, tight gaps, missing preparation | Move, cancel, or book events |
+| [expense-ledger](skills/expense-ledger/SKILL.md) | Receipts piled up before a report or tax time | Expense list with dates, amounts, receipt status | Totals by kind, duplicate flags, missing-receipt list | Pay, claim, or submit expenses |
 
 ## Install
 

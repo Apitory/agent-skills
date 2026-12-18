@@ -15,7 +15,6 @@ Small parts that make your AI a little smarter at one job. They contain no dange
 - size: one pain per skill, at most 80 lines
 
 ## Skills
-
 - [no-failure-loop](skills/no-failure-loop/SKILL.md): Stop an AI coding agent from retrying the same failing method. Use when a task, command, build, login, or submission fails, when work is delegated, or before reporting anything as done. Can cap retries at two, force a search of official docs and GitHub, and require evidence before "done"; cannot fix the root cause itself or grant missing access.
   - Full version: https://apitory.com
 - [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md): Find which tests are actually flaky from CI history and rank them by rerun cost. Use when CI fails intermittently, when a build passes on rerun, or when someone asks which test to quarantine or fix first. Can list flaky candidates with failure counts and wasted minutes; cannot prove a test is flaky from a single failure or fix the root cause for you.
@@ -59,6 +58,12 @@ Small parts that make your AI a little smarter at one job. They contain no dange
 - [meeting-action-ledger](skills/meeting-action-ledger/SKILL.md): Turn meeting notes into a simple list of what was decided, who does what, and by when. Use when a meeting ended and nobody is sure what was agreed. Can separate decisions, actions, and open questions; cannot decide for the group or send reminders to anyone.
   - Full version: https://apitory.com
 - [spreadsheet-cleanup-ledger](skills/spreadsheet-cleanup-ledger/SKILL.md): Count the mess in a spreadsheet, such as duplicate rows, empty cells, and names written in different ways. Use when a sheet has grown messy and you do not know where to start. Can list cleanup candidates in order; cannot change the original sheet for you.
+  - Full version: https://apitory.com
+- [calendar-conflict-check](skills/calendar-conflict-check/SKILL.md): Check a list of appointments for overlaps, tight travel gaps, and missing preparation, as one simple ledger. Use when a busy week is coming and you want to spot trouble before it happens. Can flag clashes and short gaps in order; cannot move, cancel, or book anything for you.
+  - Full version: https://apitory.com
+- [email-inbox-ledger](skills/email-inbox-ledger/SKILL.md): Sort a crowded inbox into a simple list of what needs a reply, what is waiting, and what can be filed away. Use when unread mail has piled up and you cannot tell what matters. Can rank the pile by waiting time and next step; cannot send, delete, or file any mail for you.
+  - Full version: https://apitory.com
+- [expense-ledger](skills/expense-ledger/SKILL.md): Turn a pile of expenses into a simple list sorted by kind, with duplicates and missing receipts flagged. Use when receipts and card records have piled up before a report or tax time. Can total each kind and name what is missing; cannot pay, claim, or submit anything for you.
   - Full version: https://apitory.com
 
 ## License

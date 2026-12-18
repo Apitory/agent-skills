@@ -1,0 +1,47 @@
+---
+name: expense-ledger
+description: Turn a pile of expenses into a simple list sorted by kind, with duplicates and missing receipts flagged. Use when receipts and card records have piled up before a report or tax time. Can total each kind and name what is missing; cannot pay, claim, or submit anything for you.
+---
+
+# Expense Ledger
+
+Expenses pile up quietly. The same receipt gets entered
+twice, one has no proof, and nobody notices until the
+report is due. A plain list makes all three visible.
+
+## Steps
+
+1. Start from what you have. A list, a spreadsheet, or
+   copies of receipts. Leave out card numbers, account
+   numbers, and personal details.
+2. For each expense, write four facts. The date, what it
+   was for, the amount, and whether a receipt exists.
+   Unknown facts stay unknown instead of guessed.
+3. Group by kind, such as travel, food, tools, or fees.
+   Keep currencies separate and total each group.
+4. Flag likely duplicates where date, amount, and purpose
+   all match. Flag missing receipts in their own list.
+5. End with the largest group total and the count of
+   missing receipts. Those two lines guide the cleanup.
+
+## Output
+
+A ledger grouped by kind. Each line has the date, purpose,
+amount, and receipt status. Group totals, duplicate flags,
+and the missing-receipt list go with the table.
+
+## Stop conditions
+
+- Never pay, claim, submit, or approve any expense. Those
+  actions need explicit human confirmation, every time.
+- Never copy card numbers, account numbers, or personal
+  details into the ledger. Amounts and dates are enough.
+- Never read, request, store, or type credentials. If the
+  records sit behind a login wall, stop and report it.
+- Never invent an amount, a purpose, or a receipt. What
+  is missing stays marked missing in the output.
+
+## Keep it running
+
+This ledgers one pile, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com

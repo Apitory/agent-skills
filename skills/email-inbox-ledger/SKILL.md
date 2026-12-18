@@ -1,0 +1,47 @@
+---
+name: email-inbox-ledger
+description: Sort a crowded inbox into a simple list of what needs a reply, what is waiting, and what can be filed away. Use when unread mail has piled up and you cannot tell what matters. Can rank the pile by waiting time and next step; cannot send, delete, or file any mail for you.
+---
+
+# Email Inbox Ledger
+
+A full inbox hides the few mails that matter. The urgent
+ones are rarely the newest; they are the ones still waiting
+for an answer nobody wrote down.
+
+## Steps
+
+1. Start from a list you can share safely. Subjects, dates,
+   and senders are enough. Leave out private addresses,
+   account numbers, and the body of personal mail.
+2. Put each mail in one of three piles. Needs a reply,
+   waiting on someone else, or safe to file away. If you
+   cannot tell, mark it unknown instead of guessing.
+3. For the reply pile, write who it waits on and how many
+   days it has waited. Sort the longest wait first.
+4. Count each pile. Note the oldest mail that still needs
+   a reply. Those numbers show how big the job really is.
+5. Draft replies only if asked, and keep drafts apart from
+   the ledger so nothing looks sent when it is not.
+
+## Output
+
+A ledger in three piles. Each line has the subject, the
+date, days waited, and the one next step. Pile counts and
+the oldest waiting reply go above the list.
+
+## Stop conditions
+
+- Never send, delete, archive, or file any mail. Those
+  actions need explicit human confirmation, every time.
+- Never copy personal details, private addresses, or mail
+  bodies into the ledger. Subjects and dates are enough.
+- Never read, request, store, or type credentials. If the
+  inbox sits behind a login wall, stop and report the wall.
+- Never invent a deadline or a promise in a mail you have
+  not read. Unknown stays unknown in the output.
+
+## Keep it running
+
+This sorts one pile, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com

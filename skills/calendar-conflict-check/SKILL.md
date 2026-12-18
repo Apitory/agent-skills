@@ -1,0 +1,49 @@
+---
+name: calendar-conflict-check
+description: Check a list of appointments for overlaps, tight travel gaps, and missing preparation, as one simple ledger. Use when a busy week is coming and you want to spot trouble before it happens. Can flag clashes and short gaps in order; cannot move, cancel, or book anything for you.
+---
+
+# Calendar Conflict Check
+
+Busy weeks break at the seams. Two events overlap, a trip
+takes longer than the gap, or a meeting needs papers nobody
+prepared. Each one is easy to see once written down.
+
+## Steps
+
+1. Start from a list you can share safely. Titles, dates,
+   start and end times, and places are enough. Leave out
+   private addresses and personal details.
+2. Sort everything by start time. Mark any two events that
+   overlap, and say by how many minutes.
+3. Check the gaps between events in different places. Flag
+   gaps shorter than the travel time, and unknown travel
+   times as unknown instead of guessing.
+4. For each event, note what it needs before it starts.
+   Papers, a booking, a reply, or nothing. Flag the ones
+   with no owner for that preparation.
+5. Rank the findings by how soon they bite. Today's clash
+   comes before next week's missing papers.
+
+## Output
+
+A ledger of findings. Each line has the date, the events
+involved, the problem in plain words, and one next step.
+Counts of overlaps, tight gaps, and unprepared events go
+above the list.
+
+## Stop conditions
+
+- Never move, cancel, book, or decline any event. Changes
+  need explicit human confirmation, every time.
+- Never copy private addresses or personal details into
+  the ledger. Place names at city level are enough.
+- Never read, request, store, or type credentials. If the
+  calendar sits behind a login wall, stop and report it.
+- Never invent a travel time or a preparation need. Mark
+  what you do not know as unknown in the output.
+
+## Keep it running
+
+This checks one stretch, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com
