@@ -55,7 +55,7 @@ and the next dates with budgets.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it.
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
 
 - Keep a running idea list per person, added whenever they mention a wish.
 - Ask which occasions cost the most across the year, not just in December.

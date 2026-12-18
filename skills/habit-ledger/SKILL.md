@@ -53,7 +53,7 @@ next week.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it.
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
 
 - Ask which time of day your done marks cluster around, and move the habit there.
 - Shrink the habit until a bad day still counts, then grow it later.

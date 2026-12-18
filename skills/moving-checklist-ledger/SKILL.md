@@ -56,7 +56,7 @@ room with what goes in each.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it.
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
 
 - Ask which tasks must finish before the old place is handed back.
 - List every place that holds your address, so updates miss none of them.

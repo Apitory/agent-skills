@@ -54,7 +54,7 @@ ranked review list with the forgotten ones named first.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it.
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
 
 - Ask which three subscriptions you would miss least if they vanished tomorrow.
 - Compare two services that do the same job and keep only the one you open.

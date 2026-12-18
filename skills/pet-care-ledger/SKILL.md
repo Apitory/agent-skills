@@ -55,7 +55,7 @@ named in plain words.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it.
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
 
 - Ask whether weight is drifting up or down across the last few visits.
 - Note which food agreed with your pet and which did not, with dates.
