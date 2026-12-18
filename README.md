@@ -8,18 +8,18 @@ Small, audited skills for AI coding agents. One pain per skill, plain Markdown, 
 
 ## Skills
 
-| Skill | What it does |
-|---|---|
-| [no-failure-loop](skills/no-failure-loop/SKILL.md) | Stops an agent from retrying the same failing method. Two attempts, then search official docs and GitHub, explain, try once, record what worked. Includes a delegation clause and a "before saying done" check. |
-| [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md) | Finds which tests are actually flaky from CI history and ranks them by rerun cost, with failure counts and wasted minutes. Evidence first, quarantine last. |
-| [dependabot-triage](skills/dependabot-triage/SKILL.md) | Triages a pile of open Dependabot or Renovate PRs into a safe merge order, grouped by risk and effort. Sorts the pile; merges nothing without your say-so. |
-| [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md) | Lists pull requests stuck waiting for review, who they are waiting on, and how long — ranked by waiting time. Names the wait, not the blame. |
-| [find-agent-skills](skills/find-agent-skills/SKILL.md) | Finds an existing agent skill for a task and checks its license, length, and safety before installing. Popular is not the same as checked. |
-| [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | Builds a duty roster from members, period, and constraints, then counts each person's load and flags gaps and imbalance. |
-| [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md) | Turns open issues into a ledger of who each waits on, for how long, and the one next action. Reads and ranks; closes nothing. |
-| [safe-browser-check](skills/safe-browser-check/SKILL.md) | Checks a web page read-only against a stated expectation and leaves evidence. Looks and reports; logs in, submits, and buys nothing. |
-| [airtable-base-health](skills/airtable-base-health/SKILL.md) | Scores an Airtable base from an export: duplicates, empty key fields, stale records, ranked fixes. Counts the mess; edits nothing. |
-| [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md) | Ledgers HubSpot cleanup candidates from exports: duplicates, stale records, unused properties. Candidates only; deletes and merges nothing. |
+| Skill | Use when | Input | Output | Cannot |
+|---|---|---|---|---|
+| [no-failure-loop](skills/no-failure-loop/SKILL.md) | A task, command, build, login, or submission fails; delegating work; before reporting done | Error output, methods already tried | Stop-or-switch decision, recorded fix, evidence check | Fix the root cause; grant missing access |
+| [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md) | CI fails intermittently; a build passes on rerun; choosing what to quarantine first | CI run history per test | Flaky candidates ranked by failure count and wasted minutes | Prove flakiness from one failure; fix the root cause |
+| [dependabot-triage](skills/dependabot-triage/SKILL.md) | Dependency PRs have piled up; deciding merge order; before a release | Open Dependabot/Renovate PR list | Merge order grouped by risk and effort | Merge anything; guarantee no breaking changes |
+| [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md) | PRs feel stuck; before a standup or release; deciding what needs a nudge | Open PR list with reviewers and dates | PRs ranked by waiting time with the named blocker | Review code; approve; judge whether a PR should merge |
+| [find-agent-skills](skills/find-agent-skills/SKILL.md) | "Is there a skill for X"; before writing a new skill; a skill pack looks too big to trust | Task description, candidate skill listings | Shortlist with license, line count, safety notes, one recommendation | Install or run third-party code; vouch for it |
+| [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | A rotation has gaps; the same people keep getting picked; a new period needs filling | Member list, period, constraints | Draft roster with per-person load counts, gaps, imbalance | Notify people; write to a calendar; settle fairness disputes |
+| [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md) | Issues feel stuck; before a release or triage meeting; unclear which issues are blocked | Open GitHub issue list with dates and assignees | Ledger of waiting-on, waiting days, and one next action per issue | Fix, close, label, or comment on any issue |
+| [safe-browser-check](skills/safe-browser-check/SKILL.md) | "Is it up"; "did the page change"; confirming what a site shows before acting | URL and a stated expectation | Expected vs observed note with screenshot or quoted evidence | Log in; submit forms; buy; change anything on the site |
+| [airtable-base-health](skills/airtable-base-health/SKILL.md) | An Airtable base feels messy; before a cleanup; "how bad is it" | CSV export per table or pasted records | Per-table counts of duplicates, empty key fields, stale rows; ranked fixes | Connect to Airtable; edit records; judge business correctness |
+| [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md) | A HubSpot portal feels bloated; before a migration; "what can we remove" | Exports of contacts, companies, deals, property list | Cleanup ledger: duplicates, stale records, unused properties with counts | Delete, merge, or edit anything in HubSpot |
 
 ## Install
 

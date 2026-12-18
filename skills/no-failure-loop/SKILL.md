@@ -1,6 +1,6 @@
 ---
 name: no-failure-loop
-description: Stop an AI coding agent from retrying the same failing method. Use when a task, command, build, login, or submission fails, when work is delegated, or before reporting anything as done.
+description: Stop an AI coding agent from retrying the same failing method. Use when a task, command, build, login, or submission fails, when work is delegated, or before reporting anything as done. Can cap retries at two, force a search of official docs and GitHub, and require evidence before "done"; cannot fix the root cause itself or grant missing access.
 ---
 
 # No Failure Loop

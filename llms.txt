@@ -1,0 +1,31 @@
+# Apitory Agent Skills
+
+Small, audited skills for AI coding agents. One pain per skill, plain Markdown, no scripts, no credential access, read-only by default.
+Install: npx skills add Apitory/agent-skills
+
+## Skills
+
+- [no-failure-loop](skills/no-failure-loop/SKILL.md): Stop an AI coding agent from retrying the same failing method. Use when a task, command, build, login, or submission fails, when work is delegated, or before reporting anything as done. Can cap retries at two, force a search of official docs and GitHub, and require evidence before "done"; cannot fix the root cause itself or grant missing access.
+  - Full version: https://apitory.com
+- [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md): Find which tests are actually flaky from CI history and rank them by rerun cost. Use when CI fails intermittently, when a build passes on rerun, or when someone asks which test to quarantine or fix first. Can list flaky candidates with failure counts and wasted minutes; cannot prove a test is flaky from a single failure or fix the root cause for you.
+  - Full version: https://apitory.com
+- [dependabot-triage](skills/dependabot-triage/SKILL.md): Triage a pile of open Dependabot or Renovate PRs into a safe merge order. Use when dependency PRs have piled up, when someone asks what to merge first, or before a release. Can group updates by risk and effort with a merge order; cannot merge anything for you or guarantee an update has no breaking changes.
+  - Full version: https://apitory.com
+- [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md): List pull requests stuck waiting for review, who they are waiting on, and how long. Use when PRs feel stuck, before a standup or release, or when someone asks what needs a nudge. Can rank stuck PRs by waiting time and name the blocker; cannot review the code, approve anything, or judge whether a PR should merge.
+  - Full version: https://apitory.com
+- [find-agent-skills](skills/find-agent-skills/SKILL.md): Find an existing agent skill for a task and check its license, length, and safety before installing. Use when someone asks "is there a skill for X", before writing a new skill from scratch, or when a skill pack looks too big to trust. Can search listings, read the SKILL.md and LICENSE, and shortlist candidates; cannot install, run, or vouch for third-party code.
+  - Full version: https://github.com/Apitory/agent-skills
+- [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md): Build a duty roster (on-call, cleaning, support rotation) from a member list, a period, and constraints, then count each person's load. Use when a rotation has gaps, the same people keep getting picked, or a new period needs filling. Can draft the roster and flag imbalance and unfilled slots; cannot notify people, write to a calendar, or settle disputes about fairness.
+  - Full version: https://apitory.com
+- [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md): Turn a pile of open GitHub issues into a ledger of who each one waits on, for how long, and the next single action. Use when issues feel stuck, before a release or triage meeting, or when nobody knows which issues are actually blocked. Can classify and rank open issues by waiting time; cannot fix, close, label, or comment on any issue.
+  - Full version: https://apitory.com
+- [safe-browser-check](skills/safe-browser-check/SKILL.md): Check the live state of a web page read-only and leave evidence of what was seen. Use when someone asks "is it up", "did the page change", or "confirm what the site shows" before acting. Can open, read, screenshot, and compare against a stated expectation; cannot log in, submit forms, buy, or change anything on the site.
+  - Full version: https://apitory.com
+- [airtable-base-health](skills/airtable-base-health/SKILL.md): Score the health of an Airtable base from an export or pasted records — duplicates, empty fields, stale rows. Use when a base feels messy, before a cleanup, or when someone asks "how bad is it". Can count problems per table and rank fixes by effort; cannot connect to Airtable, edit records, or judge whether a record is business-correct.
+  - Full version: https://apitory.com
+- [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md): Build a cleanup ledger for a HubSpot portal from exports — duplicate contacts and companies, unused properties, stale deals. Use when a portal feels bloated, before a migration, or when someone asks "what can we remove". Can list candidates with counts and last-activity dates; cannot delete, merge, or edit anything in HubSpot.
+  - Full version: https://apitory.com
+
+## License
+
+MIT. Built by Apitory: https://apitory.com

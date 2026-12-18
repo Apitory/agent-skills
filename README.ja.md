@@ -7,18 +7,18 @@ AIコーディングエージェント向けの、小さくて監査済みのス
 
 ## スキル一覧
 
-| スキル | 内容 |
-|---|---|
-| [no-failure-loop](skills/no-failure-loop/SKILL.md) | 同じ失敗を繰り返すのを止める。同じ方法は2回まで。詰まったら公式ドキュメントとGitHubの既存解決策を探し、理由と制限を説明してから1回試し、うまくいったら記録する。委任時の指示文と「完了と言う前の点検」付き |
-| [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md) | CI履歴から本当にflakyなテストを見つけ、失敗回数と再実行で無駄になった時間で順位付けする。証拠が先、隔離は最後 |
-| [dependabot-triage](skills/dependabot-triage/SKILL.md) | 溜まったDependabot／Renovate PRを、リスクと手間で分けて安全なマージ順に並べる。並べるだけで、勝手にマージしない |
-| [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md) | レビュー待ちで止まっているPRと、待ち先・待ち日数を一覧化し、待ち時間順に並べる。責めるのではなく待ちを名指しする |
-| [find-agent-skills](skills/find-agent-skills/SKILL.md) | やりたいことに合う既存skillを探し、入れる前にライセンス・長さ・安全性を確認する。人気と確認済みは別物 |
-| [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | メンバー・期間・制約から当番表を作り、各人の負担を数えて空席と偏りを名指しする |
-| [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md) | 溜まったissueを、待ち先・待ち日数・次の一手の台帳にする。読んで並べるだけ、勝手に閉じない |
-| [safe-browser-check](skills/safe-browser-check/SKILL.md) | Webページを読み取り専用で、事前に述べた期待と照らして確認し証拠を残す。見るだけで、ログイン・送信・購入はしない |
-| [airtable-base-health](skills/airtable-base-health/SKILL.md) | Airtableのエクスポートから重複・空欄・古いレコードを数えて健康度を出す。数えるだけで、編集しない |
-| [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md) | HubSpotのエクスポートから重複・滞留・未使用プロパティの掃除候補を台帳化する。候補を出すだけで、削除・マージしない |
+| Skill | Use when | Input | Output | Cannot |
+|---|---|---|---|---|
+| [no-failure-loop](skills/no-failure-loop/SKILL.md) | 作業・コマンド・ビルド・ログイン・提出が失敗した時、委任時、完了報告の前 | エラー出力、試した方法 | 止める/切り替える判断、記録、証拠確認 | 根本原因の修正、権限の付与 |
+| [flaky-test-ledger](skills/flaky-test-ledger/SKILL.md) | CIが時々落ちる時、再実行で通った時、隔離の優先順位を決める時 | テストごとのCI履歴 | 失敗回数と無駄時間で順位付けしたflaky候補 | 1回の失敗でflakyと断定、根本原因の修正 |
+| [dependabot-triage](skills/dependabot-triage/SKILL.md) | 依存関係PRが溜まった時、マージ順を決める時、リリース前 | 未マージのDependabot/Renovate PR一覧 | リスクと手間で分けたマージ順 | マージ実行、破壊的変更なしの保証 |
+| [stale-pr-ledger](skills/stale-pr-ledger/SKILL.md) | PRが止まって見える時、朝会・リリース前、催促先を決める時 | レビュアーと日付付きの未マージPR一覧 | 待ち時間順のPR一覧と待ち先 | コードレビュー、承認、マージ可否の判断 |
+| [find-agent-skills](skills/find-agent-skills/SKILL.md) | 「X用のskillある？」と聞かれた時、新規作成の前、大きなskill集を疑う時 | やりたいこと、候補skillの一覧 | ライセンス・行数・安全性付きの候補表と推薦1つ | 第三者コードのインストール・実行・保証 |
+| [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | 当番表に空席がある時、同じ人に偏る時、新しい期間を埋める時 | メンバー一覧、期間、制約 | 負担回数・空席・偏り付きの当番表案 | 本人への通知、カレンダー書き込み、公平さの裁定 |
+| [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md) | issueが止まって見える時、リリース・仕分け会議の前、ブロック状況が不明な時 | 日付と担当付きの未解決issue一覧 | 待ち先・待ち日数・次の一手の台帳 | issueの修正、クローズ、ラベル付け、コメント |
+| [safe-browser-check](skills/safe-browser-check/SKILL.md) | 「生きてる？」「ページ変わった？」と確認する時、行動前の現状確認 | URLと事前に述べた期待 | 期待と実測の対比メモ、スクリーンショット等の証拠 | ログイン、フォーム送信、購入、サイトの変更 |
+| [airtable-base-health](skills/airtable-base-health/SKILL.md) | Airtableが散らかって見える時、掃除の前、被害規模を知りたい時 | テーブルごとのCSVエクスポート、または貼り付けたレコード | 重複・空欄・古い行の数と、優先順位付きの直し方 | Airtableへの接続、レコード編集、業務上の正しさの判断 |
+| [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md) | HubSpotが膨らんで見える時、移行の前、消せるものを知りたい時 | コンタクト・会社・取引・プロパティ一覧のエクスポート | 重複・滞留・未使用プロパティの候補台帳（件数付き） | HubSpot内の削除、マージ、編集 |
 
 ## インストール
 
