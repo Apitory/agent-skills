@@ -165,6 +165,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [local-spot-find](skills/local-spot-find/SKILL.md) | Search results overwhelm; want somewhere nearby | Preferences and candidate listings you paste | Short list with visit notes | Scrape sites; guarantee hours |
 | [monthly-reflect](skills/monthly-reflect/SKILL.md) | Month vanished; what actually happened | Your notes, calendar scraps, diary lines | Wins, lessons, one next focus | Decide your direction; force motivation |
 
+| [wedding-plan-ledger](skills/wedding-plan-ledger/SKILL.md) | The date is set; vendors and family requests multiply | Quotes, contracts, payments, guest counts | Ledger of balances, deadlines, open decisions | Book, pay, or settle family disputes |
+| [baby-routine-log](skills/baby-routine-log/SKILL.md) | Nights blur; care is shared; a checkup is near | Feed, sleep, and diaper times | Daily log with totals and longest stretch | Judge growth or give medical advice |
+| [elder-care-memo](skills/elder-care-memo/SKILL.md) | Care is shared; visits multiply; notes scatter | Visit notes, contacts, prescribed list | Care memo with decisions and open questions | Judge treatment or adjust medicine |
+| [car-maintenance-ledger](skills/car-maintenance-ledger/SKILL.md) | Inspection nears; a trip approaches; paper piles up | Receipts, mileage, due dates | History ledger with dues flagged | Diagnose faults or judge safety |
+| [insurance-doc-check](skills/insurance-doc-check/SKILL.md) | Renewal nears; life changed; coverage feels vague | Policy text, no personal details | Checklist of coverage, exclusions, questions | Judge adequacy or give legal advice |
+| [tax-doc-organize](skills/tax-doc-organize/SKILL.md) | Filing nears; income has several sources | Income kinds, last year's list | Checklist with arrivals and gaps | File taxes or judge deductions |
+| [language-roleplay](skills/language-roleplay/SKILL.md) | Travel nears; meetings switch language; study stalls | Scene, level, goal phrases | Session with corrections and kept phrases | Certify fluency or judge pronunciation |
+| [presentation-rehearsal](skills/presentation-rehearsal/SKILL.md) | A talk is scheduled; Q and A looms; timing slips | Outline, audience, time limit | Timings, hard questions, weak-answer ledger | Guarantee applause or present for you |
+| [resume-story](skills/resume-story/SKILL.md) | Applying soon; experience reads small | Roles, dates, episodes you recall | Resume lines with honest results | Invent experience or guarantee interviews |
+| [one-on-one-prep](skills/one-on-one-prep/SKILL.md) | Meetings drift; a hard topic postpones | Topics, evidence, last agreements | Prep page with opening line and ledger | Read minds or guarantee outcomes |
+| [shift-fairness-check](skills/shift-fairness-check/SKILL.md) | Fairness complaints repeat; a draft is ready | Draft schedule, hard-slot definitions | Load counts, rest flags, swap drafts | Judge labor law or settle disputes |
+| [warranty-tracker](skills/warranty-tracker/SKILL.md) | Gear piles up; something broke; papers scatter | Receipts, purchase dates, warranty terms | Expiry ledger with closing flags | File claims or judge coverage |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -283,10 +296,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [local-spot-find](skills/local-spot-find/SKILL.md) | Forty cafes near me and I always end up at the same one. | "Here are my preferences and ten candidates I found. Rank them and plan a Saturday walk." |
 | [monthly-reflect](skills/monthly-reflect/SKILL.md) | October vanished and I feel I did nothing. | "Here are my notes and calendar scraps. Build my reflection with wins and one focus." |
 
+| [wedding-plan-ledger](skills/wedding-plan-ledger/SKILL.md) | Three vendors quoted, two deposits paid, and I cannot say what is still owed. | "Here are our vendor quotes, contracts, and payments so far. Ledger balances and deadlines." |
+| [baby-routine-log](skills/baby-routine-log/SKILL.md) | My partner asks when the baby last fed and neither of us knows. | "Here are today's rough times for feeds and naps. Build a simple log we can both keep." |
+| [elder-care-memo](skills/elder-care-memo/SKILL.md) | Three siblings, three versions of what the doctor said. | "Here are our visit notes. Build one memo with decisions and open questions we all share." |
+| [car-maintenance-ledger](skills/car-maintenance-ledger/SKILL.md) | The inspection sticker says next month and I know nothing else. | "Here are my service receipts and the current mileage. Ledger the history and flag what is due." |
+| [insurance-doc-check](skills/insurance-doc-check/SKILL.md) | Renewal letter arrived and I do not know what I am paying for. | "Here is the policy text, no personal details. Checklist coverage, exclusions, and renewal terms." |
+| [tax-doc-organize](skills/tax-doc-organize/SKILL.md) | Freelance income, a job, and investments. Paper everywhere. | "Here are my income kinds and last year's document list. Build this year's checklist." |
+| [language-roleplay](skills/language-roleplay/SKILL.md) | Trip in a month and my phrases freeze at the counter. | "Play a cafe cashier. I will order in Spanish, correct me gently after each exchange." |
+| [presentation-rehearsal](skills/presentation-rehearsal/SKILL.md) | Board presentation Friday and Q and A terrifies me. | "Here is my talk outline. Ask me the hardest likely questions one at a time." |
+| [resume-story](skills/resume-story/SKILL.md) | Ten years of work and my resume reads like a duty list. | "Interview me role by role. Pull out episodes and results, then draft the lines." |
+| [one-on-one-prep](skills/one-on-one-prep/SKILL.md) | Every one-on-one becomes a status report and my raise never comes up. | "Help me prepare. The main topic is compensation; draft my opening and evidence list." |
+| [shift-fairness-check](skills/shift-fairness-check/SKILL.md) | The same three people get every weekend and morale is dropping. | "Here is the draft schedule. Count weekends and nights per person and draft fairer swaps." |
+| [warranty-tracker](skills/warranty-tracker/SKILL.md) | The washing machine died and nobody knows if it is covered. | "Here are our appliance receipts. Ledger warranties and tell me what to check first." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-124 skills as one plugin:
+136 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
