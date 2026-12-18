@@ -108,6 +108,18 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [incident-note-calm](skills/incident-note-calm/SKILL.md) | An incident or near-miss must be recorded the same day | Rough memories, times, who was present (initials) | Timeline, seen versus guessed, actions, open questions | Diagnose; assign blame; replace official reporting |
 | [student-miss-pattern](skills/student-miss-pattern/SKILL.md) | The same mistake returns in new clothes | Recent wrong answers with correct ones, initials only | Miss groups with counts, biggest pattern, drills | Diagnose learning difficulties; promise grades |
 | [inventory-deadstock-note](skills/inventory-deadstock-note/SKILL.md) | Shelves full but cash thin; seasonal stock missed | Stock list with quantities and last-sold dates | Ranked dead stock, cost tied up, next moves | Predict sales; set prices; order stock |
+| [embarrassment-question-fix](skills/embarrassment-question-fix/SKILL.md) | A question keeps getting deleted before sending | Raw question, what you already tried | Two sendable versions, plain and softer | Answer it; promise the reaction |
+| [comparison-reality-check](skills/comparison-reality-check/SKILL.md) | Someone else's progress makes yours feel worthless | The comparison, facts you know, your last year | Knowns vs guesses, own timeline, one next step | Judge worth; diagnose feelings |
+| [perfectionism-stop-line](skills/perfectionism-stop-line/SKILL.md) | One more pass keeps delaying the finish | The work, its reader, the deadline | Finish test, time cap, parking list | Guarantee the result; judge quality |
+| [overwhelmed-noise-cut](skills/overwhelmed-noise-cut/SKILL.md) | Tabs and messages all feel urgent at once | Open tabs, messages, saved items | Three kept, rest parked with review dates | Read everything; decide your priorities |
+| [compliment-accept-short](skills/compliment-accept-short/SKILL.md) | Praise triggers deflection or apology | The compliment, the setting, your usual reply | Three one-line acceptances | Make praise feel true; judge sincerity |
+| [sunday-night-anchor](skills/sunday-night-anchor/SKILL.md) | Sunday dread eats the weekend | Monday schedule, current worries | First three moves, parked worries, shutdown time | Fix a hard job; diagnose anxiety |
+| [lunch-decision-narrow](skills/lunch-decision-narrow/SKILL.md) | Deciding lunch eats the break | Time, budget, usual places, yesterday's lunch | Three options and one pick | Order or pay; judge healthiness |
+| [season-closet-swap](skills/season-closet-swap/SKILL.md) | Season turned, dressing takes too long | Wardrobe list, fit notes, storage space | Store, repair, replace, release groups plus gaps | Judge style; discard for you |
+| [weekend-errand-route](skills/weekend-errand-route/SKILL.md) | Errands sprawl across the whole weekend | Errand list, places, opening hours | One ordered route, free block protected | Book or buy; check live traffic |
+| [year-end-doc-tracker](skills/year-end-doc-tracker/SKILL.md) | Year-end documents scatter all winter | Expected documents, senders, arrival months | Tracker with arrivals and missing flags | File taxes; judge deductions |
+| [repair-estimate-explain](skills/repair-estimate-explain/SKILL.md) | A repair quote feels high and unreadable | Estimate lines as given | Plain-words reading, flags, shop questions | Judge price; diagnose; negotiate |
+| [crop-work-log](skills/crop-work-log/SKILL.md) | Crop notes scatter across notebooks | Fields, crops, task notes, dates | Log by field and date, season summary | Advise chemicals; predict yield |
 
 ## Examples
 
@@ -170,11 +182,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [incident-note-calm](skills/incident-note-calm/SKILL.md) | A toddler fell at the park and the report is due today. | "Here is what I remember, unsorted. Build a calm incident note with timeline and seen versus guessed separated." |
 | [student-miss-pattern](skills/student-miss-pattern/SKILL.md) | Math scores stall despite more practice problems. | "Here are twenty recent wrong answers with the correct ones. Group the misses by kind and count them." |
 | [inventory-deadstock-note](skills/inventory-deadstock-note/SKILL.md) | The back shelf is full and the till is quiet. | "Here is my stock list with last-sold dates. Rank dead stock by days unsold and cost tied up." |
+| [embarrassment-question-fix](skills/embarrassment-question-fix/SKILL.md) | You have retyped a basic question four times and deleted it each time. | "Here is the question I am embarrassed to ask, and what I already checked. Make it short and plain enough to send." |
+| [comparison-reality-check](skills/comparison-reality-check/SKILL.md) | A former classmate posted a promotion and your own work suddenly feels pointless. | "I keep comparing myself to a classmate who got promoted. Help me separate what I know from what I am guessing, and list my own last year." |
+| [perfectionism-stop-line](skills/perfectionism-stop-line/SKILL.md) | A report has had six passes and the deadline is tonight. | "Here is my report draft and who reads it. Set a finish test and a parking list so I can send it tonight." |
+| [overwhelmed-noise-cut](skills/overwhelmed-noise-cut/SKILL.md) | Forty tabs are open and every one feels like it matters. | "Here are my open tabs and messages. Sort them by deadline and consequence, keep three for this week, park the rest." |
+| [compliment-accept-short](skills/compliment-accept-short/SKILL.md) | Someone praised your presentation and you listed everything that went wrong. | "Give me three short ways to accept praise for a presentation without deflecting or over-explaining." |
+| [sunday-night-anchor](skills/sunday-night-anchor/SKILL.md) | By Sunday afternoon you are already rehearsing Monday's meeting. | "Help me anchor Sunday night. Here is Monday's schedule and what I am dreading. Give me first moves and a shutdown time." |
+| [lunch-decision-narrow](skills/lunch-decision-narrow/SKILL.md) | Every day at noon the same debate burns twenty minutes. | "Here are my usual lunch places, budget, and time. Narrow today to three and pick one." |
+| [season-closet-swap](skills/season-closet-swap/SKILL.md) | The season turned and mornings now involve digging through wrong clothes. | "Help me plan a closet swap. Here is what I own, what fits, and the storage space I have." |
+| [weekend-errand-route](skills/weekend-errand-route/SKILL.md) | Saturday vanished into five separate trips and Sunday looks the same. | "Here are my weekend errands with places and opening hours. Build one route and protect Sunday afternoon." |
+| [year-end-doc-tracker](skills/year-end-doc-tracker/SKILL.md) | Every filing season starts with hunting statements across three inboxes. | "Here are the documents I usually need at year-end. Build a tracker with expected arrival months." |
+| [repair-estimate-explain](skills/repair-estimate-explain/SKILL.md) | A car repair quote has lines you do not understand and a total that stings. | "Here is the repair estimate, line by line. Explain each in plain words and flag anything vague." |
+| [crop-work-log](skills/crop-work-log/SKILL.md) | Planting dates live in three notebooks and last season is already blurry. | "Here are my fields and crops. Set up a work log I can keep in two minutes a day." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-70 skills as one plugin:
+82 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
