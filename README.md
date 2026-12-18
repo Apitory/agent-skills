@@ -64,6 +64,14 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 
 ## Install
 
+In Claude Code, add this repo as a plugin marketplace and install all
+25 skills as one plugin:
+
+```bash
+claude plugin marketplace add Apitory/agent-skills
+claude plugin install apitory-agent-skills@apitory
+```
+
 With the skills CLI (this runs that third-party CLI; copying the folder below avoids it):
 
 ```bash

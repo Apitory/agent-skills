@@ -1,0 +1,23 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "25 small, audited skills for AI agents. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Agent Skills",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "agent-skills",
+    "productivity",
+    "ledger",
+    "audit",
+    "triage"
+  ],
+  "license": "MIT",
+  "name": "apitory-agent-skills",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}
