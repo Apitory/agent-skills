@@ -133,6 +133,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [status-to-decision](skills/status-to-decision/SKILL.md) | Reports read but nothing decided; approval stalls | Status update or project notes | Decision brief with options and deadlines | Decide for the group; chase approvers |
 | [irregular-income-buffer](skills/irregular-income-buffer/SKILL.md) | Freelance or seasonal income swings | Past income by month, fixed costs | Buffer target and good-month rule | Predict income; give tax advice |
 | [manual-first-aid](skills/manual-first-aid/SKILL.md) | Appliance misbehaves; setup stalls; manual is huge | Symptom, error code, model kind | Manual search terms and checking order | Diagnose faults; judge warranty coverage |
+| [sleep-drift-reset](skills/sleep-drift-reset/SKILL.md) | Sleep drifted late; Mondays feel brutal; wake times slide | Recent bed and wake times, target wake time | Day-by-day reset schedule with anchors | Diagnose sleep disorders; promise better sleep |
+| [desk-stiffness-cue](skills/desk-stiffness-cue/SKILL.md) | Hours in one posture; breaks keep getting skipped | Work blocks, meeting pattern | Break plan with cue times and gentle movements | Diagnose pain; prescribe injury exercises |
+| [jargon-to-analogy](skills/jargon-to-analogy/SKILL.md) | Textbook stalls; terms pile up; words without pictures | A dense paragraph or concept | Everyday analogy, its limits, check questions | Guarantee the source; certify exam readiness |
+| [forgetting-curve-trim](skills/forgetting-curve-trim/SKILL.md) | Review queue huge; studying avoided; list feels like debt | Review topics, exam or goal date | Drop, once, keep piles plus daily set | Measure memory; guarantee exam results |
+| [transit-buffer-check](skills/transit-buffer-check/SKILL.md) | Tight transfers; unknown queues; one delay breaks the day | Itinerary legs and times | Risky legs flagged, buffers, fallbacks | Fetch live delays; guarantee connections |
+| [luggage-regret-list](skills/luggage-regret-list/SKILL.md) | Bag keeps growing; unworn items return; weight limits | Packing list, weather, plans | Keep, cut, buy-there piles with reasons | Weigh the bag; state airline rules as fact |
 
 ## Examples
 
@@ -220,11 +226,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [status-to-decision](skills/status-to-decision/SKILL.md) | Weekly reports are read, nodded at, and nothing ever gets approved. | "Here is this week's status update. Extract the decisions needed and frame them with deadlines." |
 | [irregular-income-buffer](skills/irregular-income-buffer/SKILL.md) | Freelance income swings from plenty to nothing and rent does not care. | "Here are my last twelve months of income and my fixed costs. Size a buffer and a good-month rule." |
 | [manual-first-aid](skills/manual-first-aid/SKILL.md) | The washing machine shows an error code and the manual is a brick. | "My washer shows code E21 and stopped mid-cycle. What should I search in the manual and check first?" |
+| [sleep-drift-reset](skills/sleep-drift-reset/SKILL.md) | Weekends push bedtime to 3 a.m. and Mondays feel wrecked. | "My sleep drifted two hours late over the holidays. Build a four-day reset back to a 7 a.m. wake time." |
+| [desk-stiffness-cue](skills/desk-stiffness-cue/SKILL.md) | I sit four hours straight and stand up feeling rusted. | "My work blocks are 9 to 12 and 1 to 5. Fit short movement breaks I will actually take." |
+| [jargon-to-analogy](skills/jargon-to-analogy/SKILL.md) | A networking chapter reads like alphabet soup and nothing sticks. | "Here is a paragraph on packet switching. Turn it into an everyday analogy and quiz me." |
+| [forgetting-curve-trim](skills/forgetting-curve-trim/SKILL.md) | My flashcard queue is 900 cards and I have stopped opening it. | "Here are my review topics and exam date. Sort them into drop, once, and keep, with a daily set." |
+| [transit-buffer-check](skills/transit-buffer-check/SKILL.md) | A twelve-minute transfer decides whether the whole day works. | "Here is my itinerary with a tight transfer. Flag the risks and add buffers that keep the day sane." |
+| [luggage-regret-list](skills/luggage-regret-list/SKILL.md) | My suitcase is full before shoes and the trip is four days. | "Here is my packing list, the weather, and our plans. Sort keep, cut, and buy-there." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-94 skills as one plugin:
+100 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

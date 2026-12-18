@@ -214,6 +214,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [manual-first-aid](skills/manual-first-aid/SKILL.md): Find the right page in a thick manual fast by describing the symptom and narrowing where to look. Use when an appliance misbehaves, when setup stalls, or when the manual is hundreds of pages. Can turn symptoms into search terms, section guesses, and a checking order; cannot diagnose faults, judge warranty coverage, or replace the manufacturer's instructions.
   - Full version: https://apitory.com
 
+- [sleep-drift-reset](skills/sleep-drift-reset/SKILL.md): Ease a drifted sleep schedule back over a few days with a small step-by-step reset plan. Use when weekends push bedtime late, when Monday mornings feel brutal, or when wake times keep sliding. Can build a gradual shift schedule from your recent sleep notes; cannot diagnose sleep disorders, treat insomnia, or replace medical advice.
+  - Full version: https://apitory.com
+- [desk-stiffness-cue](skills/desk-stiffness-cue/SKILL.md): Plan short movement breaks into long desk work so stiffness does not build up unnoticed. Use when hours pass in one posture, when shoulders and back feel locked, or when breaks keep getting skipped. Can fit gentle break cues and simple stretches around your work blocks; cannot diagnose pain, judge posture problems, or replace medical or physiotherapy advice.
+  - Full version: https://apitory.com
+- [jargon-to-analogy](skills/jargon-to-analogy/SKILL.md): Turn dense technical passages into everyday analogies plus check questions so reading keeps moving. Use when a textbook stalls, when terms pile up, or when you can repeat words without picturing them. Can restate a passage as a familiar scene and test understanding; cannot guarantee the source is right, certify exam readiness, or replace the original text.
+  - Full version: https://apitory.com
+- [forgetting-curve-trim](skills/forgetting-curve-trim/SKILL.md): Trim an overloaded review list into drop, review once, and keep piles so studying restarts. Use when flashcards number in the hundreds, when review feels like debt, or when you avoid opening the app. Can sort material by usefulness and recency into a small daily set; cannot measure memory, predict retention rates, or guarantee exam results.
+  - Full version: https://apitory.com
+- [transit-buffer-check](skills/transit-buffer-check/SKILL.md): Check a travel plan for tight transfers and waiting risks, then add realistic buffer time. Use when connections look optimistic, when queues are unknown, or when one delay would break the day. Can flag risky legs and suggest earlier starts or safer order; cannot fetch live delays, guarantee connections, or replace official timetables.
+  - Full version: https://apitory.com
+- [luggage-regret-list](skills/luggage-regret-list/SKILL.md): Cut just-in-case items from a packing list by matching clothes and gear to weather and plans. Use when the bag keeps growing, when past trips came home with unworn items, or when weight limits loom. Can sort items into keep, cut, and buy-there piles with reasons; cannot weigh your bag, know airline rules by heart, or guarantee comfort.
+  - Full version: https://apitory.com
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -381,6 +394,19 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - irregular-income-buffer: Pain: A great month always ends with spending that the next month regrets. Ask: "Here is this month's unusually good income. Help me split it between buffer, taxes set aside, and spending." Flow: Windfall listed -> buffer share set -> set-asides separated -> spending capped.
 - manual-first-aid: Pain: The washing machine shows an error code and the manual is a brick. Ask: "My washer shows code E21 and stopped mid-cycle. What should I search in the manual and check first?" Flow: Symptom described -> terms translated -> section guessed -> checks ordered.
 - manual-first-aid: Pain: A new router setup stalled and the guide assumes knowledge I lack. Ask: "Here is where the setup stopped and what the lights show. Walk me to the right manual section." Flow: Stall point named -> lights read -> section found -> steps resumed.
+
+- sleep-drift-reset: Pain: Weekends push bedtime to 3 a.m. and Mondays feel wrecked. Ask: "My sleep drifted two hours late over the holidays. Build a four-day reset back to a 7 a.m. wake time." Flow: Drift noted -> steps sized -> anchors set -> days reviewed.
+- sleep-drift-reset: Pain: Wake times slide later every day and work starts soon. Ask: "Here are my last five wake times. Plan small shifts to get me back before Monday." Flow: Times noted -> slide measured -> shifts planned -> review dated.
+- desk-stiffness-cue: Pain: I sit four hours straight and stand up feeling rusted. Ask: "My work blocks are 9 to 12 and 1 to 5. Fit short movement breaks I will actually take." Flow: Blocks mapped -> cues placed -> movements picked -> plan set.
+- desk-stiffness-cue: Pain: Break reminders fire during calls and I ignore them all. Ask: "Here is my meeting pattern. Place break cues where they will not collide with calls." Flow: Pattern read -> gaps found -> cues moved -> breaks kept.
+- jargon-to-analogy: Pain: A networking chapter reads like alphabet soup and nothing sticks. Ask: "Here is a paragraph on packet switching. Turn it into an everyday analogy and quiz me." Flow: Passage read -> parts named -> analogy built -> questions asked.
+- jargon-to-analogy: Pain: Finance terms blur together and the book stays shut. Ask: "Explain this paragraph on compound interest with a daily-life scene, then check me." Flow: Terms listed -> scene built -> leaks marked -> answers checked.
+- forgetting-curve-trim: Pain: My flashcard queue is 900 cards and I have stopped opening it. Ask: "Here are my review topics and exam date. Sort them into drop, once, and keep, with a daily set." Flow: List dumped -> piles sorted -> daily set sized -> trim dated.
+- forgetting-curve-trim: Pain: Language review eats the whole study session and new words stall. Ask: "Here is my vocabulary list by topic. Trim it to what daily conversation actually needs." Flow: Topics listed -> usefulness ranked -> keepers chosen -> sessions freed.
+- transit-buffer-check: Pain: A twelve-minute transfer decides whether the whole day works. Ask: "Here is my itinerary with a tight transfer. Flag the risks and add buffers that keep the day sane." Flow: Legs listed -> tight spot priced -> buffer added -> fallback written.
+- transit-buffer-check: Pain: Museum entry, train, and dinner are stacked with no slack. Ask: "Here is Saturday's plan. Where will queues eat us, and what should move earlier?" Flow: Plan read -> queues guessed -> order shifted -> slack restored.
+- luggage-regret-list: Pain: My suitcase is full before shoes and the trip is four days. Ask: "Here is my packing list, the weather, and our plans. Sort keep, cut, and buy-there." Flow: List dumped -> trip matched -> piles sorted -> bag lightened.
+- luggage-regret-list: Pain: I pack for every possible dinner and wear the same two outfits. Ask: "Here is what I packed last trip and what I wore. Build this trip's list from that evidence." Flow: History read -> unworn named -> list rebuilt -> regret cut.
 
 ## License
 
