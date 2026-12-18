@@ -429,6 +429,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [sensitive-file-check](skills/sensitive-file-check/SKILL.md): Scan a file list or document outline for secrets and personal details before sharing. Use when sending files outside the team. Can flag likely sensitive items; cannot guarantee a file is clean or redact it for you.
 - [job-post-clarity](skills/job-post-clarity/SKILL.md): Rewrite a job post so duties, hours, pay range, and must-haves are clear. Use when applicants keep misunderstanding the role. Can tighten wording and spot gaps; cannot promise applicants or judge hiring law.
 
+- [new-hire-onboard-ledger](skills/new-hire-onboard-ledger/SKILL.md): Build a day by day onboarding ledger with owners, access, and first tasks. Use when a new hire starts and setup depends on memory. Can sequence tasks and track readiness; cannot grant access or replace training.
+- [onboarding-gap-check](skills/onboarding-gap-check/SKILL.md): Audit a recent onboarding for missed steps, slow access, and unclear expectations. Use when new hires keep struggling in month one. Can compare plan against reality; cannot judge a person or fix culture alone.
+- [overtime-cause-digest](skills/overtime-cause-digest/SKILL.md): Group overtime hours by cause so fixes target the real driver. Use when overtime costs rise but reasons stay vague. Can tag causes and rank patterns; cannot judge pay rules or individual effort.
+- [staff-eval-brief](skills/staff-eval-brief/SKILL.md): Turn scattered work notes into a fair evaluation brief with evidence and gaps. Use when reviews rely on recent memory. Can organize examples by goal; cannot rate people for you or replace a manager talk.
+- [shift-handover-sheet](skills/shift-handover-sheet/SKILL.md): Turn end of shift notes into a clear handover with risks, tasks, and owners. Use when the next shift re-asks everything. Can structure notes and flag open risks; cannot watch the floor or confirm work done.
+- [shift-coverage-cost](skills/shift-coverage-cost/SKILL.md): Compare coverage options by cost, gaps, and fatigue risk before you roster. Use when filling shifts means guessing the cheapest safe option. Can model scenarios from your rates; cannot set pay or override labor rules.
+- [stock-reorder-alert](skills/stock-reorder-alert/SKILL.md): Flag items nearing reorder point using stock, daily use, and supplier lead time. Use when stockouts surprise you despite full shelves elsewhere. Can rank reorder urgency; cannot place orders or predict demand perfectly.
+- [spoilage-review](skills/spoilage-review/SKILL.md): Review spoiled or expired stock by cause, value, and repeat pattern. Use when waste costs feel high but nobody knows why. Can group causes and rank fixes; cannot judge food safety or extend expiry dates.
+- [waste-log-ledger](skills/waste-log-ledger/SKILL.md): Keep a simple daily waste ledger with item, amount, reason, and cost. Use when waste is tossed without any record. Can structure entries and weekly totals; cannot weigh waste or audit your bins.
+- [repeat-customer-gap](skills/repeat-customer-gap/SKILL.md): Find past customers who stopped returning and plan respectful win-back touches. Use when revenue depends on new customers alone. Can rank lapsed buyers and draft messages; cannot contact people without permission or promise return.
+- [review-collect-flow](skills/review-collect-flow/SKILL.md): Design a polite flow that asks happy customers for reviews at the right moment. Use when good work earns no public reviews. Can time asks and draft wording; cannot buy reviews or filter out unhappy customers.
+- [review-recovery-note](skills/review-recovery-note/SKILL.md): Draft calm public replies to negative reviews and plan the private fix. Use when a bad review stings and replies sound defensive. Can structure apology, facts, and next step; cannot remove reviews or admit legal liability for you.
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -883,6 +896,31 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - sensitive-file-check: Pain: A report draft names staff in passing Ask: "Scan this draft for sensitive details" Flow: Flag names and pay mentions, suggest neutral wording
 - job-post-clarity: Pain: A cafe post draws applicants who cannot work weekends Ask: "Rewrite this barista job post clearly" Flow: State weekend hours early, list must-haves, add pay and apply steps
 - job-post-clarity: Pain: A warehouse ad lists twenty skills for one role Ask: "Trim this job post to the real requirements" Flow: Split must-have from trainable, clarify shifts and physical demands
+
+- new-hire-onboard-ledger: Pain: A new sales rep starts Monday with no laptop ready Ask: "Build an onboarding ledger for our new rep" Flow: Sequence laptop, accounts, buddy, and first calls with owners
+- new-hire-onboard-ledger: Pain: Remote hire setup depends on three busy people Ask: "Plan remote onboarding for a support hire" Flow: Assign owners and dates, flag access blockers before day one
+- onboarding-gap-check: Pain: Two hires quit in month two saying they felt lost Ask: "Audit our last onboarding for gaps" Flow: Compare plan versus reality, group gaps, rank fixes
+- onboarding-gap-check: Pain: Support hires take months to work solo Ask: "Why is ramp-up so slow for new support staff" Flow: Trace access waits and unclear tasks, list top blockers
+- overtime-cause-digest: Pain: Warehouse overtime doubles every month end Ask: "Why is overtime spiking at month end" Flow: Tag causes, total by driver, link spike to order cutoff timing
+- overtime-cause-digest: Pain: A clinic team stays late most Fridays Ask: "Digest our Friday overtime causes" Flow: Group by cause, flag late appointments and cover gaps
+- staff-eval-brief: Pain: A manager only remembers last month at review time Ask: "Build an eval brief from my notes on a team member" Flow: Sort dated examples by goal, flag gaps, draft talking points
+- staff-eval-brief: Pain: Feedback notes mix praise with vague complaints Ask: "Organize these notes into a fair review brief" Flow: Separate evidence from opinion, show balance by goal
+- shift-handover-sheet: Pain: Night shift repeats checks day shift already did Ask: "Turn these notes into a handover sheet" Flow: Sort tasks and risks, assign owners, set check times
+- shift-handover-sheet: Pain: Support handover buries an angry client case Ask: "Build a handover from today support notes" Flow: Surface urgent cases first, note promises and next actions
+- shift-coverage-cost: Pain: Weekend cover choices are argued from gut feel Ask: "Compare overtime versus agency for weekend cover" Flow: Model both costs, flag fatigue and gaps, rank options
+- shift-coverage-cost: Pain: A cafe considers cutting one shift per day Ask: "What does thinner cover save and risk" Flow: Price the cut, show peak hour gaps, note service risk
+- stock-reorder-alert: Pain: A cafe runs out of cups while napkins overflow Ask: "Which supplies need reordering this week" Flow: Estimate days left, compare lead times, rank urgent items
+- stock-reorder-alert: Pain: A parts shop stocks out of its best seller Ask: "Check our stock list for reorder risks" Flow: Flag fast movers below lead time cover, suggest order sizes
+- spoilage-review: Pain: A bakery throws away trays every Monday Ask: "Review our spoilage from last month" Flow: Group by cause and value, flag Monday overproduction pattern
+- spoilage-review: Pain: A grocer loses produce before it sells Ask: "Why is produce spoilage so high" Flow: Total loss by item, link to order size and storage, rank fixes
+- waste-log-ledger: Pain: Cafe staff toss food with no record at close Ask: "Set up a waste log our team will actually use" Flow: Define quick categories, daily entry form, weekly totals
+- waste-log-ledger: Pain: A kitchen wants waste cost by shift Ask: "Track our waste by shift this week" Flow: Log entries per shift, total cost, flag missing reasons
+- repeat-customer-gap: Pain: A salon sees regulars quietly disappear Ask: "Which regulars have not returned and what should we send" Flow: Flag overdue regulars, group by gap length, draft gentle messages
+- repeat-customer-gap: Pain: A repair shop only hears from clients when things break Ask: "Find past clients due for a service reminder" Flow: Rank by time since service, draft useful reminder wording
+- review-collect-flow: Pain: A plumber gets thanks in person but no online reviews Ask: "Build a review ask flow for finished jobs" Flow: Time the ask, draft text message, add link and reminder
+- review-collect-flow: Pain: A clinic fears asking feels pushy Ask: "How do we ask patients for reviews politely" Flow: Draft neutral wording, choose timing, set one reminder limit
+- review-recovery-note: Pain: A one star review says staff were rude Ask: "Draft a reply to this negative review" Flow: Acknowledge, avoid arguing, offer direct contact, log cause
+- review-recovery-note: Pain: A review complains about a long wait we caused Ask: "Help me answer this wait time review calmly" Flow: Own the delay plainly, state the fix, invite direct contact
 
 ## License
 

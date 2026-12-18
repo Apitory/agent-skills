@@ -281,6 +281,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [sensitive-file-check](skills/sensitive-file-check/SKILL.md) | a file is about to be shared | file outline, sheets, and comments | sensitive flags sorted by action | guarantee cleanliness or redact files |
 | [job-post-clarity](skills/job-post-clarity/SKILL.md) | applicants misunderstand the role | draft post with duties and hours | clear post ready to publish | promise applicants or judge hiring law |
 
+| [new-hire-onboard-ledger](skills/new-hire-onboard-ledger/SKILL.md) | a new hire start is coming | role, start date, and tools needed | dated ledger with owners and blockers | grant access or replace training |
+| [onboarding-gap-check](skills/onboarding-gap-check/SKILL.md) | new hires struggle in month one | past onboarding plan and hire feedback | gap report with ranked fixes | judge people or fix culture alone |
+| [overtime-cause-digest](skills/overtime-cause-digest/SKILL.md) | overtime cost rises unexplained | overtime list with reasons and hours | cause totals with testable fixes | judge pay rules or individual effort |
+| [staff-eval-brief](skills/staff-eval-brief/SKILL.md) | reviews rely on recent memory | goals plus dated work notes | evidence brief with gaps and talking points | rate people or replace manager talks |
+| [shift-handover-sheet](skills/shift-handover-sheet/SKILL.md) | next shift starts uninformed | end of shift notes and open tasks | one page sheet with risks and owners | watch operations or confirm work |
+| [shift-coverage-cost](skills/shift-coverage-cost/SKILL.md) | coverage choices need costing | shifts, rates, and staffing minimums | scenario costs with gaps and risks | set pay or override labor rules |
+| [stock-reorder-alert](skills/stock-reorder-alert/SKILL.md) | stockouts arrive by surprise | stock counts, daily use, lead times | ranked reorder alerts with days left | place orders or predict demand perfectly |
+| [spoilage-review](skills/spoilage-review/SKILL.md) | spoilage cost repeats unexplained | spoiled item list with values and causes | loss by cause with ranked fixes | judge food safety or extend expiry |
+| [waste-log-ledger](skills/waste-log-ledger/SKILL.md) | waste is tossed unrecorded | daily waste entries from staff | ledger with weekly category totals | weigh waste or audit disposal |
+| [repeat-customer-gap](skills/repeat-customer-gap/SKILL.md) | past customers drift away silently | customer list with purchase dates | lapsed groups with win-back drafts | contact without permission or promise return |
+| [review-collect-flow](skills/review-collect-flow/SKILL.md) | good work earns no reviews | service moments and review links | timed ask flow with draft wording | buy reviews or filter unhappy customers |
+| [review-recovery-note](skills/review-recovery-note/SKILL.md) | a negative review needs a reply | the review text and known facts | public reply draft plus fix log | remove reviews or admit liability |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -515,10 +528,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [sensitive-file-check](skills/sensitive-file-check/SKILL.md) | A price sheet is about to go to a client | "Check this workbook outline before we send it" |
 | [job-post-clarity](skills/job-post-clarity/SKILL.md) | A cafe post draws applicants who cannot work weekends | "Rewrite this barista job post clearly" |
 
+| [new-hire-onboard-ledger](skills/new-hire-onboard-ledger/SKILL.md) | A new sales rep starts Monday with no laptop ready | "Build an onboarding ledger for our new rep" |
+| [onboarding-gap-check](skills/onboarding-gap-check/SKILL.md) | Two hires quit in month two saying they felt lost | "Audit our last onboarding for gaps" |
+| [overtime-cause-digest](skills/overtime-cause-digest/SKILL.md) | Warehouse overtime doubles every month end | "Why is overtime spiking at month end" |
+| [staff-eval-brief](skills/staff-eval-brief/SKILL.md) | A manager only remembers last month at review time | "Build an eval brief from my notes on a team member" |
+| [shift-handover-sheet](skills/shift-handover-sheet/SKILL.md) | Night shift repeats checks day shift already did | "Turn these notes into a handover sheet" |
+| [shift-coverage-cost](skills/shift-coverage-cost/SKILL.md) | Weekend cover choices are argued from gut feel | "Compare overtime versus agency for weekend cover" |
+| [stock-reorder-alert](skills/stock-reorder-alert/SKILL.md) | A cafe runs out of cups while napkins overflow | "Which supplies need reordering this week" |
+| [spoilage-review](skills/spoilage-review/SKILL.md) | A bakery throws away trays every Monday | "Review our spoilage from last month" |
+| [waste-log-ledger](skills/waste-log-ledger/SKILL.md) | Cafe staff toss food with no record at close | "Set up a waste log our team will actually use" |
+| [repeat-customer-gap](skills/repeat-customer-gap/SKILL.md) | A salon sees regulars quietly disappear | "Which regulars have not returned and what should we send" |
+| [review-collect-flow](skills/review-collect-flow/SKILL.md) | A plumber gets thanks in person but no online reviews | "Build a review ask flow for finished jobs" |
+| [review-recovery-note](skills/review-recovery-note/SKILL.md) | A one star review says staff were rude | "Draft a reply to this negative review" |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-232 skills as one plugin:
+244 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
