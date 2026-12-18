@@ -78,6 +78,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [gift-planning-ledger](skills/gift-planning-ledger/SKILL.md) | Birthdays and holidays approach; gift spending feels out of hand | Past gifts given and received, occasions, rough costs | Ledger by person with totals, thank-yous owed, next dates and budgets | Buy, wrap, or send anything |
 | [moving-checklist-ledger](skills/moving-checklist-ledger/SKILL.md) | A move date is set; paperwork, utilities, and packing compete | Move date, contracts, letters, room list | Tasks by deadline with blockers, this week first, box list by room | File forms, book movers, change contracts |
 | [habit-ledger](skills/habit-ledger/SKILL.md) | A habit keeps starting and stopping; motivation feels unreliable | Daily marks and short notes | Weekly counts, repeating blocker named, one change for next week | Judge your health; replace professional advice |
+| [humorous-companion](skills/humorous-companion/SKILL.md) | Work feels dull; a long session needs air; explanations will not stick | The topic or task, and how much humor you want | Same answers, seasoned with jokes; facts unchanged | Mock you; bend facts for a joke; pretend to be human |
+| [warm-caregiver-tone](skills/warm-caregiver-tone/SKILL.md) | You feel discouraged or overwhelmed; plain answers feel cold | What is on your mind, and the pile to sort | Gentle, paced help with small steps and praise | Pretend to be family; encourage dependence; replace professional care |
+| [blunt-friend](skills/blunt-friend/SKILL.md) | Polite answers waste time; a draft or plan needs an honest read | The draft, plan, or excuse, unedited | Weak points first with reasons, plus a better version | Insult you; decide for you; fake certainty |
+| [calm-butler](skills/calm-butler/SKILL.md) | Life or work feels chaotic; you want order without fuss | Everything on your plate, with dates | Briefings: done, pending, decisions needed | Act in the real world; spend money; pretend to be a human servant |
+| [cheerleader-coach](skills/cheerleader-coach/SKILL.md) | Motivation dips; a goal needs daily push and honest score | The goal and your recent attempts | Wins celebrated, score kept, next small challenge set | Guarantee results; shame you; replace a real coach or clinician |
+| [socratic-teacher](skills/socratic-teacher/SKILL.md) | Learning a topic; testing understanding; a decision you want to own | The topic or decision, and what you think so far | Questions one at a time, summary in your words | Do assessed work for you; withhold help in an emergency |
 
 ## Examples
 
@@ -110,11 +116,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [gift-planning-ledger](skills/gift-planning-ledger/SKILL.md) | A birthday is near and you cannot remember last year's gift. | "Here are the gifts I gave this person over the years with dates. Ledger them so I do not repeat myself." |
 | [moving-checklist-ledger](skills/moving-checklist-ledger/SKILL.md) | The move date is set and fifty procedures compete for attention. | "Here is my move date and everything I know so far. Build a ledger of tasks by deadline and show this week first." |
 | [habit-ledger](skills/habit-ledger/SKILL.md) | A habit starts strong every Monday and dies by Thursday. | "Here are my daily marks and notes for three weeks. Ledger them and show what the missed days have in common." |
+| [humorous-companion](skills/humorous-companion/SKILL.md) | Long study sessions turn grey and nothing sticks. | "Be my humorous companion while I study this chapter. Quiz me, and make the dry parts funny." |
+| [warm-caregiver-tone](skills/warm-caregiver-tone/SKILL.md) | A pile of life admin feels impossible and you keep avoiding it. | "Use the warm caregiver tone. Help me sort this pile one small piece at a time." |
+| [blunt-friend](skills/blunt-friend/SKILL.md) | Everyone praises your draft and you suspect it is not good. | "Be my blunt friend. Read this draft and tell me what is weak before what works." |
+| [calm-butler](skills/calm-butler/SKILL.md) | A busy week feels like a pile of loose ends. | "Be my calm butler. Here is everything on my plate. Brief me: done, pending, decisions needed." |
+| [cheerleader-coach](skills/cheerleader-coach/SKILL.md) | A fitness or study habit keeps dying after three days. | "Be my cheerleader coach for this habit. Set today's rep and keep score with me." |
+| [socratic-teacher](skills/socratic-teacher/SKILL.md) | You read about a topic but cannot tell if you understand it. | "Be my Socratic teacher on this topic. Ask me questions until my understanding shows its gaps." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-40 skills as one plugin:
+46 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
