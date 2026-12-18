@@ -90,6 +90,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [context-brief-ledger](skills/context-brief-ledger/SKILL.md) | You re-explain your background in every new chat | Your work, products, tone, decision rules | One-page brief in five blocks, dated, paste-ready | Remember across chats itself; keep secrets safe |
 | [decision-ledger](skills/decision-ledger/SKILL.md) | Agreed conditions drift between sessions; reasons get forgotten | Decisions so far, with dates and conditions | Dated ledger with reasons, change triggers, conflicts flagged | Decide for you; make people honor the ledger |
 | [no-sycophancy-check](skills/no-sycophancy-check/SKILL.md) | AI agrees too quickly or praises without proof | The answer you suspect, your draft if relevant | Flagged praise, evidenced vs unverified, strongest counter-case | Make the AI honest itself; replace fact-checking |
+| [school-print-triage](skills/school-print-triage/SKILL.md) | School prints pile up; deadlines and items get missed | Handout text, no child or school names needed | Dated list of deadlines, items, replies owed, soonest first | Receive parent-app notices; submit anything |
+| [fridge-meal-plan](skills/fridge-meal-plan/SKILL.md) | Fridge full but dinner undecided; food expires unused | Fridge contents with rough expiry order | Few days of menus on use-first items, short gap list | Judge freshness or safety; know store prices |
+| [no-without-guilt](skills/no-without-guilt/SKILL.md) | You say a vague yes and pay for it later | The request, your real reason, any alternative | Short refusal draft plus firmer and softer variants | Guarantee acceptance; keep relationships unchanged |
+| [reply-craft](skills/reply-craft/SKILL.md) | A reply needs tact, apology, or a boundary | The message, your goal, the relationship | Drafts by tone with risky phrases flagged | Guarantee reactions; send anything for you |
+| [chore-load-mirror](skills/chore-load-mirror/SKILL.md) | Chore load feels uneven but stays unnamed | A week of notes on who did and planned what | Classified ledger, per-person counts, draft split | Read feelings; settle fairness; do the chores |
+| [receipt-split](skills/receipt-split/SKILL.md) | Group bills end in awkward math and rounding disputes | Receipt items, who had what, shared dishes marked | Per-person shares with method shown, payment memo | Move money; read blurred photos; settle fairness disputes |
 
 ## Examples
 
@@ -134,11 +140,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [context-brief-ledger](skills/context-brief-ledger/SKILL.md) | Every new chat starts with the same ten minutes of background. | "Here is what I keep re-explaining about my work. Compress it into a one-page brief I can paste into new chats." |
 | [decision-ledger](skills/decision-ledger/SKILL.md) | Conditions agreed last week keep coming back different. | "Here are the decisions from our sessions so far. Ledger them with dates and conditions, and flag where they conflict." |
 | [no-sycophancy-check](skills/no-sycophancy-check/SKILL.md) | Your AI praised your draft and you suspect it is being kind. | "Here is the praise my AI gave my draft. Check it for sycophancy and give me the strongest counter-case." |
+| [school-print-triage](skills/school-print-triage/SKILL.md) | A permission slip deadline passed unnoticed in the pile. | "Here are this week's school prints. List every deadline, item to bring, and reply owed, soonest first." |
+| [fridge-meal-plan](skills/fridge-meal-plan/SKILL.md) | Vegetables expire every week while you buy more. | "Here is what is in my fridge with rough expiry order. Plan three days of dinners that use the oldest first." |
+| [no-without-guilt](skills/no-without-guilt/SKILL.md) | You agreed to help again and already regret it. | "Help me decline this request kindly. I have no time this month, but I could help in spring." |
+| [reply-craft](skills/reply-craft/SKILL.md) | A customer complaint needs an answer that calms without overpromising. | "Draft a reply to this complaint. Apologize for the delay, explain briefly, promise only what we can do." |
+| [chore-load-mirror](skills/chore-load-mirror/SKILL.md) | One person carries the house and cannot prove it. | "Here are notes of who did what this week, including planning. Classify the load and show the split." |
+| [receipt-split](skills/receipt-split/SKILL.md) | A group dinner bill turns into ten minutes of phone math. | "Here is the receipt and who had what. Split it fairly, shared dishes among sharers, and draft the payment memo." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-52 skills as one plugin:
+58 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

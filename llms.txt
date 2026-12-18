@@ -126,6 +126,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [no-sycophancy-check](skills/no-sycophancy-check/SKILL.md): Check an AI answer for flattery and agreement-without-evidence, and force the strongest counter-case before you trust it. Use when an AI agrees too quickly, praises your draft, or confirms what you hoped. Can flag praise without proof and demand the opposing reasons; cannot make the AI honest by itself or replace checking the facts.
   - Full version: https://apitory.com
 
+- [school-print-triage](skills/school-print-triage/SKILL.md): Turn a pile of school and nursery handouts into one list of deadlines, things to bring, and replies owed. Use when prints pile up and a deadline or item gets missed. Can sort handout text by date and flag what needs action; cannot receive notices from parent apps or submit anything for you.
+  - Full version: https://apitory.com
+- [fridge-meal-plan](skills/fridge-meal-plan/SKILL.md): Plan meals from what is already in your fridge, using up the oldest ingredients first. Use when the fridge is full but dinner will not decide itself, or food keeps expiring unused. Can build a few days of menus from a list you give; cannot judge freshness or safety, or know prices at your store.
+  - Full version: https://apitory.com
+- [no-without-guilt](skills/no-without-guilt/SKILL.md): Draft a clear, kind refusal that protects your time without burning the relationship. Use when you keep saying a vague yes and paying for it later. Can offer wordings by situation, with or without an alternative; cannot guarantee the other person accepts it or that the relationship stays unchanged.
+  - Full version: https://apitory.com
+- [reply-craft](skills/reply-craft/SKILL.md): Draft a careful reply when the relationship matters and the wording is hard. Use when a message needs tact, an apology, a boundary, or a delicate answer. Can offer drafts by tone and flag risky phrases; cannot guarantee how the other person reacts, and never sends anything for you.
+  - Full version: https://apitory.com
+- [chore-load-mirror](skills/chore-load-mirror/SKILL.md): Make invisible household work visible and draft a fairer split from a week of honest notes. Use when chore load feels uneven but nobody can name it. Can classify tasks, count who does them, and propose a split; cannot read feelings, settle fairness for your family, or do the chores.
+  - Full version: https://apitory.com
+- [receipt-split](skills/receipt-split/SKILL.md): Split a shared bill fairly from receipt items and who had what, with rounding handled openly. Use when group meals or shared shopping end in awkward math. Can itemize shares, handle shared dishes, and draft a payment memo; cannot move money, read a blurred receipt photo reliably, or settle disputes about fairness.
+  - Full version: https://apitory.com
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -206,6 +219,19 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - decision-ledger: Pain: Nobody remembers why a choice was made, so it gets relitigated. Ask: "Ledger this decision with its reason and what would change it. Keep it to three lines." Flow: Decision and reason recorded -> change trigger named -> relitigation answered by the ledger.
 - no-sycophancy-check: Pain: Your AI praised your draft and you suspect it is being kind. Ask: "Here is the praise my AI gave my draft. Check it for sycophancy and give me the strongest counter-case." Flow: Praise flagged -> evidence demanded -> counter-case stated -> draft judged on proof, not warmth.
 - no-sycophancy-check: Pain: An answer confirmed exactly what you hoped, suspiciously fast. Ask: "Check this answer. Where does it agree with me without evidence, and what would the other side say?" Flow: Agreements audited -> unverified ones labeled -> opposing reasons listed -> decide with both sides visible.
+
+- school-print-triage: Pain: A permission slip deadline passed unnoticed in the pile. Ask: "Here are this week's school prints. List every deadline, item to bring, and reply owed, soonest first." Flow: Prints read once -> dates sorted -> urgent items flagged -> weekly check keeps the pile empty.
+- school-print-triage: Pain: Every morning starts with guessing what to pack. Ask: "From these handouts, build a day-by-day list of what my child needs to bring this week." Flow: Items extracted by day -> morning list ready -> pack the night before -> misses recorded and prevented.
+- fridge-meal-plan: Pain: Vegetables expire every week while you buy more. Ask: "Here is what is in my fridge with rough expiry order. Plan three days of dinners that use the oldest first." Flow: Use-first items picked -> menus built around them -> small gap list -> less thrown away.
+- fridge-meal-plan: Pain: It is evening, the fridge is full, and nothing sounds like dinner. Ask: "Here is everything in my fridge. Give me three dinner options using only this, easiest first." Flow: Options from stock only -> easiest chosen -> leftovers planned -> tomorrow starts decided.
+- no-without-guilt: Pain: You agreed to help again and already regret it. Ask: "Help me decline this request kindly. I have no time this month, but I could help in spring." Flow: Reason named -> shape chosen -> draft kept short -> sent without a week of dread.
+- no-without-guilt: Pain: A coworker keeps handing you their tasks. Ask: "Draft a no to taking on this task that keeps our working relationship good. No alternative offer this time." Flow: Plain no drafted -> warmth kept, door closed -> variant ready if pushed -> pattern recorded.
+- reply-craft: Pain: A customer complaint needs an answer that calms without overpromising. Ask: "Draft a reply to this complaint. Apologize for the delay, explain briefly, promise only what we can do." Flow: Goal pinned -> drafts by tone -> risky promises flagged -> you edit and send.
+- reply-craft: Pain: A relative's message needs a boundary, kindly. Ask: "Help me reply to this message. I want to say no to visits this month without starting a fight." Flow: Relationship named -> warm and firm drafts -> blame phrases removed -> boundary sent calmly.
+- chore-load-mirror: Pain: One person carries the house and cannot prove it. Ask: "Here are notes of who did what this week, including planning. Classify the load and show the split." Flow: Notes classified -> invisible work named -> counts by person -> draft split to discuss.
+- chore-load-mirror: Pain: Chores get renegotiated in every argument and never settled. Ask: "From this week of chore notes, draft a fair split that fits our work hours. Whole tasks, clear owners." Flow: Load counted -> owners assigned -> trial period set -> recount decides the next version.
+- receipt-split: Pain: A group dinner bill turns into ten minutes of phone math. Ask: "Here is the receipt and who had what. Split it fairly, shared dishes among sharers, and draft the payment memo." Flow: Items assigned -> shared split openly -> rounding named -> memo pasted, done.
+- receipt-split: Pain: Shared house shopping keeps landing on one person's card. Ask: "Here are this month's shared purchases and who they were for. Ledger the split and who owes whom." Flow: Purchases itemized -> balances netted -> fewest payments drafted -> next month starts clean.
 
 ## License
 
