@@ -190,6 +190,18 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [recipe-scale-check](skills/recipe-scale-check/SKILL.md) | Cooking for more or fewer; units differ | Recipe text, servings wanted | Scaled quantities with caution flags | Guarantee taste or judge food safety |
 | [plant-watering-ledger](skills/plant-watering-ledger/SKILL.md) | Plants multiply; leaves yellow; travel nears | Plant list, locations, last watered | Rhythm ledger with overdue checks | Diagnose disease or guarantee recovery |
 | [digital-file-tidy](skills/digital-file-tidy/SKILL.md) | Downloads overflow; documents scatter | Folder list, file kinds, counts | Map with naming rules and candidates | Delete, move, or rename files |
+| [moving-out-clean-check](skills/moving-out-clean-check/SKILL.md) | Lease ending; inspection near | Contract summary, room list | Zone ledger with condition and photo points | Give legal advice or judge deductions |
+| [rent-compare-sheet](skills/rent-compare-sheet/SKILL.md) | Choosing flats; lease renewal | Listings, fees, commute | Total-cost sheet with trade-offs | Verify listings or negotiate |
+| [utility-bill-compare](skills/utility-bill-compare/SKILL.md) | Bill jumps; contract renewal | Past bills, plan prices | Modeled cost per plan, saving range | Switch providers or guarantee prices |
+| [phone-plan-compare](skills/phone-plan-compare/SKILL.md) | Contract ending; data runs out | Past bills, candidate plans | Total-cost comparison with fit notes | Verify current prices or switch contracts |
+| [streaming-rotation-ledger](skills/streaming-rotation-ledger/SKILL.md) | Subscriptions pile up; show ends | Services, prices, watch queues | Rotation plan with pause dates | Cancel or subscribe for you |
+| [book-club-ledger](skills/book-club-ledger/SKILL.md) | Club starting; meetings drift | Past meetings, member list | Ledger with rotation and candidate shelf | Message members or judge taste |
+| [volunteer-shift-ledger](skills/volunteer-shift-ledger/SKILL.md) | Rota gaps; event nearing | Shift list, availability | Load ledger with gaps and backups | Recruit or message volunteers |
+| [club-activity-ledger](skills/club-activity-ledger/SKILL.md) | Club growing; officers changing | Member roles, receipts, gear list | Operations ledger with handover draft | Collect money or message members |
+| [recipe-stock-rotation](skills/recipe-stock-rotation/SKILL.md) | Shelves full; food thrown away | Stock list with rough dates | Expiry ledger with three meals | Judge food safety or shop for you |
+| [emergency-kit-check](skills/emergency-kit-check/SKILL.md) | Building a kit; supplies aging | Kit contents, household makeup | Category ledger with gap list | Replace official guidance or predict disasters |
+| [password-hygiene-check](skills/password-hygiene-check/SKILL.md) | Accounts multiply; breach notice | Account kinds, reuse honesty | Hygiene ledger with fix order | Read, store, or type passwords |
+| [backup-routine-ledger](skills/backup-routine-ledger/SKILL.md) | Files matter; backups are hope | File kinds, backup places | Routine ledger with restore dates | Back up, delete, or restore files |
 
 ## Examples
 
@@ -334,11 +346,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [recipe-scale-check](skills/recipe-scale-check/SKILL.md) | This stew serves four, I need it for eleven on Saturday. | "Here is the recipe. Scale it to eleven servings and flag what should not simply multiply." |
 | [plant-watering-ledger](skills/plant-watering-ledger/SKILL.md) | Fourteen plants and I water whichever looks sad. | "Here are my plants and where they sit. Build a watering ledger with rhythms and check dates." |
 | [digital-file-tidy](skills/digital-file-tidy/SKILL.md) | My downloads folder has four thousand files and I fear it. | "Here is a listing of my downloads by kind and date. Build a tidy ledger, candidates first." |
+| [moving-out-clean-check](skills/moving-out-clean-check/SKILL.md) | Inspection is Friday and I have no record of how the room looked at move-in. | "Here is my contract summary and room list. Build a move-out check ledger by zone." |
+| [rent-compare-sheet](skills/rent-compare-sheet/SKILL.md) | Two flats, one cheaper and far, one dear and near, and I keep flip-flopping. | "Here are both flats with rent, fees, and my commute. Build a rent compare sheet." |
+| [utility-bill-compare](skills/utility-bill-compare/SKILL.md) | My electricity bill jumped and every plan ad says it is cheaper. | "Here are my last twelve bills with usage. Compare these three plans on my actual usage." |
+| [phone-plan-compare](skills/phone-plan-compare/SKILL.md) | I run out of data every month but the next plan up looks wasteful. | "Here is my usage for three months and two candidate plans. Compare total cost and fit." |
+| [streaming-rotation-ledger](skills/streaming-rotation-ledger/SKILL.md) | We pay for five streaming services and watch one. | "Here are our services, prices, and what we want to watch. Build a rotation ledger." |
+| [book-club-ledger](skills/book-club-ledger/SKILL.md) | Our book club picks the same kind of book and two people host everything. | "Here are our past meetings. Ledger picks and hosts and draft a fair rotation." |
+| [volunteer-shift-ledger](skills/volunteer-shift-ledger/SKILL.md) | The same three people run every Saturday and they are tired. | "Here are our shifts for two months. Ledger the load and draft a fairer rota." |
+| [club-activity-ledger](skills/club-activity-ledger/SKILL.md) | I just became club treasurer and inherited a shoebox of receipts. | "Here are the receipts and member list by role. Build the club ledger with the balance." |
+| [recipe-stock-rotation](skills/recipe-stock-rotation/SKILL.md) | My shelves are full and I still order takeout twice a week. | "Here is my pantry and fridge list with rough dates. Draft meals that use the oldest first." |
+| [emergency-kit-check](skills/emergency-kit-check/SKILL.md) | I bought a kit three years ago and have not opened it since. | "Here is what is in my kit. Ledger it by category and flag expired or missing items." |
+| [password-hygiene-check](skills/password-hygiene-check/SKILL.md) | I use two passwords everywhere and a breach notice just arrived. | "Help me build a password hygiene ledger by account kind. I will not share any passwords." |
+| [backup-routine-ledger](skills/backup-routine-ledger/SKILL.md) | My photos live on one laptop and I keep meaning to back them up. | "Here is what I have and where. Build a backup routine ledger with cycles." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-148 skills as one plugin:
+160 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
