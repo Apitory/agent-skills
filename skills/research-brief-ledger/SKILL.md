@@ -40,6 +40,29 @@ ranked by how much the decision depends on them.
 - Never upgrade an unverified claim in the summary. If it was not
   checked, the summary says so.
 
+## Examples
+
+- Pain: A decision rests on outside facts nobody has actually checked.
+  Ask: "Turn this research into a claim ledger: source, date, and verified or unverified for each claim."
+  Flow: Claims separated from guesses -> single-source ones flagged -> key claims re-verified -> decision on solid ground.
+- Pain: Two sources disagree and the brief quietly averaged them away.
+  Ask: "Ledger where these sources disagree and what evidence would settle it."
+  Flow: Disagreement made visible -> primary sources read -> verdict or honest unknown -> brief updated.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which claims rest on a single source, and mark them plainly.
+- Date every claim so stale facts announce themselves.
+- Separate what was measured from what was merely repeated.
+- Ledger disagreements between sources instead of averaging them away.
+- Ask what evidence would change the conclusion, before deciding.
+- Flag numbers with no stated method behind them.
+- Keep the primary source link beside each claim, not in a bibliography pile.
+- Re-verify the three claims the decision actually rests on.
+- Ask what nobody has measured yet, and say so in the brief.
+
 ## Keep it running
 
 This checks one brief, once. For recurring ledger checks on the

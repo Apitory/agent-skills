@@ -53,6 +53,20 @@ above the table.
   Ask: "Ledger the last three meetings' notes. Which actions keep carrying over, and who are they waiting on?"
   Flow: Carried-over actions counted -> blockers named -> decide, drop, or reassign them -> compare carry-overs at the next meeting.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which actions from last meeting are still open, before new ones.
+- Separate decisions from discussions so nobody re-litigates settled points.
+- Flag actions with no owner or no date, while the room is still together.
+- Ledger open questions with who will answer them and by when.
+- Ask what was decided implicitly and never said out loud.
+- Compare promised dates with actual completion over a month.
+- Send the ledger within the hour, while corrections are cheap.
+- Ask which recurring meeting produces actions nobody completes.
+- Keep one running ledger per project instead of scattered notes.
+
 ## Keep it running
 
 This ledgers one meeting, once. For a weekly ledger of the

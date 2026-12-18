@@ -50,6 +50,20 @@ the oldest waiting reply go above the list.
   Ask: "Ledger my inbox and give each mail one next step: reply, wait, or file. Flag anything I have opened again and again."
   Flow: One next step per mail -> repeat-opened mail flagged -> decide those first -> watch the undecided pile shrink next week.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which senders account for most of the pile, and why.
+- List mail waiting on you versus mail you are waiting on, separately.
+- Flag threads where you promised a date that has already passed.
+- Draft one-line replies for the five oldest waiting mails.
+- Ask which newsletters you never open, as a list to decide on.
+- Sort by money at stake: invoices, renewals, and deadlines first.
+- Ledger recurring senders and ask which deserve a rule or a folder.
+- Check the pile again after a week away, before opening anything.
+- Ask what a new assistant would need to know to triage this inbox.
+
 ## Keep it running
 
 This sorts one pile, once. For a weekly ledger of the

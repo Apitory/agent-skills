@@ -41,6 +41,29 @@ that would confirm it, and the fix order with rollbacks.
 - Running, applying, or paying for anything needs explicit human
   confirmation. This skill only reads and ranks.
 
+## Examples
+
+- Pain: A query got slow as the table grew and nobody knows why.
+  Ask: "Read this Postgres query and schema. Ledger the traps it can fall into, ranked by blast radius."
+  Flow: Traps ranked -> missing index or lock named -> fix proposed safely -> re-check at larger scale.
+- Pain: A migration is planned and the team fears locking a busy table.
+  Ask: "Check this migration for unsafe locks and data-loss shapes before we run it."
+  Flow: Risky steps flagged -> safer order proposed -> tested on a copy -> run with a rollback plan.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which queries scan whole tables that keep growing.
+- Flag migrations that lock a busy table longer than a blink.
+- Ledger indexes nobody uses and indexes a slow query begs for.
+- Ask what happens to this query at ten times the rows.
+- Check for updates without a where clause, however confident the author.
+- Spot types that store money or time in ways that invite rounding bugs.
+- Ask which constraints exist in code but not in the schema.
+- Review the slowest five queries monthly, same measurement each time.
+- Ask what a restore would lose that nobody has tested restoring.
+
 ## Keep it running
 
 This checks one query, once. For recurring ledger checks on the

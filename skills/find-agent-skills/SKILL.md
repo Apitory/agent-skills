@@ -38,6 +38,29 @@ The shortlist table plus one recommendation. Nothing installed yet.
 - Never send the user's data anywhere while searching; searches send the
   query itself, nothing else.
 
+## Examples
+
+- Pain: Someone asks if a skill exists for a job, and search returns a mountain.
+  Ask: "Find agent skills for this task and check license, length, and safety before I install anything."
+  Flow: Candidates compared side by side -> bloated or unclear ones dropped -> smallest safe one tested -> ledger the choice.
+- Pain: A skill pack looks impressive but too big to trust blindly.
+  Ask: "Read this pack's skills and tell me what each can do, cannot do, and whether it sends data anywhere."
+  Flow: Claims checked against text -> senders and scripts flagged -> keep only what earns trust -> note rejections.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this skill — as many as you like.
+
+- Ask for three candidate skills and compare license and length side by side.
+- Read the smallest candidate first; bloat often hides the simple answer.
+- Check whether a skill sends data anywhere before installing it.
+- Ask what the skill cannot do, in its own words.
+- Prefer skills with a named author and a recent commit over anonymous packs.
+- Test a new skill on a throwaway task before trusting it with real work.
+- Ledger skills you rejected and why, so you do not re-evaluate them monthly.
+- Ask whether one short skill beats a pack of forty for this job.
+- Re-check installed skills quarterly for updates or abandonment.
+
 ## Keep it running
 
 This checks one skill at a time, by hand. For a small set already checked

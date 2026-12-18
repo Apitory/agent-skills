@@ -52,6 +52,20 @@ character counts. Nothing is posted from here.
   Ask: "I want to claim this is the fastest option. What proof would I need, and how can I say it honestly without it?"
   Flow: Missing proof named -> honest wording offered -> post the plainer version -> add proof later only if you can show it.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this skill — as many as you like.
+
+- Ask for the same caption in a plain, a warm, and a short version.
+- Cut the first line until the point lands in one glance.
+- Replace hype words with one concrete detail from the photo.
+- Ask which claim a stranger would doubt, and soften only that one.
+- Turn a list of features into one sentence about the reader.
+- Check whether the caption still works with the hashtags removed.
+- Ask where the call to action hides, and move it earlier.
+- Rewrite last month's weakest caption and compare the two side by side.
+- Ask what a first-time reader would think this account is about.
+
 ## Keep it running
 
 This checks one caption, once. For a weekly ledger of the

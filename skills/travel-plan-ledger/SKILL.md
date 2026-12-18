@@ -50,6 +50,20 @@ items sit on top where they cannot be missed.
   Ask: "Here is my trip, weather, and activities. Build a packing list grouped by bag, with last-morning items apart."
   Flow: Packing list from the trip itself -> easy-to-forget items named -> pack by the list -> note what was unused for next time.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which bookings lack a confirmation number in one place.
+- Ledger check-in windows and baggage rules beside each flight.
+- List what must be packed for weather you have not checked yet.
+- Flag tight connections and decide the backup plan before leaving.
+- Note cancellation deadlines while refunds are still possible.
+- Keep copies of documents reachable offline, not only in email.
+- Ask what the first evening needs so arrival stays calm.
+- Compare planned spending with actual, one honest line per day.
+- Re-check the ledger the night before, then stop editing it.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

@@ -51,6 +51,20 @@ next step, oldest blocked first. Drafts listed separately.
   Ask: "Ledger these tickets by topic. Which question repeats most, and what would stop it coming back?"
   Flow: Topic counts -> the repeat question named -> fix the help text or product note -> count that topic again next week.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which tickets have waited longest without a first reply.
+- Group by root cause so one fix answers several customers.
+- Flag tickets where money, access, or data loss is at stake.
+- Draft replies for the repeating question, checked by a human first.
+- Ledger tickets waiting on the customer separately from yours.
+- Ask which macros sound robotic and rewrite the worst one.
+- Spot product confusion that better docs would prevent entirely.
+- Review weekly which category grew, and tell the product team.
+- Ask what the angriest ticket is really asking for underneath.
+
 ## Keep it running
 
 This sorts one pile, once. For a weekly ledger of the support

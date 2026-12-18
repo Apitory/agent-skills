@@ -52,6 +52,20 @@ kind and any comment better left alone go on top.
   Ask: "This thread is getting heated. Draft replies that cool it down, and tell me which comments are better left alone."
   Flow: Heated comments separated -> calm drafts plus leave-alone notes -> you send only what helps -> compare how the thread settles.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this skill — as many as you like.
+
+- Sort comments into questions, praise, complaints, and noise before replying.
+- Draft one calm answer for the question that keeps repeating.
+- Ask which comments need a human voice, not a template.
+- Turn a complaint into a reply that names the next step and a date.
+- Keep a small bank of approved phrasings for refunds, delays, and thanks.
+- Ask which threads are better answered with silence or a report.
+- Draft replies in your own past tone by pasting two old replies as samples.
+- Flag comments that ask for personal data and answer around them safely.
+- Review weekly which replies ended the thread well, and reuse that shape.
+
 ## Keep it running
 
 This drafts one pile, once. For a weekly ledger of the

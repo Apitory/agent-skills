@@ -81,7 +81,7 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 
 ## Examples
 
-Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this.
+Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
 
 | Skill | Pain | Ask your AI |
 |---|---|---|

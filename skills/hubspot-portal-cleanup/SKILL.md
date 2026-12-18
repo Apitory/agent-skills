@@ -39,6 +39,29 @@ each row. Totals up top. Nothing deleted or merged.
 - Contact details stay as counts and masked examples in the ledger;
   never send portal data anywhere.
 
+## Examples
+
+- Pain: A portal feels bloated and reports stopped making sense.
+  Ask: "Here are exports from our HubSpot portal. Ledger duplicates, unused properties, and stale deals."
+  Flow: Candidates counted with last activity -> worst clutter named -> cleanup order agreed -> re-score quarterly.
+- Pain: A migration is coming and nobody wants to move the junk too.
+  Ask: "Ledger what in this portal is safe to leave behind, with counts for each kind."
+  Flow: Junk separated from live data -> owners confirm -> migrate the clean set -> verify counts after.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which properties nobody has filled in for a year.
+- List duplicate companies that differ only by legal suffix.
+- Flag deals stuck in one stage longer than the sales cycle itself.
+- Count contacts with no owner and no activity, as one honest number.
+- Ask which workflows still run but nobody remembers building.
+- Ledger stale lists before a migration, so junk does not move house.
+- Spot inconsistent country or industry spellings that break reports.
+- Re-score the portal quarterly and watch whether duplicates return.
+- Ask what a new sales hire would misunderstand first in this portal.
+
 ## Keep it running
 
 This ledgers one export, once. For a recurring portal cleanup ledger

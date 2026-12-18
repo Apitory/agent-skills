@@ -101,6 +101,7 @@ Tools for improving your work together with your AI. Your AI does the work; thes
   - Full version: https://apitory.com
 
 ## Examples
+Every skill carries two examples like these, plus an Ideas list of nine seeds — ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
 - sns-post-ledger: Pain: You post often but cannot tell what actually works. Ask: "Ledger my past posts by topic with their response counts. Which topic keeps working, and which should I stop?" Flow: Topic counts and averages -> weak topics named -> next post fills a gap in a working topic -> compare the new response with the topic average.
 - caption-rewrite-check: Pain: A caption reads long and salesy, and you hesitate to post it. Ask: "Check this caption. Flag anything exaggerated or unproven, then give me two shorter, plainer versions." Flow: Hype flagged with reasons -> two rewrites with counts -> you pick and post -> note the response in your post ledger for next time.

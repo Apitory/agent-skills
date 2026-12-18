@@ -27,6 +27,29 @@ Name the wait, not the blame.
 - Waiting time is measured from the last activity you can see; if review data is missing, say so instead of guessing.
 - Bots and dependency PRs go in a separate count, not mixed into the human list.
 
+## Examples
+
+- Pain: Pull requests sit waiting and nobody knows who they wait on.
+  Ask: "List our stuck PRs, who each waits on, and how long, ranked by waiting time."
+  Flow: Blockers named -> oldest nudged with specifics -> review rotation adjusted -> ledger reviewed at standup.
+- Pain: A release is near and half-finished PRs might miss it silently.
+  Ask: "Ledger open PRs against the release date. Which can land, which should close kindly?"
+  Flow: Landable set named -> drifted branches flagged -> authors decide openly -> release scope honest.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which PRs wait on one named person, and for how long.
+- List PRs whose branch has drifted far from main, before they rot.
+- Flag review requests sent to people on leave or gone.
+- Ledger PR size beside waiting time; big ones may need splitting.
+- Ask which stale PRs the author no longer wants, and close kindly.
+- Nudge with the blocker named, not a bare "any update?"
+- Review the ledger at standup until the oldest entry is young.
+- Compare waiting time before and after a review rotation change.
+- Ask what the oldest PR says about the team's review habits.
+
 ## Keep it running
 
 This is a one-time snapshot. For a weekly ledger of review backlog, waiting time, and follow-through across repos, see Apitory: https://apitory.com

@@ -49,6 +49,20 @@ uneaten items are named so they stop repeating.
   Ask: "Here is my stock and this week's meal plan. Build the shopping list from the gaps only."
   Flow: Meals minus stock -> gap list -> buy only the list -> note what ran out for next week.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask what expires this week and plan two meals around it.
+- List doubles you keep buying because the shelf hides the first one.
+- Ledger staples with a rough "runs out" date instead of exact counts.
+- Ask which ingredients only ever serve one recipe.
+- Build the shopping list from gaps, not from memory in the store.
+- Note what guests or seasons change about normal usage.
+- Check the freezer monthly; it is where good intentions fossilize.
+- Ask what you threw away last month and what would have saved it.
+- Keep one shared ledger so two shoppers stop duplicating each other.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

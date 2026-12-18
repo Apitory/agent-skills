@@ -41,6 +41,29 @@ or could not check.
 - Never send page contents or user data anywhere else; the report stays
   with the user. Opening the URL sends that request to the site itself.
 
+## Examples
+
+- Pain: Someone asks "is it up?" and answers keep coming from memory.
+  Ask: "Check this page read-only and leave evidence of what it actually shows right now."
+  Flow: Live state read -> screenshot and status saved -> compared with expectation -> gaps reported plainly.
+- Pain: A deploy claimed success but customers may see something else.
+  Ask: "Open the live page as a logged-out stranger and compare it with what should have shipped."
+  Flow: Stranger's view captured -> differences listed -> stale content flagged -> re-check after fix.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this skill — as many as you like.
+
+- Ask whether the live page matches what the deploy claimed to ship.
+- Screenshot before and after a change, same viewport, for honest comparison.
+- Check the page a logged-out stranger sees, not only your own session.
+- Ledger status codes for the handful of URLs customers actually use.
+- Ask whether prices, dates, or names on the page are stale.
+- Verify links from the homepage outward, one level deep, weekly.
+- Note what could not be checked and why, instead of implying coverage.
+- Compare mobile and desktop rendering of the same critical page.
+- Re-check after DNS or certificate changes, when surprises cluster.
+
 ## Keep it running
 
 This checks one page at a time, when asked. For scheduled checks with

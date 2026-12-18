@@ -41,6 +41,29 @@ fix, and who owns it. Blockers first.
 - Submitting, paying store fees, or changing signing setup needs
   explicit human confirmation.
 
+## Examples
+
+- Pain: A first store submission is coming and the checklist lives in someone's head.
+  Ask: "Here is our Expo config and permissions. Ledger the pre-release gaps before we submit."
+  Flow: Gaps listed by area -> risky permissions questioned -> config fixed -> check again before upload.
+- Pain: A build was rejected and the team cannot tell what else might fail.
+  Ask: "Ledger our config, permissions, and build settings against the rejection reason."
+  Flow: Rejection cause pinned -> similar gaps flagged -> fixes applied -> resubmit with evidence.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which permissions the app requests but never uses.
+- Check store listing assets against the current build, not last release.
+- List config values that differ between preview and production.
+- Ask what breaks if a third-party key expires during review.
+- Ledger crash-prone screens and test them on a low-end device.
+- Verify deep links open the right screen from a cold start.
+- Ask which SDK versions lag behind and what upgrading would touch.
+- Re-run the checklist after every store rejection, adding its lesson.
+- Compare the privacy labels with what the app actually collects.
+
 ## Keep it running
 
 This checks one release, once. For recurring ledger checks on

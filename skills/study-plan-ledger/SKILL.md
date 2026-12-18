@@ -48,6 +48,20 @@ so starting again never needs a decision.
   Ask: "Ledger what I studied this week and mark what still feels shaky. What should the next session be?"
   Flow: Sessions and shaky topics listed -> repeats without progress flagged -> next session targets the shakiest topic -> compare next week.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which topics you keep re-reading instead of testing yourself on.
+- Ledger sessions by topic so weak areas stop hiding behind strong ones.
+- Plan backwards from the exam date with slack for bad weeks.
+- Ask what you could teach someone else today, as a honesty check.
+- Note the time of day your sessions actually happen, and plan there.
+- Flag resources you collected but never opened, and prune the list.
+- Review weekly what stuck and what evaporated, then adjust spacing.
+- Ask which single topic would unlock several others.
+- Keep one page of mistakes and revisit it before each session.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

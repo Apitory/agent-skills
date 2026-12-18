@@ -25,6 +25,29 @@ One-shot audit. Evidence first, quarantine last.
 - Do not edit, skip, or delete any test unless the user explicitly asks.
 - Read-only by default: the `gh` commands above only list and view. Never read or ask for credentials, and never send CI data anywhere else.
 
+## Examples
+
+- Pain: CI fails at random and everyone just reruns until green.
+  Ask: "Here is our CI history. Ledger which tests are actually flaky and what reruns cost us."
+  Flow: Flaky tests ranked by waste -> worst one owned -> quarantine or fix -> compare next month.
+- Pain: Nobody knows which test to fix first, so none get fixed.
+  Ask: "Count failures per test from this history and name the one to fix first, with evidence."
+  Flow: Counts made plain -> top offender named -> fix scheduled -> failure rate re-measured.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which flaky test costs the most rerun minutes each week.
+- Separate tests that fail alone from tests that fail only in the suite.
+- Ledger failure times against deploys to spot an environmental cause.
+- Quarantine with a named owner and a return date, never silently.
+- Ask which tests were retried most and still passed, hiding real bugs.
+- Compare flake rate before and after a fix, same counting method.
+- Flag tests that depend on the clock, the network, or shared state.
+- Review the ledger monthly and retire entries that stayed green.
+- Ask what the team stopped trusting because of one noisy test.
+
 ## Keep it running
 
 This is a one-time snapshot. For a weekly ledger of flaky tests, rerun cost, and quarantine age across repos, see FlakeLedger by Apitory: https://apitory.com

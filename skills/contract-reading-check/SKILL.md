@@ -51,6 +51,20 @@ Nothing is marked safe; unclear stays unclear.
   Ask: "Read this contract and list every binding date, especially renewal and cancellation deadlines."
   Flow: Binding dates in order -> the nearest deadline named -> set your own reminder -> decide before it passes.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask what happens if you want to leave early, in plain words.
+- List every date that costs money if missed, on one page.
+- Find clauses that renew automatically and note the notice window.
+- Ask which fees are fixed and which can change without asking you.
+- Compare two offers by total cost over the full term, not the monthly figure.
+- Flag words like "reasonable" or "as needed" and ask what they hide.
+- Ask what you must hand over, return, or delete when it ends.
+- Ledger questions for the other side before signing, not after.
+- Re-read the contract a month before renewal with fresh eyes.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

@@ -51,6 +51,20 @@ fix. Blockers first, with a count of products checked.
   Ask: "Run a regular store check on this product and stock list. Flag missing details and stock surprises."
   Flow: Gaps and surprises listed -> fix what customers would hit first -> repeat the check weekly -> compare findings over time.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which products lack weights or dimensions that shipping depends on.
+- List items selling well with stock about to run out.
+- Check shipping zones against where orders actually come from.
+- Flag products with no description a stranger could decide from.
+- Ask whether discount codes from old campaigns still work.
+- Ledger abandoned-checkout settings and when they last changed.
+- Verify tax settings against the places you now sell to.
+- Re-run the check before every big sale, not during it.
+- Ask what a first-time buyer on a phone would stumble over.
+
 ## Keep it running
 
 This checks one store, once. For a weekly ledger of the store

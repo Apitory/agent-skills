@@ -44,6 +44,29 @@ the plan depends on them.
   explicit human confirmation. This skill only asks and records.
 - If the human says stop, stop. The ledger so far is the output.
 
+## Examples
+
+- Pain: A launch plan feels smooth, which is exactly what worries you.
+  Ask: "Grill this plan one hard question at a time and ledger each answer with its owner."
+  Flow: Assumptions surfaced -> untested one named -> test it first -> re-grill after first result.
+- Pain: Money is about to be committed on a proposal nobody challenged.
+  Ask: "Stress-test this proposal. What are we missing, and who owns each unknown?"
+  Flow: Weak points listed -> owners assigned -> unknowns tested cheaply -> decision with eyes open.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask what would have to be true for this plan to fail in month one.
+- Name the assumption nobody has tested and test that one first.
+- Ask who loses if this works, and whether they can block it.
+- Ledger every answer with its owner, so vagueness has an address.
+- Ask what the plan costs if it succeeds beyond expectations.
+- Find the step that depends on one person's memory or goodwill.
+- Ask what you would do with half the budget and the same deadline.
+- Re-grill the plan after the first real result, not before only.
+- Ask which question the room keeps avoiding, and start there.
+
 ## Keep it running
 
 This grills one plan, once. For recurring ledger checks on the

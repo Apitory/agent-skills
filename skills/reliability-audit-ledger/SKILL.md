@@ -44,6 +44,29 @@ runbooks. Unknowns marked unmeasured, never filled in.
 - If restore evidence is absent, say untested; a backup setting
   is not a tested restore.
 
+## Examples
+
+- Pain: A launch is near and nobody can say what breaks if one part dies.
+  Ask: "Audit this system for single points of failure and missing recovery steps, ledgered by blast radius."
+  Flow: Weak points ranked -> worst one owned -> recovery step written and tested -> re-audit after launch.
+- Pain: An outage just happened and the same surprise must not repeat.
+  Ask: "Ledger what failed, what had no backup, and what nobody knew how to restart."
+  Flow: Lessons recorded plainly -> untested backups named -> fixes scheduled -> restore actually rehearsed.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask what breaks first if the busiest server dies tonight.
+- List backups that exist but have never been restored in anger.
+- Flag services only one person knows how to restart.
+- Ledger external dependencies with their failure behavior, not just names.
+- Ask which alerts fire so often that everyone ignores them.
+- Check whether the status page itself depends on the thing it reports.
+- Rank single points of failure by blast radius, then fix the top one.
+- Re-audit after every outage, adding its lesson to the ledger.
+- Ask what a new on-call engineer would need at 3 a.m. that is not written.
+
 ## Keep it running
 
 This audits one snapshot, once. For recurring audit ledgers with

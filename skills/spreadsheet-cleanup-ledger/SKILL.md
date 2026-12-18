@@ -52,6 +52,20 @@ Plus totals for duplicates, gaps, and drift above the list.
   Ask: "Find rows that look like the same person or company written differently, and list them side by side."
   Flow: Likely matches listed -> you confirm which are truly the same -> merge in a copy -> keep the match list for the next import.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which column mixes dates, text, and blanks in one pile.
+- List name spellings that differ only by case or trailing spaces.
+- Count duplicate rows before anyone deletes a single one.
+- Flag formulas overwritten by pasted values, cell by cell.
+- Ask which rows lack the one field every report needs.
+- Ledger cleanup candidates in order of rows affected, biggest first.
+- Check totals against a second source before trusting the sheet.
+- Re-count the mess monthly to see whether habits improved.
+- Ask what a new colleague would misread in this sheet first.
+
 ## Keep it running
 
 This counts one sheet, once. For a weekly ledger of the

@@ -52,6 +52,20 @@ above the list.
   Ask: "Check this week for tight gaps between appointments, including travel time. Where is the rush coming from?"
   Flow: Tight gaps listed with minutes -> the rushed stretches named -> add buffers where they matter -> check next week the same way.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask where back-to-back meetings leave no room to eat or think.
+- Flag days with three or more context switches and see if one can move.
+- Check travel gaps against real distance, not just clock time.
+- List meetings with no stated purpose and ask which still need to exist.
+- Find the one free hour that could protect deep work each week.
+- Ask what preparation each big meeting quietly assumes.
+- Spot double-booked people across teams before the week starts.
+- Ledger recurring meetings and ask when each last changed anything.
+- Check the week after a holiday, where everything tends to pile up.
+
 ## Keep it running
 
 This checks one stretch, once. For a weekly ledger of the

@@ -51,6 +51,20 @@ spending totals sit side by side so the gap is plain.
   Ask: "Ledger my repeating charges with amounts and renewal dates. Which ones did I forget about?"
   Flow: Repeating charges listed with yearly cost -> forgotten ones named -> you decide what to cancel -> re-check next quarter.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which kind grew most since last month, and why it might have.
+- Turn yearly charges into a monthly figure so they stop surprising you.
+- List spending that happens only on weekends, just to see it plainly.
+- Pick one leak and ledger next month the same way to compare.
+- Ask what the three biggest single purchases of the quarter were.
+- Separate one-off costs from repeating ones before judging the month.
+- Set a rough ceiling for one kind and watch it weekly, not monthly.
+- Ask which subscriptions overlap in purpose.
+- Ledger a holiday month beside a normal month to see the real difference.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

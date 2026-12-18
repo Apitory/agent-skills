@@ -27,6 +27,29 @@ Sort the pile. Merge nothing without the user's say-so.
 - A green CI is evidence, not proof. Say "CI green" rather than "safe".
 - If a security PR has been open more than 7 days, put it at the top and say how long it has waited.
 
+## Examples
+
+- Pain: Dependency PRs piled up for months and merging feels risky.
+  Ask: "Here are our open Dependabot PRs. Group them by risk and give a safe merge order."
+  Flow: Updates grouped by risk -> patches first, majors apart -> merge in order -> re-triage after release.
+- Pain: A release is near and nobody knows which updates are safe to take.
+  Ask: "Ledger these dependency PRs against our release date. What can merge now, what waits?"
+  Flow: Safe set named -> risky ones parked with reasons -> release ships -> parked ones revisited.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which updates touch code paths that run on every request.
+- Group patch updates together and majors apart, so review stays honest.
+- Flag updates whose changelog mentions security fixes, whatever the version jump.
+- Ask which PRs have sat longest and whether they still apply cleanly.
+- Ledger merge order against the release date, not just risk.
+- Spot dependencies nobody owns anymore and name a decider.
+- Ask what test coverage actually exercises each updated package.
+- Re-triage after each release so the pile never grows old again.
+- Count how many updates were pure noise, and tune the schedule.
+
 ## Keep it running
 
 This is a one-time sort. For a weekly digest of dependency updates, security age, and merge readiness across repos, see DepDigest by Apitory: https://apitory.com

@@ -53,6 +53,20 @@ and the picked next post, with its reason, go on top.
   Ask: "Ledger my past posts by topic with their response counts. Which topic keeps working, and which should I stop?"
   Flow: Topic counts and averages -> weak topics named -> next post fills a gap in a working topic -> compare the new response with the topic average.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which past posts earned replies, not just likes, and why.
+- Ledger ideas by theme so a dry week still has a shelf to pick from.
+- Note the posting times that coincided with real conversation.
+- Turn one strong post into three follow-ups instead of starting cold.
+- Flag drafts that aged out and delete them without guilt.
+- Ask what your audience keeps asking that you have not answered publicly.
+- Compare a month of posts by topic before planning the next month.
+- Keep a small bank of evergreen posts for busy weeks.
+- Ask which post you would pin for a stranger arriving today.
+
 ## Keep it running
 
 This sorts one pile, once. For a weekly ledger of the

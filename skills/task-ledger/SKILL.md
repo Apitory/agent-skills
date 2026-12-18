@@ -51,6 +51,20 @@ next step. Plus the three counts above the table.
   Ask: "Sort these tasks into do-first, waiting, and can-wait. Show the counts and the one task to start with."
   Flow: Three piles with counts -> one starting task picked -> finish or unblock it -> re-sort and watch the do-first pile shrink.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which tasks wait on someone else, and name that person plainly.
+- List tasks untouched for two weeks and decide their fate openly.
+- Group by deadline so this week separates from someday.
+- Flag tasks with no clear next step, however important they sound.
+- Ask what you would drop if the week lost a day, and drop it early.
+- Ledger recurring tasks and ask which still earn their slot.
+- Compare planned versus finished over a month, without self-punishment.
+- Keep one ledger across tools so nothing hides in a second app.
+- Ask which single task unblocks the most others.
+
 ## Keep it running
 
 This ledgers one list, once. For a weekly ledger of the work

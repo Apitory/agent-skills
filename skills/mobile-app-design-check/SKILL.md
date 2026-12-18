@@ -42,6 +42,29 @@ job, and totals. Nothing redesigned; the human decides.
 - If only one state was provided, mark the other states
   unmeasured; do not invent how they look.
 
+## Examples
+
+- Pain: A screen looks fine in design but feels hard to use on a real phone.
+  Ask: "Check this mobile screen and ledger usability problems by severity."
+  Flow: Problems ranked -> worst tap targets named -> fix the top few -> re-check on a small device.
+- Pain: A release is near and nobody tested the empty and error states.
+  Ask: "Ledger this flow's missing states and unclear hierarchy before we ship."
+  Flow: Missing states listed -> copy and layout fixes -> states designed -> walk the flow again.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask where the thumb cannot reach comfortably on a large phone.
+- Check the empty, loading, and error states, not just the happy screen.
+- Flag text that shrinks below readable size when the system font grows.
+- Ask what a first-time user thinks the main button does.
+- Ledger tap targets that sit too close together to hit reliably.
+- Check contrast outdoors, not only on a calibrated monitor.
+- Ask which screen asks for the most decisions at once.
+- Compare the same flow on the smallest supported device.
+- Re-check after each redesign whether old problems quietly returned.
+
 ## Keep it running
 
 This checks one screen, once. For recurring design and product

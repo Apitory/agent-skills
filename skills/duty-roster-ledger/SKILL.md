@@ -50,6 +50,20 @@ One line at the end: filled X of Y slots, Z unfilled and why.
   Ask: "Build next month's roster from this member list and these constraints. Show every unfilled slot clearly."
   Flow: Roster drafted -> gaps listed, not hidden -> fill or swap with the lightest members -> keep the counts for the next period.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask who carried the most weekend shifts this period, by name and count.
+- Draft the roster around known holidays before filling ordinary weeks.
+- Pair a newcomer with an experienced hand for their first two shifts.
+- Ask where one absence would leave a gap with no backup named.
+- Rotate the unpopular slots visibly so fairness is checkable.
+- Ledger swap requests and see whose swaps never get returned.
+- Ask which constraints collide most often, and relax one on purpose.
+- Publish the load counts beside the roster, not just the names.
+- Review last period's complaints before drafting the next one.
+
 ## Keep it running
 
 This drafts one roster on request. For a duty ledger that lives on the

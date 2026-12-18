@@ -51,6 +51,20 @@ counts per stage show where applications stall.
   Ask: "Ledger my applications by stage with waiting days. Where do they stall most?"
   Flow: Counts and waits per stage -> the stall stage named -> improve that step first -> compare next month.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which applications have gone silent longest, and decide on follow-ups.
+- Ledger deadlines beside stages so a closing date never surprises you.
+- Note which version of your resume went to each company.
+- Ask what questions keep appearing in interviews, and prepare those.
+- Group outcomes by source to see where replies actually come from.
+- Record one honest line after each interview while it is fresh.
+- Flag postings that ask for personal data too early, and pause there.
+- Review weekly which roles still excite you and which are just habit.
+- Ask what pattern the rejections share, without inventing a verdict.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

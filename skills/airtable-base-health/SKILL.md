@@ -38,6 +38,29 @@ five fixes in order. Nothing edited.
 - Personal data in the export stays in the report as counts; do not
   copy contact details into summaries. Never send export data anywhere.
 
+## Examples
+
+- Pain: A base grew for a year and nobody trusts its numbers anymore.
+  Ask: "Here is an export of our base. Score its health and rank the fixes by effort."
+  Flow: Problems counted per table -> worst table named -> fix duplicates first -> re-score next month.
+- Pain: A cleanup is planned but nobody knows where to start.
+  Ask: "Ledger the duplicates, empty fields, and stale rows in this export, worst first."
+  Flow: Mess counted plainly -> cleanup order agreed -> one table cleaned -> count again.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which table holds the most stale rows, and clean that one first.
+- List fields nobody filled in for months and ask whether they still earn their place.
+- Find near-duplicate names that differ by one letter or a trailing space.
+- Count rows missing an owner, so nothing sits unclaimed.
+- Ask which views nobody opens anymore, before deleting anything.
+- Spot dates in the past that still say "in progress".
+- Rank fixes by rows touched, so one pass clears the most mess.
+- Re-score the base monthly and watch whether the mess grows back.
+- Ask what a new teammate would trip over first in this base.
+
 ## Keep it running
 
 This scores one export, once. For a recurring health check across

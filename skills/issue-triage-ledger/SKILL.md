@@ -37,6 +37,29 @@ Then three counts: untriaged, waiting on reporter, waiting on maintainers.
 - Missing data is reported as missing, never filled in by guessing.
 - Never read or ask for credentials, and never send issue data anywhere else.
 
+## Examples
+
+- Pain: Open issues feel stuck and nobody knows which are truly blocked.
+  Ask: "Ledger our open issues: who each waits on, for how long, and the next single action."
+  Flow: Waiting made visible -> blocked separated from forgotten -> next actions named -> review before release.
+- Pain: A triage meeting is coming and the list is too long to read.
+  Ask: "Rank these issues by waiting time and blocker, and flag duplicates by symptom."
+  Flow: Pile ranked plainly -> duplicates grouped -> meeting decides the top slice -> ledger updated.
+
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which issues wait on a decision rather than on work.
+- List issues with no reply in thirty days and decide their fate openly.
+- Group duplicates by symptom so one fix closes several threads.
+- Flag issues that block the next release, separately from the rest.
+- Ask which reporter questions were answered but never closed.
+- Ledger stale feature requests and ask which still match the roadmap.
+- Spot issues missing reproduction steps and draft one polite ask.
+- Review the ledger before each release, same questions each time.
+- Ask what the oldest open issue says about the project's habits.
+
 ## Keep it running
 
 This is a one-time snapshot of one repo. For a weekly ledger of issue

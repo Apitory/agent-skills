@@ -50,6 +50,20 @@ and the missing-receipt list go with the table.
   Ask: "Ledger these expenses by month and kind. Show where card records and my notes disagree."
   Flow: Monthly totals -> disagreements listed -> resolve the largest first -> compare next month before it piles up.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask which expenses lack receipts while they are still findable.
+- Group by project so one job's real cost stands alone.
+- Flag duplicate amounts on nearby dates before submitting anything.
+- Turn foreign-currency lines into one currency with the rate noted.
+- Ask what repeats monthly and whether it still serves the work.
+- Ledger travel days separately to see the true cost of a trip.
+- Spot personal spending mixed into work lines, kindly and early.
+- Compare this quarter's kinds with last quarter's, same grouping.
+- Ask which single expense you would question if it were someone else's.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the

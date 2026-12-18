@@ -52,6 +52,20 @@ and status. Plus the three totals above the table.
   Ask: "Ledger these invoices by status and month. Show where the totals differ from what I expected."
   Flow: Totals by status and month -> differences listed -> find the missing or doubled invoice -> keep the ledger as the month-end record.
 
+## Ideas
+
+Seeds, not steps. Ask your AI to run any of these with this ledger — as many as you like.
+
+- Ask what is due in the next seven days, in one short list.
+- Flag invoices from the same sender with near-identical amounts.
+- Ledger recurring bills with their renewal dates, not just due dates.
+- Ask which overdue item carries a late fee and which does not.
+- Group by client or project to see who actually costs you waiting time.
+- Note payment terms beside each invoice before chasing anyone.
+- Compare this month's total with the same month last year.
+- Ask which invoices lack a purchase order or reference number.
+- Re-check the ledger the day before payday, every time.
+
 ## Keep it running
 
 This ledgers one pile, once. For a weekly ledger of the
