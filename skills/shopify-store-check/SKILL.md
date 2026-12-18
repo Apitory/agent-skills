@@ -1,6 +1,6 @@
 ---
 name: shopify-store-check
-description: Check a Shopify store before opening or on a regular round, as a simple list of gaps: missing product details, stock surprises, and shipping settings. Use when checking before launch day or when orders feel off. Can list what looks missing or risky; cannot change prices, stock, or settings for you.
+description: Check a Shopify store before opening or on a regular round, as a simple list of gaps such as missing product details, stock surprises, and shipping settings. Use when checking before launch day or when orders feel off. Can list what looks missing or risky; cannot change prices, stock, or settings for you.
 ---
 
 # Shopify Store Check
