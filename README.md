@@ -307,6 +307,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [sns-burnout-check](skills/sns-burnout-check/SKILL.md) | Posting feels dreadful and rest days vanish | Accounts, rhythm, tasks, and energy notes | Workload tally, lighter rhythm, and pause plan | Diagnosing or treating any health condition |
 | [cross-post-adapt](skills/cross-post-adapt/SKILL.md) | Identical posts land flat on half the channels | Original post, platforms, limits, and rules | Adapted version per platform with a change log | Posting for you or promising equal response |
 
+| [stealth-ad-check](skills/stealth-ad-check/SKILL.md) | Gifted or paid content may read as a hidden ad | Draft text plus payment, gift, discount, or affiliate details | Flagged phrases, clearer wording, and rule-check questions | Giving legal advice or deciding compliance |
+| [sponsorship-fit-check](skills/sponsorship-fit-check/SKILL.md) | A sponsorship offer is tempting but fit is unclear | Offer details, audience notes, and past sponsor outcomes | Fit scorecard, risks, missing terms, and draft questions | Promising audience response or signing terms |
+| [social-lead-leak-check](skills/social-lead-leak-check/SKILL.md) | Posts get attention but inquiries stay flat | Post, profile, link destination, and desired action | Leak map, ranked fixes, and revised wording | Accessing private data or promising sales |
+| [sns-crisis-first-step](skills/sns-crisis-first-step/SKILL.md) | Complaints or criticism are spreading fast | Original post, sample comments, and known facts | Fact list, draft holding reply, and decision checklist | Deleting posts or admitting fault for you |
+| [dm-inquiry-sort](skills/dm-inquiry-sort/SKILL.md) | Direct messages pile up and buyers wait | Pasted message texts with dates and channels | Sorted groups, urgency flags, and draft replies | Reading inboxes or sending replies for you |
+| [ad-spend-leak-check](skills/ad-spend-leak-check/SKILL.md) | Ad budget drains with unclear results | Campaign figures, settings, and downstream outcomes | Leak list, segment comparison, and test suggestions | Changing budgets or guaranteeing returns |
+| [usage-rights-ledger](skills/usage-rights-ledger/SKILL.md) | Content reuse permissions are getting fuzzy | Asset list, creators, channels, and agreements | Rights ledger with expiry and scope flags | Interpreting contracts or granting permission |
+| [ugc-permission-ledger](skills/ugc-permission-ledger/SKILL.md) | Customer content is tempting to repost | Customer posts, handles, and intended uses | Consent ledger, request drafts, and scope flags | Assuming consent or contacting customers |
+| [multi-account-voice-guard](skills/multi-account-voice-guard/SKILL.md) | Several accounts risk tone and detail mix-ups | Account voice notes and labeled drafts | Drift flags, rewrites, and pre-post checklist | Posting to accounts or impersonating people |
+| [sns-content-calendar](skills/sns-content-calendar/SKILL.md) | Posting is random or hard to sustain | Available time, channels, offers, and topics | Dated calendar with themes and asset needs | Posting for you or promising growth |
+| [analytics-insight-note](skills/analytics-insight-note/SKILL.md) | Dashboards pile up without clear decisions | Metrics for comparable periods plus post details | Insight note with hypotheses and next tests | Proving causes or making definitive claims |
+| [disclosure-check](skills/disclosure-check/SKILL.md) | Commercial content needs clear disclosure | Draft plus sponsorship, gift, or affiliate details | Presence, plainness, and placement findings | Giving legal advice or certifying compliance |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -567,10 +580,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [sns-burnout-check](skills/sns-burnout-check/SKILL.md) | A creator posts daily on three platforms and dreads opening the apps | "Check my posting load and suggest a lighter rhythm" |
 | [cross-post-adapt](skills/cross-post-adapt/SKILL.md) | A florist pastes the same long caption on every channel and it flops on short-form feeds | "Adapt this workshop announcement for three platforms" |
 
+| [stealth-ad-check](skills/stealth-ad-check/SKILL.md) | A creator received a free skincare set and drafted a glowing review with no mention of the gift | "Check this caption before I post it" |
+| [sponsorship-fit-check](skills/sponsorship-fit-check/SKILL.md) | A fitness creator is offered a supplement deal that conflicts with past advice | "Should I take this sponsorship" |
+| [social-lead-leak-check](skills/social-lead-leak-check/SKILL.md) | A salon gets saves on hairstyle posts but few bookings | "Where are interested people dropping off" |
+| [sns-crisis-first-step](skills/sns-crisis-first-step/SKILL.md) | A cafe post about a price rise draws angry comments and a false rumor | "Help us respond calmly in the first hour" |
+| [dm-inquiry-sort](skills/dm-inquiry-sort/SKILL.md) | A handmade shop has forty unread messages after a market weekend | "Sort these DMs and draft replies" |
+| [ad-spend-leak-check](skills/ad-spend-leak-check/SKILL.md) | A clothing shop boosted three posts and only one brought orders | "Where is our ad money leaking" |
+| [usage-rights-ledger](skills/usage-rights-ledger/SKILL.md) | A restaurant reuses photographer images in ads but cannot recall the agreed period | "Build a rights ledger for our photos" |
+| [ugc-permission-ledger](skills/ugc-permission-ledger/SKILL.md) | A bakery wants to repost customer cake photos from a hashtag | "Track permission for these photos" |
+| [multi-account-voice-guard](skills/multi-account-voice-guard/SKILL.md) | An owner runs a cafe account and a catering account with different tones | "Check these drafts are not mixed up" |
+| [sns-content-calendar](skills/sns-content-calendar/SKILL.md) | A florist posts only when a bouquet order finishes | "Plan a month of posts we can keep up" |
+| [analytics-insight-note](skills/analytics-insight-note/SKILL.md) | A shop sees saves rise after tutorial posts but sales stay flat | "What do these numbers actually say" |
+| [disclosure-check](skills/disclosure-check/SKILL.md) | An affiliate post hides its disclosure among twenty hashtags | "Check our disclosure before posting" |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-256 skills as one plugin:
+268 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
