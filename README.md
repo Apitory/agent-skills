@@ -346,6 +346,15 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [tax-doc-readiness](skills/tax-doc-readiness/SKILL.md) | Before filing season | Accountant document list | Readiness checklist with gaps | Tax advice or filing returns |
 | [insurance-renewal-check](skills/insurance-renewal-check/SKILL.md) | When renewal quotes arrive | Policy and quote summaries | Renewal table with change flags | Coverage recommendations or binding |
 
+| [rent-negotiation-prep](skills/rent-negotiation-prep/SKILL.md) | When a lease renewal nears | Lease terms and cost notes | Prep sheet with talking points | Negotiating or legal advice |
+| [equipment-maintenance-cost](skills/equipment-maintenance-cost/SKILL.md) | When repair bills feel constant | Machine list and repair bills | Cost ledger per machine | Fault diagnosis or purchase approval |
+| [energy-bill-waste-check](skills/energy-bill-waste-check/SKILL.md) | When utility costs climb | Monthly bills and site notes | Waste report with spike flags | Electrical work or savings guarantees |
+| [printing-cost-ledger](skills/printing-cost-ledger/SKILL.md) | When print bills surprise you | Print job and cost notes | Cost ledger with waste share | Printer control or solo policy |
+| [travel-expense-policy-check](skills/travel-expense-policy-check/SKILL.md) | When trip claims arrive | Claims and policy limits | Flagged items with questions | Approving or paying claims |
+| [freelancer-payment-ledger](skills/freelancer-payment-ledger/SKILL.md) | When contractor payments scatter | Work, invoice, and payment notes | Ledger with owed amounts | Sending payments or drafting contracts |
+| [royalty-tracking-ledger](skills/royalty-tracking-ledger/SKILL.md) | When royalty statements arrive | Statement summaries by work | Income ledger with gap flags | Publisher audits or legal advice |
+| [grant-deadline-ledger](skills/grant-deadline-ledger/SKILL.md) | When funding chances matter | Grant list and requirements | Deadline ledger with actions | Full applications or funding promises |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -645,10 +654,19 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [tax-doc-readiness](skills/tax-doc-readiness/SKILL.md) | Our accountant waits on three documents. | "Check tax document readiness." |
 | [insurance-renewal-check](skills/insurance-renewal-check/SKILL.md) | Premium jumped and cover shrank. | "Check this insurance renewal." |
 
+| [rent-negotiation-prep](skills/rent-negotiation-prep/SKILL.md) | Landlord wants a big increase next term. | "Prepare our rent negotiation." |
+| [equipment-maintenance-cost](skills/equipment-maintenance-cost/SKILL.md) | One old machine eats every repair budget. | "Total maintenance cost by machine." |
+| [energy-bill-waste-check](skills/energy-bill-waste-check/SKILL.md) | Power bills jumped with no new equipment. | "Check energy bills for waste spikes." |
+| [printing-cost-ledger](skills/printing-cost-ledger/SKILL.md) | Ink and paper bills keep surprising us. | "Ledger our printing costs." |
+| [travel-expense-policy-check](skills/travel-expense-policy-check/SKILL.md) | Travel claims break rules nobody enforces. | "Check travel expenses against policy." |
+| [freelancer-payment-ledger](skills/freelancer-payment-ledger/SKILL.md) | A freelancer asks about a forgotten payment. | "Ledger freelancer payments owed." |
+| [royalty-tracking-ledger](skills/royalty-tracking-ledger/SKILL.md) | One book stopped paying royalties. | "Track royalties by work and period." |
+| [grant-deadline-ledger](skills/grant-deadline-ledger/SKILL.md) | We found a grant a week after it closed. | "Ledger grant deadlines we track." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-292 skills as one plugin:
+300 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

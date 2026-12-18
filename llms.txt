@@ -494,6 +494,15 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [tax-doc-readiness](skills/tax-doc-readiness/SKILL.md): Check that tax documents are gathered and complete. Use when filing season starts with missing papers. Can list needed documents and gaps; cannot give tax advice or file returns.
 - [insurance-renewal-check](skills/insurance-renewal-check/SKILL.md): Prepare insurance renewals with coverage and cost changes. Use when renewal quotes arrive with little time to compare. Can list policies, dates, and change notes; cannot recommend coverage or bind policies.
 
+- [rent-negotiation-prep](skills/rent-negotiation-prep/SKILL.md): Prepare rent talks with costs, comparisons, and asks. Use when a lease renewal or increase letter arrives. Can organize numbers and talking points; cannot negotiate or give legal advice.
+- [equipment-maintenance-cost](skills/equipment-maintenance-cost/SKILL.md): Track maintenance cost per machine and spot money pits. Use when repair bills feel constant but uncounted. Can total cost by machine and age; cannot diagnose faults or approve replacement.
+- [energy-bill-waste-check](skills/energy-bill-waste-check/SKILL.md): Spot energy waste from bills and usage patterns. Use when utility costs climb without a clear reason. Can compare periods and flag odd spikes; cannot inspect wiring or guarantee savings.
+- [printing-cost-ledger](skills/printing-cost-ledger/SKILL.md): Track printing cost by job, team, and waste type. Use when paper, ink, and reprints quietly add up. Can total cost and flag reprint causes; cannot control printers or set policy alone.
+- [travel-expense-policy-check](skills/travel-expense-policy-check/SKILL.md): Check travel expenses against your own policy rules. Use when trip claims arrive messy and inconsistent. Can flag over-limit or missing-proof items; cannot approve claims or set policy.
+- [freelancer-payment-ledger](skills/freelancer-payment-ledger/SKILL.md): Track freelancer work, invoices, and payment status. Use when contractor payments scatter across chats. Can list owed, paid, and overdue amounts; cannot pay contractors or draft contracts.
+- [royalty-tracking-ledger](skills/royalty-tracking-ledger/SKILL.md): Track royalty income by work, source, and period. Use when statements arrive in many formats. Can total earnings and flag missing statements; cannot audit publishers or give legal advice.
+- [grant-deadline-ledger](skills/grant-deadline-ledger/SKILL.md): Track grant deadlines, requirements, and document readiness. Use when funding chances expire unnoticed. Can rank grants by fit, amount, and due date; cannot write full applications or promise funding.
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -1073,6 +1082,23 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - tax-doc-readiness: Pain: Platform income papers never arrived. Ask: "List missing income documents." Flow: Rank gaps and draft sender requests.
 - insurance-renewal-check: Pain: Premium jumped and cover shrank. Ask: "Check this insurance renewal." Flow: Compare old and new terms side by side.
 - insurance-renewal-check: Pain: Three policies renew the same month. Ask: "List upcoming insurance renewals." Flow: Rank by date and cost with prep notes.
+
+- rent-negotiation-prep: Pain: Landlord wants a big increase next term. Ask: "Prepare our rent negotiation." Flow: Organize costs, comparisons, and asks.
+- rent-negotiation-prep: Pain: Repairs keep falling on us as tenants. Ask: "Prep repair points for the lease talk." Flow: List issues, costs, and trade-off asks.
+- equipment-maintenance-cost: Pain: One old machine eats every repair budget. Ask: "Total maintenance cost by machine." Flow: Rank money pits against replacement cost.
+- equipment-maintenance-cost: Pain: Downtime hurts more than repair bills. Ask: "Add downtime cost to machine records." Flow: Show total burden per machine.
+- energy-bill-waste-check: Pain: Power bills jumped with no new equipment. Ask: "Check energy bills for waste spikes." Flow: Compare months and flag odd jumps.
+- energy-bill-waste-check: Pain: One site uses double the energy of another. Ask: "Compare energy use across sites." Flow: Normalize by size and rank gaps.
+- printing-cost-ledger: Pain: Ink and paper bills keep surprising us. Ask: "Ledger our printing costs." Flow: Group by team and reprint cause, total waste.
+- printing-cost-ledger: Pain: Reprints eat the design budget. Ask: "Track reprint reasons this month." Flow: Rank causes and draft a proof check.
+- travel-expense-policy-check: Pain: Travel claims break rules nobody enforces. Ask: "Check travel expenses against policy." Flow: Flag over-limit and missing-proof items.
+- travel-expense-policy-check: Pain: Same trip claimed twice in parts. Ask: "Look for duplicate travel claims." Flow: Match dates and amounts, list suspects.
+- freelancer-payment-ledger: Pain: A freelancer asks about a forgotten payment. Ask: "Ledger freelancer payments owed." Flow: Match work to invoices and flag overdue.
+- freelancer-payment-ledger: Pain: Contractor costs surprise us monthly. Ask: "Total freelancer cost by project." Flow: Group spend and upcoming payments.
+- royalty-tracking-ledger: Pain: One book stopped paying royalties. Ask: "Track royalties by work and period." Flow: Ledger income and flag missing statements.
+- royalty-tracking-ledger: Pain: Statements use formats we cannot compare. Ask: "Normalize royalty statements into one table." Flow: Align periods and total by work.
+- grant-deadline-ledger: Pain: We found a grant a week after it closed. Ask: "Ledger grant deadlines we track." Flow: Rank by fit and date with readiness gaps.
+- grant-deadline-ledger: Pain: Documents are never ready in time. Ask: "Check grant document readiness." Flow: List missing pieces per deadline.
 
 ## License
 
