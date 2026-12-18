@@ -26,7 +26,7 @@ whole and check the wording against them before installing anything:
 - **License and sources stated.** MIT throughout. Where a skill was inspired
   by an existing one, the source and its license are credited in one line.
 - **Small on purpose.** One pain per skill, at most 80 lines (the longest
-  today is 49). Short enough to read whole before you trust it.
+  today is 52). Short enough to read whole before you trust it.
 
 If a skill ever breaks one of these, that is a bug. Please report it.
 
@@ -44,6 +44,9 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [safe-browser-check](skills/safe-browser-check/SKILL.md) | "Is it up"; "did the page change"; confirming what a site shows before acting | URL and a stated expectation | Expected vs observed note with screenshot or quoted evidence | Log in; submit forms; buy; change anything on the site |
 | [airtable-base-health](skills/airtable-base-health/SKILL.md) | An Airtable base feels messy; before a cleanup; "how bad is it" | CSV export per table or pasted records | Per-table counts of duplicates, empty key fields, stale rows; ranked fixes | Connect to Airtable; edit records; judge business correctness |
 | [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md) | A HubSpot portal feels bloated; before a migration; "what can we remove" | Exports of contacts, companies, deals, property list | Cleanup ledger: duplicates, stale records, unused properties with counts | Delete, merge, or edit anything in HubSpot |
+| [grill-the-plan](skills/grill-the-plan/SKILL.md) | A plan feels too smooth; before committing money or time; "what are we missing" | The plan, goal, deadline | Question ledger: answers, evidence or unverified, open items ranked | Decide for you; guarantee the plan works |
+| [reliability-audit-ledger](skills/reliability-audit-ledger/SKILL.md) | Before a launch; after an outage; "what breaks if this dies" | Architecture notes, service list, backup settings, runbooks | Ledger of single points of failure, untested restores, missing runbooks | Test failover; fix the system; certify it reliable |
+| [mobile-app-design-check](skills/mobile-app-design-check/SKILL.md) | Reviewing a mobile screen; before shipping; "is this easy to use" | Screenshots, mockups, or screen description with state | Findings by severity, missing states, tap count to the main job | Test on real devices; judge brand taste; redesign |
 
 ## Install
 

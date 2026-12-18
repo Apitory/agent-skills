@@ -35,6 +35,12 @@ Install: npx skills add Apitory/agent-skills (runs that third-party CLI; or copy
   - Full version: https://apitory.com
 - [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md): Build a cleanup ledger for a HubSpot portal from exports — duplicate contacts and companies, unused properties, stale deals. Use when a portal feels bloated, before a migration, or when someone asks "what can we remove". Can list candidates with counts and last-activity dates; cannot delete, merge, or edit anything in HubSpot.
   - Full version: https://apitory.com
+- [grill-the-plan](skills/grill-the-plan/SKILL.md): Stress-test a plan by asking one hard question at a time and ledgering each answer. Use when a plan, launch, or proposal feels too smooth, before committing money or time, or when someone asks "what are we missing". Can surface untested assumptions, missing owners, and kill criteria; cannot decide for you or guarantee the plan works.
+  - Full version: https://apitory.com
+- [reliability-audit-ledger](skills/reliability-audit-ledger/SKILL.md): Audit a system for single points of failure and missing recovery steps, and ledger them by blast radius. Use when preparing a launch, after an outage, or when someone asks "what breaks if this dies". Can list single points of failure, untested backups, and missing runbooks from what you show it; cannot test failover, fix the system, or certify it reliable.
+  - Full version: https://apitory.com
+- [mobile-app-design-check](skills/mobile-app-design-check/SKILL.md): Check a mobile screen for usability problems and ledger them by severity. Use when reviewing a mobile design or screenshot, before shipping a screen, or when someone asks "is this easy to use". Can flag small tap targets, unclear hierarchy, and missing states from what you show it; cannot test on real devices, judge brand taste, or redesign the screen for you.
+  - Full version: https://apitory.com
 
 ## License
 
