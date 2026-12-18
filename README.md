@@ -4,6 +4,10 @@
 
 Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts.
 
+Small, clean parts that make your AI better at one job. Not sure if
+it's safe? Ask your AI to read it first — every skill is plain text
+it can check in seconds.
+
 [日本語版 README](README.ja.md)
 
 ## Clean by design

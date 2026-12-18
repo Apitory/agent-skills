@@ -2,6 +2,7 @@
 
 Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts, no credential access, read-only by default.
 Install: npx skills add Apitory/agent-skills (runs that third-party CLI; or copy a skill folder instead)
+For humans: small, clean parts that make your AI better at one job. Not sure if it is safe? Ask your AI to read the skill first; it is plain text it can check in seconds.
 
 ## Promises (clean by design)
 
