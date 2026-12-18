@@ -121,6 +121,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [repair-estimate-explain](skills/repair-estimate-explain/SKILL.md) | A repair quote feels high and unreadable | Estimate lines as given | Plain-words reading, flags, shop questions | Judge price; diagnose; negotiate |
 | [crop-work-log](skills/crop-work-log/SKILL.md) | Crop notes scatter across notebooks | Fields, crops, task notes, dates | Log by field and date, season summary | Advise chemicals; predict yield |
 
+| [print-spec-checklist](skills/print-spec-checklist/SKILL.md) | Sending a flyer, card, or booklet to print | Job purpose, quantity, file details, printer questions | Spec checklist with risky items flagged | Proof artwork; guarantee print quality |
+| [dock-wait-report](skills/dock-wait-report/SKILL.md) | Drivers wait at warehouses; detention is disputed | Arrival, dock, load, departure times per stop | Wait totals by place and reason, short report | Track vehicles; prove fault; file claims |
+| [commute-deadtime-pick](skills/commute-deadtime-pick/SKILL.md) | The commute feels wasted or draining | Ride length, mode, energy by direction | Activity rotation matched to the ride | Shorten the commute; promise learning results |
+| [evening-cart-trim](skills/evening-cart-trim/SKILL.md) | Shopping after work; basket outgrows the list | Shopping list, cart contents, fridge notes | Sorted cart with put-back reasons | Shop for you; judge your diet; guarantee savings |
+| [month-end-receipt-bucket](skills/month-end-receipt-bucket/SKILL.md) | Month end; expense report due; receipt missing | Receipt list with dates, amounts, purposes | Buckets with totals and missing items flagged | File taxes; claim expenses; invent amounts |
+| [decision-regret-shield](skills/decision-regret-shield/SKILL.md) | Choosing between options; regret reopening a choice | Options, reasons, unknowns, deadline | Decision record with review date | Choose for you; guarantee no regret |
+| [awkward-followup-bridge](skills/awkward-followup-bridge/SKILL.md) | A reply is weeks late; a thread died | Waiting threads, relationships, dates | Sorted draft openers, short enough to send | Send messages; guarantee a warm reply |
+| [morning-weather-outfit](skills/morning-weather-outfit/SKILL.md) | Forecast swings; long day out; dressing wrong | Weather you report, schedule, closet notes | Layered outfit plan for the day | Fetch live weather; guarantee comfort |
+| [handoff-blindspot](skills/handoff-blindspot/SKILL.md) | Taking over work; writing a handover | Handoff document or process notes | Blind-spot ledger with ranked questions | Do the job; verify undocumented rules |
+| [status-to-decision](skills/status-to-decision/SKILL.md) | Reports read but nothing decided; approval stalls | Status update or project notes | Decision brief with options and deadlines | Decide for the group; chase approvers |
+| [irregular-income-buffer](skills/irregular-income-buffer/SKILL.md) | Freelance or seasonal income swings | Past income by month, fixed costs | Buffer target and good-month rule | Predict income; give tax advice |
+| [manual-first-aid](skills/manual-first-aid/SKILL.md) | Appliance misbehaves; setup stalls; manual is huge | Symptom, error code, model kind | Manual search terms and checking order | Diagnose faults; judge warranty coverage |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -195,10 +208,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [repair-estimate-explain](skills/repair-estimate-explain/SKILL.md) | A car repair quote has lines you do not understand and a total that stings. | "Here is the repair estimate, line by line. Explain each in plain words and flag anything vague." |
 | [crop-work-log](skills/crop-work-log/SKILL.md) | Planting dates live in three notebooks and last season is already blurry. | "Here are my fields and crops. Set up a work log I can keep in two minutes a day." |
 
+| [print-spec-checklist](skills/print-spec-checklist/SKILL.md) | A flyer came back with white edges because the bleed was missing. | "Here is my flyer spec and file details. Check them against a print checklist and flag what is risky." |
+| [dock-wait-report](skills/dock-wait-report/SKILL.md) | Drivers wait hours at one warehouse and nobody can prove the pattern. | "Here are this month's arrival and departure notes. Ledger the waits by place and total them." |
+| [commute-deadtime-pick](skills/commute-deadtime-pick/SKILL.md) | Forty minutes each way vanish into scrolling and evenings feel worse. | "My train ride is forty minutes, seated, tired on the way home. Build a rotation that is not just scrolling." |
+| [evening-cart-trim](skills/evening-cart-trim/SKILL.md) | After-work shopping doubles the list and half of it expires. | "Here is my list and what is in my cart tonight. Sort it and tell me what to put back." |
+| [month-end-receipt-bucket](skills/month-end-receipt-bucket/SKILL.md) | Month end means a shoebox of receipts and an expense report due. | "Here are this month's receipts as a list. Bucket them by purpose and flag what is missing." |
+| [decision-regret-shield](skills/decision-regret-shield/SKILL.md) | A job change feels wrong three months in and the reasons are forgotten. | "Here is what I remember about choosing this job. Help me rebuild the record and set a fair review." |
+| [awkward-followup-bridge](skills/awkward-followup-bridge/SKILL.md) | A friend's message is three weeks old and replying feels worse daily. | "Here is the message I left unanswered and our relationship. Draft a short bridge reply I can send today." |
+| [morning-weather-outfit](skills/morning-weather-outfit/SKILL.md) | Spring days swing fifteen degrees and I dress wrong both ways. | "Today is 8 to 21 degrees, dry, office then a walk home. What layers should I wear?" |
+| [handoff-blindspot](skills/handoff-blindspot/SKILL.md) | I inherited a monthly report and the first exception stopped me cold. | "Here is the handoff document. List what a stranger could not do and the questions I should ask now." |
+| [status-to-decision](skills/status-to-decision/SKILL.md) | Weekly reports are read, nodded at, and nothing ever gets approved. | "Here is this week's status update. Extract the decisions needed and frame them with deadlines." |
+| [irregular-income-buffer](skills/irregular-income-buffer/SKILL.md) | Freelance income swings from plenty to nothing and rent does not care. | "Here are my last twelve months of income and my fixed costs. Size a buffer and a good-month rule." |
+| [manual-first-aid](skills/manual-first-aid/SKILL.md) | The washing machine shows an error code and the manual is a brick. | "My washer shows code E21 and stopped mid-cycle. What should I search in the manual and check first?" |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-82 skills as one plugin:
+94 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

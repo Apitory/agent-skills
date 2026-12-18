@@ -9,7 +9,7 @@
   "plugins": [
     {
       "category": "Productivity",
-      "description": "82 small, audited skills for AI agents. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+      "description": "94 small, audited skills for AI agents. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
       "name": "apitory-agent-skills",
       "source": "./",
       "tags": [
