@@ -66,6 +66,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [comment-reply-draft](skills/comment-reply-draft/SKILL.md) | Comments piled up; a reply is hard to word; a thread is heating up | Comment text and dates (no personal details) | Drafts grouped by kind and tone, counts, leave-alone notes | Send, delete, hide, or report comments |
 | [caption-rewrite-check](skills/caption-rewrite-check/SKILL.md) | A caption feels long, vague, or too salesy; before posting | The draft caption and any proof behind its claims | Flagged hype with reasons, two shorter rewrites with counts | Post or edit live posts; invent proof; promise spread |
 | [sns-post-ledger](skills/sns-post-ledger/SKILL.md) | Posting feels random; ideas keep getting lost; deciding what to post next | Ideas, drafts, past posts with dates and response counts | Ledger by state and topic, next post picked with its reason | Post, schedule, like, follow; promise reach or sales |
+| [budget-ledger](skills/budget-ledger/SKILL.md) | The month ends and you cannot tell where the money went | Income and spending list, no account numbers | Totals by kind, repeating charges flagged, biggest leak named | Move money, pay bills, give financial advice |
+| [study-plan-ledger](skills/study-plan-ledger/SKILL.md) | Studying feels endless; an exam date is set | Goal, date, topics, hours you can give | Topic ledger with state, sessions planned and done, weakest first | Learn for you; promise a passing score |
+| [travel-plan-ledger](skills/travel-plan-ledger/SKILL.md) | A trip is booked in pieces; packing forgets things | Bookings with dates and places, no codes | Date-order ledger with gaps flagged, packing list by bag | Book, pay, or change reservations |
+| [pantry-stock-ledger](skills/pantry-stock-ledger/SKILL.md) | Food expires unused; shopping buys doubles | Shelf list with amounts and expiry dates | Stock ledger, use-first list, shopping list from gaps | Order groceries or pay for anything |
+| [job-application-ledger](skills/job-application-ledger/SKILL.md) | Applications pile up across sites; replies get lost | Company, role, date, stage (no personal details) | Ledger by stage with waiting days and next step | Apply, send messages, promise a hire |
+| [contract-reading-check](skills/contract-reading-check/SKILL.md) | A contract is long; signing or renewal is near | Contract text, no personal details | Money clauses, binding dates, unclear clauses, ranked questions | Give legal advice; sign anything |
 
 ## Examples
 
@@ -86,11 +92,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [email-inbox-ledger](skills/email-inbox-ledger/SKILL.md) | Unread mail piled up and you cannot tell what needs a reply. | "Here are the subjects, dates, and senders, no personal details. Sort them into needs-reply, waiting, and can-file, longest wait first." |
 | [calendar-conflict-check](skills/calendar-conflict-check/SKILL.md) | A busy week is coming and clashes will only show up on the day. | "Here are my appointments with times and places. Flag overlaps, tight travel gaps, and anything needing preparation." |
 | [expense-ledger](skills/expense-ledger/SKILL.md) | Receipts piled up before a report and some are missing. | "Here is my expense list with dates, amounts, and receipt status. Total each kind and list duplicates and missing receipts." |
+| [budget-ledger](skills/budget-ledger/SKILL.md) | The month ends and the balance is lower than expected, again. | "Here is my spending this month with dates and amounts, no account numbers. Group it by kind and show the biggest leaks." |
+| [study-plan-ledger](skills/study-plan-ledger/SKILL.md) | An exam is coming and you do not know what to study first. | "Here are my topics and the exam date, with about one hour a day. Build a study ledger, weakest topics first." |
+| [travel-plan-ledger](skills/travel-plan-ledger/SKILL.md) | A trip is booked in pieces and you fear a gap between them. | "Here are my bookings with dates and places, no booking codes. Ledger them in order and flag any gaps." |
+| [pantry-stock-ledger](skills/pantry-stock-ledger/SKILL.md) | Food expires unused while shopping buys doubles. | "Here is what is on my shelves with rough amounts and expiry dates. Ledger it and build a use-first list." |
+| [job-application-ledger](skills/job-application-ledger/SKILL.md) | Applications piled up across sites and replies get lost. | "Here are my applications with company, role, date, and stage, no personal details. Ledger them and show what needs action first." |
+| [contract-reading-check](skills/contract-reading-check/SKILL.md) | A long contract arrived and signing is near. | "Here is the contract text, no personal details. Ledger the clauses that cost money or lock me in, and what is unclear." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-28 skills as one plugin:
+34 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
