@@ -17,6 +17,9 @@ Small, audited skills for AI coding agents. One pain per skill, plain Markdown, 
 | [find-agent-skills](skills/find-agent-skills/SKILL.md) | Finds an existing agent skill for a task and checks its license, length, and safety before installing. Popular is not the same as checked. |
 | [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | Builds a duty roster from members, period, and constraints, then counts each person's load and flags gaps and imbalance. |
 | [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md) | Turns open issues into a ledger of who each waits on, for how long, and the one next action. Reads and ranks; closes nothing. |
+| [safe-browser-check](skills/safe-browser-check/SKILL.md) | Checks a web page read-only against a stated expectation and leaves evidence. Looks and reports; logs in, submits, and buys nothing. |
+| [airtable-base-health](skills/airtable-base-health/SKILL.md) | Scores an Airtable base from an export: duplicates, empty key fields, stale records, ranked fixes. Counts the mess; edits nothing. |
+| [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md) | Ledgers HubSpot cleanup candidates from exports: duplicates, stale records, unused properties. Candidates only; deletes and merges nothing. |
 
 ## Install
 

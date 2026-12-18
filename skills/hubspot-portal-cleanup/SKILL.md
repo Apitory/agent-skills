@@ -1,0 +1,45 @@
+---
+name: hubspot-portal-cleanup
+description: Build a cleanup ledger for a HubSpot portal from exports — duplicate contacts and companies, unused properties, stale deals. Use when a portal feels bloated, before a migration, or when someone asks "what can we remove". Can list candidates with counts and last-activity dates; cannot delete, merge, or edit anything in HubSpot.
+---
+
+# HubSpot Portal Cleanup
+
+Candidates, not deletions. The ledger argues; the human decides.
+
+## Steps
+
+1. Work from exports the human provides (contacts, companies, deals,
+   property list). Never ask for a private app token or API key.
+2. Duplicates: same email on multiple contacts; same domain on
+   multiple companies; near-duplicates by name plus one matching
+   field. Count groups and records involved, per object type.
+3. Staleness: contacts with no activity past a stated threshold
+   (default 365 days), deals stuck in one stage past its typical
+   duration, companies with no associated contacts or deals.
+4. Property bloat: custom properties empty in over 95% of records,
+   and pairs of properties whose names suggest the same meaning.
+   List them with fill rates; renaming is a human call.
+5. Rank candidates by risk: obvious duplicates first, stale-but-real
+   records last. For each group state what would be lost if merged
+   or removed, based only on the export fields present.
+
+## Output
+
+A cleanup ledger: category, candidate count, records affected,
+oldest last-activity date, and the recommended human decision for
+each row. Totals up top. Nothing deleted or merged.
+
+## Stop conditions
+
+- Deleting, merging, archiving, or editing in HubSpot needs explicit
+  human confirmation. This skill only produces the candidate list.
+- If activity dates are missing from the export, mark staleness
+  unmeasured; do not infer it from create dates alone.
+- Contact details stay as counts and masked examples in the ledger;
+  never send portal data to a third party.
+
+## Keep it running
+
+This ledgers one export, once. For a recurring portal cleanup ledger
+with history, see Apitory Portal Cleanup Ledger: https://apitory.com

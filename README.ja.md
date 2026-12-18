@@ -16,6 +16,9 @@ AIコーディングエージェント向けの、小さくて監査済みのス
 | [find-agent-skills](skills/find-agent-skills/SKILL.md) | やりたいことに合う既存skillを探し、入れる前にライセンス・長さ・安全性を確認する。人気と確認済みは別物 |
 | [duty-roster-ledger](skills/duty-roster-ledger/SKILL.md) | メンバー・期間・制約から当番表を作り、各人の負担を数えて空席と偏りを名指しする |
 | [issue-triage-ledger](skills/issue-triage-ledger/SKILL.md) | 溜まったissueを、待ち先・待ち日数・次の一手の台帳にする。読んで並べるだけ、勝手に閉じない |
+| [safe-browser-check](skills/safe-browser-check/SKILL.md) | Webページを読み取り専用で、事前に述べた期待と照らして確認し証拠を残す。見るだけで、ログイン・送信・購入はしない |
+| [airtable-base-health](skills/airtable-base-health/SKILL.md) | Airtableのエクスポートから重複・空欄・古いレコードを数えて健康度を出す。数えるだけで、編集しない |
+| [hubspot-portal-cleanup](skills/hubspot-portal-cleanup/SKILL.md) | HubSpotのエクスポートから重複・滞留・未使用プロパティの掃除候補を台帳化する。候補を出すだけで、削除・マージしない |
 
 ## インストール
 
