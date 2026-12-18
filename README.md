@@ -6,7 +6,7 @@ Small skills for AI coding agents, checked against the promises below before rel
 
 Small parts that make your AI a little smarter at one job. They contain no dangerous programs, and no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
 
-Tools for improvement. No guarantees — your AI does the work; these parts teach it how to go about it.
+Tools for improving your work together with your AI. Your AI does the work; these parts teach it how to go about it.
 
 [日本語版 README](README.ja.md) · [README en español](README.es.md) · [繁體中文版 README](README.zh-TW.md)
 
