@@ -1,0 +1,50 @@
+---
+name: meeting-action-ledger
+description: Turn meeting notes into a simple list of what was decided, who does what, and by when. Use when a meeting ended and nobody is sure what was agreed. Can separate decisions, actions, and open questions; cannot decide for the group or send reminders to anyone.
+---
+
+# Meeting Action Ledger
+
+Meetings fail quietly. Everyone leaves with a different
+memory of what was decided, and the open questions get
+treated as if they were settled.
+
+## Steps
+
+1. Start from the notes you have. Leave out personal details
+   about people; a name or role is enough for the owner
+   column, and private remarks do not belong in the ledger.
+2. Split every line into three piles: decided, action, and
+   still open. If the notes do not say it was decided, it
+   goes in the open pile, not the decided one.
+3. For each action, write the owner and the deadline if one
+   was stated. If either is missing, write unknown instead
+   of guessing; a missing owner is a finding, not a blank
+   to fill.
+4. Count the shape of the meeting: how many decisions, how
+   many actions, how many actions with no owner, and how
+   many questions left open.
+5. End with the open pile. Those items need a person to
+   settle them before they become actions.
+
+## Output
+
+A ledger: decision or action, owner, deadline, and status.
+Open questions listed separately, plus the four counts
+above the table.
+
+## Stop conditions
+
+- Never send the ledger, reminders, or messages to anyone.
+  Sharing it needs explicit human confirmation.
+- Never read, request, store, or type credentials. If the
+  notes sit behind a login wall, stop and report the wall.
+- Never invent a decision, owner, or deadline to fill a
+  blank. Unknown stays unknown in the output.
+- Do not copy personal details from the notes into the
+  ledger. Roles and names for ownership are enough.
+
+## Keep it running
+
+This ledgers one meeting, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com

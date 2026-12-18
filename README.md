@@ -4,9 +4,7 @@
 
 Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts.
 
-Small, clean parts that make your AI better at one job. Not sure if
-it's safe? Ask your AI to read it first — every skill is plain text
-it can check in seconds.
+Small parts that make your AI a little smarter at one job. They contain no programs at all — just plain text, with no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
 
 [日本語版 README](README.ja.md)
 
@@ -57,6 +55,9 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [ticket-triage-ledger](skills/ticket-triage-ledger/SKILL.md) | Customer questions have piled up; deciding which to answer first | Ticket subjects and dates (no personal details) | Ledger by urgency, waiting time, one next step; drafts kept separate | Send replies; close tickets; promise refunds |
 | [task-ledger](skills/task-ledger/SKILL.md) | Tasks scattered across tools; cannot tell what is stuck | Task list or export with dates | Ledger by deadline, waits-on, days still, plus counts | Move, assign, or complete tasks; send reminders |
 | [shopify-store-check](skills/shopify-store-check/SKILL.md) | Before launch day; regular store round; orders feel off | Product list, stock, shipping zones, policies | Findings ledger ranked by customer impact, blockers first | Change prices, stock, or settings; place test orders |
+| [meeting-action-ledger](skills/meeting-action-ledger/SKILL.md) | A meeting ended; nobody is sure what was agreed | Meeting notes | Decisions, actions with owner and deadline, open questions apart | Decide for the group; send reminders |
+| [invoice-ledger](skills/invoice-ledger/SKILL.md) | Invoices piled up; cannot tell what is late | Invoice list with amounts and due dates | Ledger by due date with overdue and due-soon totals | Pay or approve payments; chase anyone |
+| [spreadsheet-cleanup-ledger](skills/spreadsheet-cleanup-ledger/SKILL.md) | A sheet grew messy; do not know where to start | A copy or export of the sheet | Counts of duplicates, gaps, spelling drift, ranked fixes | Edit, merge, or delete rows in the original |
 
 ## Install
 

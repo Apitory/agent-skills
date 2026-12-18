@@ -1,0 +1,49 @@
+---
+name: invoice-ledger
+description: Turn a pile of invoices into a simple list sorted by due date, amount, and status. Use when bills and invoices have piled up and you cannot tell what is late. Can count what is overdue and what is due soon; cannot pay anything or contact anyone for you.
+---
+
+# Invoice Ledger
+
+Invoices hide in piles. The late ones are rarely the
+biggest; they are the ones nobody wrote down with a date.
+
+## Steps
+
+1. Start from what you have: a list, a spreadsheet, or
+   copies of the invoices. Leave out bank details and
+   personal details; the ledger needs dates and amounts,
+   not account numbers.
+2. For each invoice, write four facts: who it is from or
+   to, the amount, the due date, and whether it is paid.
+   If a fact is unknown, write unknown instead of guessing.
+3. Count the days until each due date, or the days it is
+   already late. Sort overdue first, then due soon, then
+   the rest by date.
+4. Add up three totals: overdue, due within seven days,
+   and everything still unpaid. Keep currencies separate;
+   never mix them into one number.
+5. End with the oldest overdue item and the next due date.
+   Those two lines are what a human acts on first.
+
+## Output
+
+A ledger: invoice, amount, due date, days left or late,
+and status. Plus the three totals above the table.
+
+## Stop conditions
+
+- Never pay, schedule, or approve a payment. Paying needs
+  explicit human confirmation, every time.
+- Never send reminders, emails, or messages to anyone
+  named. This skill counts; a human does the chasing.
+- Never read, request, store, or type credentials or bank
+  details. If the records sit behind a login wall, stop
+  and report the wall.
+- Never invent an amount, date, or paid status to fill a
+  blank. Unknown stays unknown in the output.
+
+## Keep it running
+
+This ledgers one pile, once. For a weekly ledger of the
+work nobody tracks, see Apitory: https://apitory.com

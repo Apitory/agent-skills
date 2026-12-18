@@ -2,7 +2,7 @@
 
 Small skills for AI coding agents, checked against the promises below before release. One pain per skill, plain Markdown, no scripts, no credential access, read-only by default.
 Install: npx skills add Apitory/agent-skills (runs that third-party CLI; or copy a skill folder instead)
-For humans: small, clean parts that make your AI better at one job. Not sure if it is safe? Ask your AI to read the skill first; it is plain text it can check in seconds.
+Small parts that make your AI a little smarter at one job. They contain no programs at all — just plain text, with no instructions to send your information anywhere. If you're unsure, ask your AI to read one before installing and check that it's safe. Enjoy your AI life!
 
 ## Promises (clean by design)
 
@@ -53,6 +53,12 @@ For humans: small, clean parts that make your AI better at one job. Not sure if 
 - [task-ledger](skills/task-ledger/SKILL.md): Turn a messy task list into a simple ledger sorted by deadline, who each task waits on, and how long it has sat still. Use when tasks are scattered across tools and you cannot tell what is stuck. Can rank the list and name the blocker; cannot move, assign, or complete tasks for you.
   - Full version: https://apitory.com
 - [shopify-store-check](skills/shopify-store-check/SKILL.md): Check a Shopify store before opening or on a regular round, as a simple list of gaps such as missing product details, stock surprises, and shipping settings. Use when checking before launch day or when orders feel off. Can list what looks missing or risky; cannot change prices, stock, or settings for you.
+  - Full version: https://apitory.com
+- [invoice-ledger](skills/invoice-ledger/SKILL.md): Turn a pile of invoices into a simple list sorted by due date, amount, and status. Use when bills and invoices have piled up and you cannot tell what is late. Can count what is overdue and what is due soon; cannot pay anything or contact anyone for you.
+  - Full version: https://apitory.com
+- [meeting-action-ledger](skills/meeting-action-ledger/SKILL.md): Turn meeting notes into a simple list of what was decided, who does what, and by when. Use when a meeting ended and nobody is sure what was agreed. Can separate decisions, actions, and open questions; cannot decide for the group or send reminders to anyone.
+  - Full version: https://apitory.com
+- [spreadsheet-cleanup-ledger](skills/spreadsheet-cleanup-ledger/SKILL.md): Count the mess in a spreadsheet, such as duplicate rows, empty cells, and names written in different ways. Use when a sheet has grown messy and you do not know where to start. Can list cleanup candidates in order; cannot change the original sheet for you.
   - Full version: https://apitory.com
 
 ## License
