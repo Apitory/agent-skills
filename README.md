@@ -96,6 +96,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [reply-craft](skills/reply-craft/SKILL.md) | A reply needs tact, apology, or a boundary | The message, your goal, the relationship | Drafts by tone with risky phrases flagged | Guarantee reactions; send anything for you |
 | [chore-load-mirror](skills/chore-load-mirror/SKILL.md) | Chore load feels uneven but stays unnamed | A week of notes on who did and planned what | Classified ledger, per-person counts, draft split | Read feelings; settle fairness; do the chores |
 | [receipt-split](skills/receipt-split/SKILL.md) | Group bills end in awkward math and rounding disputes | Receipt items, who had what, shared dishes marked | Per-person shares with method shown, payment memo | Move money; read blurred photos; settle fairness disputes |
+| [procrastination-micro-start](skills/procrastination-micro-start/SKILL.md) | Guilt about postponing, but the whole task feels too heavy | The avoided task, named in one line | Two-minute first step, next step queued, starts recorded | Decide for you; finish the work itself |
+| [forget-anxiety-dump](skills/forget-anxiety-dump/SKILL.md) | A vague feeling something was forgotten blocks focus | Every fragment in your head, unsorted | Deadlines, waits, and worries sorted with next actions | Discover unrecorded things; guarantee nothing missed |
+| [night-reset-minimum](skills/night-reset-minimum/SKILL.md) | Too tired to clean everything; mornings pay for nothing | What is messy, how much energy is left | Minimum three spots sized to energy, morning note | Clean for you; judge how tidy home should be |
+| [morning-exit-check](skills/morning-exit-check/SKILL.md) | Mornings end in dashes back inside for forgotten items | Today's destinations, your repeat misses | Checklist by door, bag, pocket, repeat misses on top | Confirm bag contents; remind in real time |
+| [duplicate-buy-check](skills/duplicate-buy-check/SKILL.md) | Cupboards hold doubles; shopping from memory fails | Shopping list, rough stock of staples | Duplicates flagged, skip-or-shrink calls, stock note updated | See your cupboards; track unmentioned purchases |
+| [promise-keeper-ledger](skills/promise-keeper-ledger/SKILL.md) | Casual promises slip and trust pays for it | Promises you remember, who and by when | Ledger by due date, firmness marked, overdue flagged | Discover unnoted promises; make you keep them |
 
 ## Examples
 
@@ -146,11 +152,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [reply-craft](skills/reply-craft/SKILL.md) | A customer complaint needs an answer that calms without overpromising. | "Draft a reply to this complaint. Apologize for the delay, explain briefly, promise only what we can do." |
 | [chore-load-mirror](skills/chore-load-mirror/SKILL.md) | One person carries the house and cannot prove it. | "Here are notes of who did what this week, including planning. Classify the load and show the split." |
 | [receipt-split](skills/receipt-split/SKILL.md) | A group dinner bill turns into ten minutes of phone math. | "Here is the receipt and who had what. Split it fairly, shared dishes among sharers, and draft the payment memo." |
+| [procrastination-micro-start](skills/procrastination-micro-start/SKILL.md) | A report has been postponed for a week and grows heavier daily. | "I keep postponing this report. Break it into a first step that takes two minutes, and queue the next one." |
+| [forget-anxiety-dump](skills/forget-anxiety-dump/SKILL.md) | You cannot concentrate because something feels forgotten. | "I feel like I forgot something important. Here are all the fragments in my head. Sort them and tell me what actually needs action." |
+| [night-reset-minimum](skills/night-reset-minimum/SKILL.md) | The kitchen is a disaster and you have nothing left tonight. | "I am exhausted and the place is a mess. Pick the minimum reset so tomorrow morning still works." |
+| [morning-exit-check](skills/morning-exit-check/SKILL.md) | You keep forgetting your charger on office days. | "Build my leaving checklist for an office day. I always forget the charger and my access card." |
+| [duplicate-buy-check](skills/duplicate-buy-check/SKILL.md) | The cupboard holds three unopened bottles of the same thing. | "Here is my shopping list and what I think is in the cupboard. Flag likely duplicates before I go." |
+| [promise-keeper-ledger](skills/promise-keeper-ledger/SKILL.md) | You promised a friend a book recommendation weeks ago. | "Here are the small promises I remember making. Ledger them by due date and flag what is overdue." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-58 skills as one plugin:
+64 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

@@ -139,6 +139,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [receipt-split](skills/receipt-split/SKILL.md): Split a shared bill fairly from receipt items and who had what, with rounding handled openly. Use when group meals or shared shopping end in awkward math. Can itemize shares, handle shared dishes, and draft a payment memo; cannot move money, read a blurred receipt photo reliably, or settle disputes about fairness.
   - Full version: https://apitory.com
 
+- [procrastination-micro-start](skills/procrastination-micro-start/SKILL.md): Shrink a dreaded task into a first step so small it takes two minutes, like opening the file or writing one line. Use when guilt about postponing is high but the whole task feels too heavy to touch. Can break tasks down and sequence the tiny steps; cannot decide for you or finish the work itself.
+  - Full version: https://apitory.com
+- [forget-anxiety-dump](skills/forget-anxiety-dump/SKILL.md): Empty the vague feeling that you forgot something into a sorted list of deadlines, waits, and mere worries. Use when an unnamed anxiety blocks concentration. Can sort fragments you dump and name what actually needs action; cannot discover things you never recorded or guarantee nothing was missed.
+  - Full version: https://apitory.com
+- [night-reset-minimum](skills/night-reset-minimum/SKILL.md): Pick the minimum three spots to reset on a tired night so tomorrow morning works, and leave the rest without guilt. Use when cleaning everything is impossible and doing nothing makes mornings worse. Can rank spots by morning impact and size the job to your energy; cannot clean for you or judge how tidy a home should be.
+  - Full version: https://apitory.com
+- [morning-exit-check](skills/morning-exit-check/SKILL.md): Build a leaving-home checklist from today's plans and your history of forgotten items. Use when mornings end in dashes back inside or things left behind. Can tailor the list by destination and learn your repeat misses; cannot confirm what is actually in your bag or remind you in real time.
+  - Full version: https://apitory.com
+- [duplicate-buy-check](skills/duplicate-buy-check/SKILL.md): Check a shopping list against what you already own so household staples stop doubling up. Use when cupboards hold three of everything, or shopping from memory keeps failing. Can compare lists, flag likely duplicates, and keep a stock note; cannot see inside your cupboards or track purchases you never mention.
+  - Full version: https://apitory.com
+- [promise-keeper-ledger](skills/promise-keeper-ledger/SKILL.md): Keep a ledger of small promises, who they were made to, and when they come due, before they quietly expire. Use when casual commitments slip and trust pays for it. Can record promises with dates and flag the ones coming due; cannot discover promises you never noted or make you keep them.
+  - Full version: https://apitory.com
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -232,6 +245,19 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - chore-load-mirror: Pain: Chores get renegotiated in every argument and never settled. Ask: "From this week of chore notes, draft a fair split that fits our work hours. Whole tasks, clear owners." Flow: Load counted -> owners assigned -> trial period set -> recount decides the next version.
 - receipt-split: Pain: A group dinner bill turns into ten minutes of phone math. Ask: "Here is the receipt and who had what. Split it fairly, shared dishes among sharers, and draft the payment memo." Flow: Items assigned -> shared split openly -> rounding named -> memo pasted, done.
 - receipt-split: Pain: Shared house shopping keeps landing on one person's card. Ask: "Here are this month's shared purchases and who they were for. Ledger the split and who owes whom." Flow: Purchases itemized -> balances netted -> fewest payments drafted -> next month starts clean.
+
+- procrastination-micro-start: Pain: A report has been postponed for a week and grows heavier daily. Ask: "I keep postponing this report. Break it into a first step that takes two minutes, and queue the next one." Flow: Task named -> two-minute start defined -> done and stopped -> next step already decided.
+- procrastination-micro-start: Pain: House paperwork sits untouched because the pile looks endless. Ask: "Here is the paperwork I avoid. Give me the smallest first step for the top item only." Flow: Pile reduced to one item -> tiny start chosen -> started today -> pile shrinks by starts.
+- forget-anxiety-dump: Pain: You cannot concentrate because something feels forgotten. Ask: "I feel like I forgot something important. Here are all the fragments in my head. Sort them and tell me what actually needs action." Flow: Fragments dumped -> three piles sorted -> real deadlines dated -> worries given settlers.
+- forget-anxiety-dump: Pain: Sunday evening anxiety about the week ahead, every week. Ask: "Here is everything nagging me about next week. Sort it into deadlines, waits, and mere worries." Flow: Week emptied onto paper -> actions named -> rest labeled worry -> evening reclaimed.
+- night-reset-minimum: Pain: The kitchen is a disaster and you have nothing left tonight. Ask: "I am exhausted and the place is a mess. Pick the minimum reset so tomorrow morning still works." Flow: Energy stated -> three spots chosen -> usable, not perfect -> morning protected.
+- night-reset-minimum: Pain: Every night ends in either a cleaning marathon or surrender. Ask: "Here is what is messy and how tired I am. Give me tonight's minimum three spots and permission to stop." Flow: Spots ranked by morning impact -> three done -> rest postponed on purpose -> sleep earlier.
+- morning-exit-check: Pain: You keep forgetting your charger on office days. Ask: "Build my leaving checklist for an office day. I always forget the charger and my access card." Flow: Destinations named -> repeat misses pinned -> check by touching -> miss recorded if it happens.
+- morning-exit-check: Pain: School-run mornings are chaos and something always stays home. Ask: "Here is tomorrow's schedule and what we usually forget. Build the exit checklist by door, bag, and pocket." Flow: Day mapped -> items sorted by place -> night-before staging -> calmer exit.
+- duplicate-buy-check: Pain: The cupboard holds three unopened bottles of the same thing. Ask: "Here is my shopping list and what I think is in the cupboard. Flag likely duplicates before I go." Flow: List compared -> duplicates flagged -> skip or shrink decided -> stock note updated.
+- duplicate-buy-check: Pain: You shop from memory and memory keeps lying. Ask: "Help me start a staples stock note from this cupboard list, then check today's shopping against it." Flow: Stock noted once -> list checked -> doubles avoided -> one-minute update after.
+- promise-keeper-ledger: Pain: You promised a friend a book recommendation weeks ago. Ask: "Here are the small promises I remember making. Ledger them by due date and flag what is overdue." Flow: Promises gathered -> dates sorted -> overdue flagged -> honest messages drafted.
+- promise-keeper-ledger: Pain: Work favors get promised in hallways and lost by Friday. Ask: "Ledger these hallway promises with who and by when. Show me what comes due this week." Flow: Favors recorded -> week view built -> kept ones closed -> trust protected quietly.
 
 ## License
 
