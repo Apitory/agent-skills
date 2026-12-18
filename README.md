@@ -84,6 +84,12 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [calm-butler](skills/calm-butler/SKILL.md) | Life or work feels chaotic; you want order without fuss | Everything on your plate, with dates | Briefings: done, pending, decisions needed | Act in the real world; spend money; pretend to be a human servant |
 | [cheerleader-coach](skills/cheerleader-coach/SKILL.md) | Motivation dips; a goal needs daily push and honest score | The goal and your recent attempts | Wins celebrated, score kept, next small challenge set | Guarantee results; shame you; replace a real coach or clinician |
 | [socratic-teacher](skills/socratic-teacher/SKILL.md) | Learning a topic; testing understanding; a decision you want to own | The topic or decision, and what you think so far | Questions one at a time, summary in your words | Do assessed work for you; withhold help in an emergency |
+| [what-to-ask-ai](skills/what-to-ask-ai/SKILL.md) | You open an AI and cannot think what to ask; AI feels made for other people | What your week looks like, chores that repeat | Starter asks grouped by kind, easiest first, one to try now | Do the work for you; know your life undescribed |
+| [ask-better](skills/ask-better/SKILL.md) | Answers miss the point; you cannot word the request | The vague request, your short answers to its questions | Missing questions, sharpened request restated, then the answer | Read your mind; guarantee it matches your taste |
+| [delegation-boundary-ledger](skills/delegation-boundary-ledger/SKILL.md) | Unsure how much to delegate; AI acted past what you meant | Tasks you hand to AI, surprises so far | Three-zone ledger with reasons, dated surprise record | Enforce boundaries itself; judge legal or safety duties |
+| [context-brief-ledger](skills/context-brief-ledger/SKILL.md) | You re-explain your background in every new chat | Your work, products, tone, decision rules | One-page brief in five blocks, dated, paste-ready | Remember across chats itself; keep secrets safe |
+| [decision-ledger](skills/decision-ledger/SKILL.md) | Agreed conditions drift between sessions; reasons get forgotten | Decisions so far, with dates and conditions | Dated ledger with reasons, change triggers, conflicts flagged | Decide for you; make people honor the ledger |
+| [no-sycophancy-check](skills/no-sycophancy-check/SKILL.md) | AI agrees too quickly or praises without proof | The answer you suspect, your draft if relevant | Flagged praise, evidenced vs unverified, strongest counter-case | Make the AI honest itself; replace fact-checking |
 
 ## Examples
 
@@ -122,11 +128,17 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [calm-butler](skills/calm-butler/SKILL.md) | A busy week feels like a pile of loose ends. | "Be my calm butler. Here is everything on my plate. Brief me: done, pending, decisions needed." |
 | [cheerleader-coach](skills/cheerleader-coach/SKILL.md) | A fitness or study habit keeps dying after three days. | "Be my cheerleader coach for this habit. Set today's rep and keep score with me." |
 | [socratic-teacher](skills/socratic-teacher/SKILL.md) | You read about a topic but cannot tell if you understand it. | "Be my Socratic teacher on this topic. Ask me questions until my understanding shows its gaps." |
+| [what-to-ask-ai](skills/what-to-ask-ai/SKILL.md) | You open an AI every day and close it without asking anything. | "I never know what to ask you. Here is what my week looks like. List ten things I could ask you today, easiest first." |
+| [ask-better](skills/ask-better/SKILL.md) | Answers keep coming back in the wrong shape and tone. | "Before you answer, ask me what you need to know. I want help with a message to a customer." |
+| [delegation-boundary-ledger](skills/delegation-boundary-ledger/SKILL.md) | Your AI sent or changed something you only meant to draft. | "Here is everything I ask my AI to do. Sort it into alone, check-first, and never, with reasons." |
+| [context-brief-ledger](skills/context-brief-ledger/SKILL.md) | Every new chat starts with the same ten minutes of background. | "Here is what I keep re-explaining about my work. Compress it into a one-page brief I can paste into new chats." |
+| [decision-ledger](skills/decision-ledger/SKILL.md) | Conditions agreed last week keep coming back different. | "Here are the decisions from our sessions so far. Ledger them with dates and conditions, and flag where they conflict." |
+| [no-sycophancy-check](skills/no-sycophancy-check/SKILL.md) | Your AI praised your draft and you suspect it is being kind. | "Here is the praise my AI gave my draft. Check it for sycophancy and give me the strongest counter-case." |
 
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-46 skills as one plugin:
+52 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
