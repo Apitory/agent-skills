@@ -468,6 +468,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [analytics-insight-note](skills/analytics-insight-note/SKILL.md): Turn social analytics you provide into careful notes on what changed, what might explain it, and what to test next. Use when dashboards pile up and decisions need more than gut feeling. Can compare periods and suggest cautious tests; cannot access accounts, prove causes, or make definitive claims from small numbers.
 - [disclosure-check](skills/disclosure-check/SKILL.md): Check that sponsorship, affiliate, gift, and partnership disclosures are present, plain, and placed where people will see them. Use when posting any content with a commercial relationship behind it. Can review wording and placement and suggest clearer options; cannot give legal advice or certify that a post complies with the rules.
 
+- [rush-shipping-loss](skills/rush-shipping-loss/SKILL.md): Find orders where fast shipping ate the margin. Use when rush fees keep surprising the team. Can total fees by order and reason; cannot change carrier prices or promise savings.
+- [subscription-audit-biz](skills/subscription-audit-biz/SKILL.md): List business subscriptions and flag overlap or unused seats. Use when software bills grow without a clear owner. Can sort cost, renewal, and last use; cannot cancel contracts or read private accounts.
+- [repeat-complaint-check](skills/repeat-complaint-check/SKILL.md): Group customer complaints to find the same problem returning. Use when support replies feel like deja vu. Can cluster themes and count repeats; cannot judge legal fault or contact customers.
+- [quote-reply-lag](skills/quote-reply-lag/SKILL.md): Measure how long quotes wait before a reply goes out. Use when good leads go cold in the inbox. Can rank waiting quotes by age and value; cannot send quotes or set prices.
+- [invoice-send-check](skills/invoice-send-check/SKILL.md): Check that finished work actually became a sent invoice. Use when month end reveals unbilled jobs. Can match jobs to invoices and flag gaps; cannot issue invoices or chase payment as you.
+- [expense-receipt-sort](skills/expense-receipt-sort/SKILL.md): Sort receipts into clean expense groups with missing pieces flagged. Use when a shoebox or inbox holds months of receipts. Can group by type, date, and payer; cannot file taxes or approve expenses.
+- [claim-first-reply](skills/claim-first-reply/SKILL.md): Draft a calm first reply to a customer claim. Use when a claim arrives and the first words matter. Can structure facts, empathy, and next steps; cannot admit fault or offer settlement.
+- [audit-evidence-gap](skills/audit-evidence-gap/SKILL.md): List audit requests and flag missing evidence before deadlines. Use when an auditor asks for proof across many files. Can map requests to documents and owners; cannot create evidence or give audit opinions.
+- [pricing-change-log](skills/pricing-change-log/SKILL.md): Record price changes with reasons and later results. Use when nobody remembers why a price moved. Can compare before and after sales notes; cannot set prices or predict demand.
+- [churn-save-check](skills/churn-save-check/SKILL.md): Spot customers showing churn signs and draft save steps. Use when cancellations arrive without warning. Can rank risk signals and suggest outreach; cannot guarantee retention or offer discounts alone.
+- [refund-reason-ledger](skills/refund-reason-ledger/SKILL.md): Track refund reasons and costs in one ledger. Use when refunds feel random but keep repeating. Can total cost by reason and product; cannot approve refunds or judge disputes.
+- [vendor-quote-compare](skills/vendor-quote-compare/SKILL.md): Compare vendor quotes on total cost and terms. Use when the cheapest quote hides extra fees. Can line up price, terms, and risks side by side; cannot sign contracts or negotiate for you.
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -997,6 +1010,31 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - analytics-insight-note: Pain: A creator has one unusually popular video Ask: "Should I copy this format everywhere" Flow: Notes outlier effects, checks replies and follows, and proposes two similar tests before deciding
 - disclosure-check: Pain: An affiliate post hides its disclosure among twenty hashtags Ask: "Check our disclosure before posting" Flow: Flags the buried placement, suggests plain wording near the start, and notes rules to verify
 - disclosure-check: Pain: A sponsored video mentions the brand only at the very end Ask: "Is our disclosure clear enough" Flow: Marks the late placement, proposes an early spoken and on-screen line, and leaves compliance to a human
+
+- rush-shipping-loss: Pain: Three rush orders cost more than the items sold. Ask: "Check last month for rush shipping losses." Flow: List orders, fees, reasons, then rank fixes.
+- rush-shipping-loss: Pain: Staff upgrade shipping to avoid complaints. Ask: "Show where rush upgrades happen most." Flow: Group by reason and suggest an approval line.
+- subscription-audit-biz: Pain: We pay for four tools that do the same job. Ask: "Audit our business subscriptions." Flow: Table cost and use, flag overlap, rank actions.
+- subscription-audit-biz: Pain: A renewal hit before anyone noticed. Ask: "List renewals due in the next 90 days." Flow: Sort by date and owner, then draft reminders.
+- repeat-complaint-check: Pain: Customers keep saying the box arrives crushed. Ask: "Find repeat complaints this quarter." Flow: Cluster themes, count them, name the top fix.
+- repeat-complaint-check: Pain: Refunds mention the same setup step. Ask: "Group refund reasons by cause." Flow: Rank causes and draft a clearer setup note.
+- quote-reply-lag: Pain: Leads ask for quotes and hear back days later. Ask: "Check our quote reply lag." Flow: Measure waits, rank open quotes, draft follow-ups.
+- quote-reply-lag: Pain: Big quotes wait longest for approval. Ask: "Show delays by approval step." Flow: Rank by value and suggest a faster path.
+- invoice-send-check: Pain: Two finished jobs were never billed. Ask: "Check which jobs lack invoices." Flow: Match jobs to invoices and rank the gaps.
+- invoice-send-check: Pain: Invoices go out weeks after delivery. Ask: "Measure job-to-invoice delay." Flow: Show slow steps and a weekly send habit.
+- expense-receipt-sort: Pain: A folder holds 200 unsorted receipt photos. Ask: "Sort these receipts by type and month." Flow: Group, total, and flag missing details.
+- expense-receipt-sort: Pain: Reimbursements stall on missing notes. Ask: "Check receipts for missing pieces." Flow: List gaps by person with a gentle ask draft.
+- claim-first-reply: Pain: A customer claims damage and wants an answer today. Ask: "Draft a first reply to this claim." Flow: Summarize facts, add empathy, list next steps.
+- claim-first-reply: Pain: Staff replies sound defensive under pressure. Ask: "Rewrite this claim reply calmly." Flow: Keep facts, soften tone, add a clear next step.
+- audit-evidence-gap: Pain: The auditor wants proof we cannot find. Ask: "Map audit requests to our documents." Flow: Match, flag gaps, assign owners and dates.
+- audit-evidence-gap: Pain: Evidence exists but in three folders. Ask: "Index what we have for the audit." Flow: Build a request-to-file map with gaps.
+- pricing-change-log: Pain: We raised prices twice and forgot why. Ask: "Log our price changes with reasons." Flow: Table date, price, reason, and later result.
+- pricing-change-log: Pain: Discounts creep in without a record. Ask: "Track discount changes this quarter." Flow: List who approved each and what followed.
+- churn-save-check: Pain: Good customers cancel with no warning. Ask: "Find accounts showing churn signs." Flow: Rank risk signals and draft save steps.
+- churn-save-check: Pain: Usage fell for our biggest account. Ask: "Check this account for churn risk." Flow: Review signals and draft a check-in plan.
+- refund-reason-ledger: Pain: Refunds doubled but nobody knows why. Ask: "Build a refund reason ledger." Flow: Group reasons, total cost, rank fixes.
+- refund-reason-ledger: Pain: One product drives most refunds. Ask: "Show refund cost by product." Flow: Rank products and draft a quality check.
+- vendor-quote-compare: Pain: Three quotes, all priced differently. Ask: "Compare these vendor quotes fairly." Flow: Normalize terms, flag fees, rank total cost.
+- vendor-quote-compare: Pain: The cheap quote excludes delivery. Ask: "Check what each quote really includes." Flow: List exclusions and true total cost.
 
 ## License
 

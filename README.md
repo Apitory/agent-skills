@@ -320,6 +320,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [analytics-insight-note](skills/analytics-insight-note/SKILL.md) | Dashboards pile up without clear decisions | Metrics for comparable periods plus post details | Insight note with hypotheses and next tests | Proving causes or making definitive claims |
 | [disclosure-check](skills/disclosure-check/SKILL.md) | Commercial content needs clear disclosure | Draft plus sponsorship, gift, or affiliate details | Presence, plainness, and placement findings | Giving legal advice or certifying compliance |
 
+| [rush-shipping-loss](skills/rush-shipping-loss/SKILL.md) | After a costly shipping bill | Order list with fees and reasons | Ranked loss list and fix ideas | Carrier price changes or savings promises |
+| [subscription-audit-biz](skills/subscription-audit-biz/SKILL.md) | When software bills feel bloated | Subscription list with cost and owner | Audit table with next actions | Cancelling contracts for you |
+| [repeat-complaint-check](skills/repeat-complaint-check/SKILL.md) | When support feels repetitive | Complaint notes with dates | Grouped patterns and fix list | Legal judgments or customer contact |
+| [quote-reply-lag](skills/quote-reply-lag/SKILL.md) | When leads go cold | Quote request and reply times | Lag report and follow-up order | Sending quotes or setting prices |
+| [invoice-send-check](skills/invoice-send-check/SKILL.md) | At month end or after busy weeks | Finished job list and invoice list | Gap list ranked by amount | Issuing invoices for you |
+| [expense-receipt-sort](skills/expense-receipt-sort/SKILL.md) | When receipts pile up | Receipt details or photos described | Sorted groups with totals | Tax filing or expense approval |
+| [claim-first-reply](skills/claim-first-reply/SKILL.md) | When a claim first arrives | Claim details and known facts | Calm reply draft with flags | Fault admission or settlement offers |
+| [audit-evidence-gap](skills/audit-evidence-gap/SKILL.md) | When an audit request lands | Request list and document list | Evidence map with gap list | Creating evidence or audit opinions |
+| [pricing-change-log](skills/pricing-change-log/SKILL.md) | When prices keep moving | Price list and change notes | Change log with result notes | Setting prices or demand forecasts |
+| [churn-save-check](skills/churn-save-check/SKILL.md) | When cancellations surprise you | Usage, payment, and support notes | At-risk list with save steps | Retention guarantees or solo discounts |
+| [refund-reason-ledger](skills/refund-reason-ledger/SKILL.md) | When refunds keep rising | Refund list with reasons | Cost ledger by cause | Approving or denying refunds |
+| [vendor-quote-compare](skills/vendor-quote-compare/SKILL.md) | When choosing a vendor | Quote documents or summaries | Comparison table with questions | Signing contracts or negotiating |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -593,10 +606,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [analytics-insight-note](skills/analytics-insight-note/SKILL.md) | A shop sees saves rise after tutorial posts but sales stay flat | "What do these numbers actually say" |
 | [disclosure-check](skills/disclosure-check/SKILL.md) | An affiliate post hides its disclosure among twenty hashtags | "Check our disclosure before posting" |
 
+| [rush-shipping-loss](skills/rush-shipping-loss/SKILL.md) | Three rush orders cost more than the items sold. | "Check last month for rush shipping losses." |
+| [subscription-audit-biz](skills/subscription-audit-biz/SKILL.md) | We pay for four tools that do the same job. | "Audit our business subscriptions." |
+| [repeat-complaint-check](skills/repeat-complaint-check/SKILL.md) | Customers keep saying the box arrives crushed. | "Find repeat complaints this quarter." |
+| [quote-reply-lag](skills/quote-reply-lag/SKILL.md) | Leads ask for quotes and hear back days later. | "Check our quote reply lag." |
+| [invoice-send-check](skills/invoice-send-check/SKILL.md) | Two finished jobs were never billed. | "Check which jobs lack invoices." |
+| [expense-receipt-sort](skills/expense-receipt-sort/SKILL.md) | A folder holds 200 unsorted receipt photos. | "Sort these receipts by type and month." |
+| [claim-first-reply](skills/claim-first-reply/SKILL.md) | A customer claims damage and wants an answer today. | "Draft a first reply to this claim." |
+| [audit-evidence-gap](skills/audit-evidence-gap/SKILL.md) | The auditor wants proof we cannot find. | "Map audit requests to our documents." |
+| [pricing-change-log](skills/pricing-change-log/SKILL.md) | We raised prices twice and forgot why. | "Log our price changes with reasons." |
+| [churn-save-check](skills/churn-save-check/SKILL.md) | Good customers cancel with no warning. | "Find accounts showing churn signs." |
+| [refund-reason-ledger](skills/refund-reason-ledger/SKILL.md) | Refunds doubled but nobody knows why. | "Build a refund reason ledger." |
+| [vendor-quote-compare](skills/vendor-quote-compare/SKILL.md) | Three quotes, all priced differently. | "Compare these vendor quotes fairly." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-268 skills as one plugin:
+280 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
