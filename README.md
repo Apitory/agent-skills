@@ -268,6 +268,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [inquiry-reply-pack](skills/inquiry-reply-pack/SKILL.md) | The same customer questions repeat daily | Recent inquiries and your approved facts | Organized reply pack in your voice | Sending replies or promising unapproved terms |
 | [training-repeat-cost](skills/training-repeat-cost/SKILL.md) | The same explanation is repeated often | Repeat topics, frequency, and session time | Repeat-cost report and guide outlines | Judging staff or replacing required training |
 
+| [lead-leak-check](skills/lead-leak-check/SKILL.md) | leads go quiet with no clear owner | inquiry list with dates and last replies | ranked rescue queue with draft touches | contact leads or guarantee sales |
+| [quote-draft-fast](skills/quote-draft-fast/SKILL.md) | quotes stall on blank page writing | job notes, scope, and your prices | structured quote draft ready to review | set final prices or send quotes |
+| [quote-margin-check](skills/quote-margin-check/SKILL.md) | jobs are won but profit is thin | draft quote plus your cost list | margin note with gaps and safer wording | know true costs or set market price |
+| [lost-quote-follow](skills/lost-quote-follow/SKILL.md) | sent quotes get no answer | quote list with dates and values | timed follow-up queue with drafts | pressure buyers or invent urgency |
+| [overdue-invoice-queue](skills/overdue-invoice-queue/SKILL.md) | late invoices pile up unchased | invoice list with due dates and amounts | ranked chase queue with reminder drafts | collect debts or advise on law |
+| [payment-reconcile-helper](skills/payment-reconcile-helper/SKILL.md) | deposits and invoices disagree | payment list and open invoice list | matches plus mismatch questions | access bank accounts or certify books |
+| [payment-change-guard](skills/payment-change-guard/SKILL.md) | bank details change is requested | the request and past payment details | red flags plus verification checklist | verify identity or approve payment |
+| [scam-invoice-check](skills/scam-invoice-check/SKILL.md) | an invoice looks suspicious | invoice plus orders and past bills | mismatch flags with query draft | prove fraud or accuse senders |
+| [phishing-check-desk](skills/phishing-check-desk/SKILL.md) | a message might be phishing | the message text and sender details | risk signs with safe next steps | guarantee a message is safe |
+| [personal-data-map](skills/personal-data-map/SKILL.md) | nobody knows where data lives | list of systems and folders used | data map with access and cleanup ranks | give legal advice or certify compliance |
+| [sensitive-file-check](skills/sensitive-file-check/SKILL.md) | a file is about to be shared | file outline, sheets, and comments | sensitive flags sorted by action | guarantee cleanliness or redact files |
+| [job-post-clarity](skills/job-post-clarity/SKILL.md) | applicants misunderstand the role | draft post with duties and hours | clear post ready to publish | promise applicants or judge hiring law |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -489,10 +502,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [inquiry-reply-pack](skills/inquiry-reply-pack/SKILL.md) | Customers ask the same five questions daily | "Build a reply pack" |
 | [training-repeat-cost](skills/training-repeat-cost/SKILL.md) | I explain the same process to every new hire | "What is that costing us" |
 
+| [lead-leak-check](skills/lead-leak-check/SKILL.md) | Web form leads sit for days while the team answers phone calls first | "Here are 40 inquiries from this month, which ones are leaking" |
+| [quote-draft-fast](skills/quote-draft-fast/SKILL.md) | A plumber spends evenings writing quotes from memory | "Turn these visit notes into a quote for a bathroom repair" |
+| [quote-margin-check](skills/quote-margin-check/SKILL.md) | A cleaning firm wins contracts but margins vanish | "Check this monthly cleaning quote against our costs" |
+| [lost-quote-follow](skills/lost-quote-follow/SKILL.md) | Quotes go out and owners feel awkward chasing | "Which of these 15 quotes should I follow up this week" |
+| [overdue-invoice-queue](skills/overdue-invoice-queue/SKILL.md) | A freelancer has nine late invoices and dreads chasing | "Sort my unpaid invoices and draft reminders" |
+| [payment-reconcile-helper](skills/payment-reconcile-helper/SKILL.md) | Deposits arrive with cryptic names at month end | "Match these 60 payments to open invoices" |
+| [payment-change-guard](skills/payment-change-guard/SKILL.md) | A supplier email asks to pay a new bank account today | "Check this bank change request before we pay" |
+| [scam-invoice-check](skills/scam-invoice-check/SKILL.md) | A bill arrives for toner nobody ordered | "Check this invoice against our orders" |
+| [phishing-check-desk](skills/phishing-check-desk/SKILL.md) | A delivery text asks for a small redelivery fee | "Is this parcel message a scam" |
+| [personal-data-map](skills/personal-data-map/SKILL.md) | A clinic reception keeps patient lists in three places | "Map where our patient contact data lives" |
+| [sensitive-file-check](skills/sensitive-file-check/SKILL.md) | A price sheet is about to go to a client | "Check this workbook outline before we send it" |
+| [job-post-clarity](skills/job-post-clarity/SKILL.md) | A cafe post draws applicants who cannot work weekends | "Rewrite this barista job post clearly" |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-220 skills as one plugin:
+232 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

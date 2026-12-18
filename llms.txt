@@ -416,6 +416,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [inquiry-reply-pack](skills/inquiry-reply-pack/SKILL.md): Build a pack of ready replies for the questions customers ask most, in your own voice. Use when the same inquiries eat time every day. Can draft, shorten, and organize replies by topic; cannot send replies or promise terms you have not approved.
 - [training-repeat-cost](skills/training-repeat-cost/SKILL.md): Measure how often the same training or explanation is repeated and what that time costs. Use when new staff, customers, or partners keep needing the same walkthrough. Can total repeat time and suggest a guide or video outline; cannot judge staff performance or replace required training.
 
+- [lead-leak-check](skills/lead-leak-check/SKILL.md): Find where new inquiries stop getting replies and rank the leaks by likely value. Use when leads arrive by form, email, and phone but sales feel quiet. Can sort stalled leads and draft next touches; cannot contact anyone or promise a sale.
+- [quote-draft-fast](skills/quote-draft-fast/SKILL.md): Turn rough job notes into a clear quote draft with scope, exclusions, and validity. Use when quoting takes longer than the job itself. Can structure line items and terms; cannot set your final price or send the quote.
+- [quote-margin-check](skills/quote-margin-check/SKILL.md): Check a draft quote for thin margin, missing costs, and risky fixed prices. Use when you win jobs but money stays tight. Can compare price against your cost list; cannot know your true costs or set market prices.
+- [lost-quote-follow](skills/lost-quote-follow/SKILL.md): Plan polite follow-ups for quotes that got no answer and record why deals stall. Use when sent quotes disappear into silence. Can time touches and draft messages; cannot pressure buyers or invent deadlines.
+- [overdue-invoice-queue](skills/overdue-invoice-queue/SKILL.md): Rank unpaid invoices and draft firm but polite payment reminders in stages. Use when chasing late payers eats your week. Can sort by age and amount and draft reminders; cannot collect debts or give legal advice.
+- [payment-reconcile-helper](skills/payment-reconcile-helper/SKILL.md): Match payments to invoices and flag amounts that do not line up. Use when bank deposits and invoice records disagree. Can pair likely matches and list gaps; cannot access your bank or certify your books.
+- [payment-change-guard](skills/payment-change-guard/SKILL.md): Check requests to change bank details or payment routes before money moves. Use when a supplier or client asks to pay a new account. Can list red flags and verification steps; cannot verify identity or approve payments.
+- [scam-invoice-check](skills/scam-invoice-check/SKILL.md): Spot fake or padded invoices by comparing them with orders, deliveries, and past bills. Use when an invoice looks off but might be real. Can flag mismatches and draft queries; cannot prove fraud or accuse a sender.
+- [phishing-check-desk](skills/phishing-check-desk/SKILL.md): Review a suspicious message and explain the warning signs in plain words. Use when staff are unsure whether to click or reply. Can rate risk signs and suggest safe next steps; cannot guarantee a message is safe.
+- [personal-data-map](skills/personal-data-map/SKILL.md): Map where customer and staff personal data lives and who can see it. Use when you cannot answer where data is stored. Can build an inventory and access list; cannot give legal advice or certify compliance.
+- [sensitive-file-check](skills/sensitive-file-check/SKILL.md): Scan a file list or document outline for secrets and personal details before sharing. Use when sending files outside the team. Can flag likely sensitive items; cannot guarantee a file is clean or redact it for you.
+- [job-post-clarity](skills/job-post-clarity/SKILL.md): Rewrite a job post so duties, hours, pay range, and must-haves are clear. Use when applicants keep misunderstanding the role. Can tighten wording and spot gaps; cannot promise applicants or judge hiring law.
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -845,6 +858,31 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - inquiry-reply-pack: Pain: Our replies sound robotic Ask: "Make them warmer and shorter" Flow: Rewrites the pack with a human tone and clear next steps
 - training-repeat-cost: Pain: I explain the same process to every new hire Ask: "What is that costing us" Flow: Totals repeat time and cost, outlines a reusable guide
 - training-repeat-cost: Pain: Customers keep calling about setup Ask: "Should we make a guide" Flow: Counts repeat calls, estimates time saved, drafts the guide outline
+
+- lead-leak-check: Pain: Web form leads sit for days while the team answers phone calls first Ask: "Here are 40 inquiries from this month, which ones are leaking" Flow: Sort by wait time and fit, flag no-owner leads, draft rescue replies for the top ten
+- lead-leak-check: Pain: Ads bring clicks but booked calls stay flat Ask: "We spent on ads and got inquiries, why are so few becoming calls" Flow: Trace inquiry to reply to booking, find the drop step, list leads stuck at that step
+- quote-draft-fast: Pain: A plumber spends evenings writing quotes from memory Ask: "Turn these visit notes into a quote for a bathroom repair" Flow: Extract scope, build line items, add exclusions, flag unknown pipe condition
+- quote-draft-fast: Pain: A designer rewrites the same proposal wording weekly Ask: "Draft a quote for a logo and menu job from this brief" Flow: Structure deliverables, rounds, files, and payment terms for review
+- quote-margin-check: Pain: A cleaning firm wins contracts but margins vanish Ask: "Check this monthly cleaning quote against our costs" Flow: Add travel and supplies, compare margin, flag unlimited extra visits
+- quote-margin-check: Pain: A builder forgets waste removal in fixed quotes Ask: "Review this renovation quote for missing costs" Flow: List missing cost lines, show margin range, suggest allowance wording
+- lost-quote-follow: Pain: Quotes go out and owners feel awkward chasing Ask: "Which of these 15 quotes should I follow up this week" Flow: Rank by value and age, draft check-ins, set close-out dates
+- lost-quote-follow: Pain: Deals stall at price but nobody records it Ask: "Help me learn why quotes are not closing" Flow: Tag stall reasons from replies, show the top pattern, draft responses
+- overdue-invoice-queue: Pain: A freelancer has nine late invoices and dreads chasing Ask: "Sort my unpaid invoices and draft reminders" Flow: Rank by age and amount, draft staged reminders, log promises
+- overdue-invoice-queue: Pain: A supplier chases small debts while big ones age Ask: "Which overdue invoices matter most this week" Flow: Weight amount and age, flag oldest large balances first
+- payment-reconcile-helper: Pain: Deposits arrive with cryptic names at month end Ask: "Match these 60 payments to open invoices" Flow: Pair exact amounts, flag near matches, list unknown payers
+- payment-reconcile-helper: Pain: A client paid two invoices in one transfer Ask: "This payment is bigger than one invoice, what does it cover" Flow: Test invoice combinations, show the likely pairing and remainder
+- payment-change-guard: Pain: A supplier email asks to pay a new bank account today Ask: "Check this bank change request before we pay" Flow: Compare history, flag urgency, draft verification steps via known number
+- payment-change-guard: Pain: The boss seemingly orders an urgent secret transfer Ask: "This message says pay now and tell nobody, what do I check" Flow: List impersonation flags, draft a hold reply, plan out-of-band confirmation
+- scam-invoice-check: Pain: A bill arrives for toner nobody ordered Ask: "Check this invoice against our orders" Flow: Match items to orders, flag no delivery proof, draft a query
+- scam-invoice-check: Pain: A regular supplier bill jumps in price without notice Ask: "Is this invoice padded or just a price rise" Flow: Compare past prices line by line, flag changed items, draft questions
+- phishing-check-desk: Pain: A delivery text asks for a small redelivery fee Ask: "Is this parcel message a scam" Flow: Check sender and link signs, explain risk, suggest official tracking route
+- phishing-check-desk: Pain: A login alert email pressures staff to act now Ask: "Check this account warning before we click" Flow: Inspect sender and wording, list flags, give safe checking steps
+- personal-data-map: Pain: A clinic reception keeps patient lists in three places Ask: "Map where our patient contact data lives" Flow: Inventory locations, note access, flag shared copies, rank cleanup
+- personal-data-map: Pain: A shop cannot say which staff see customer emails Ask: "Who can see our customer data right now" Flow: Build access list by system, flag ex-staff and shared logins
+- sensitive-file-check: Pain: A price sheet is about to go to a client Ask: "Check this workbook outline before we send it" Flow: Flag hidden cost sheet and comments, sort remove versus keep
+- sensitive-file-check: Pain: A report draft names staff in passing Ask: "Scan this draft for sensitive details" Flow: Flag names and pay mentions, suggest neutral wording
+- job-post-clarity: Pain: A cafe post draws applicants who cannot work weekends Ask: "Rewrite this barista job post clearly" Flow: State weekend hours early, list must-haves, add pay and apply steps
+- job-post-clarity: Pain: A warehouse ad lists twenty skills for one role Ask: "Trim this job post to the real requirements" Flow: Split must-have from trainable, clarify shifts and physical demands
 
 ## License
 
