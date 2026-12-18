@@ -140,6 +140,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [transit-buffer-check](skills/transit-buffer-check/SKILL.md) | Tight transfers; unknown queues; one delay breaks the day | Itinerary legs and times | Risky legs flagged, buffers, fallbacks | Fetch live delays; guarantee connections |
 | [luggage-regret-list](skills/luggage-regret-list/SKILL.md) | Bag keeps growing; unworn items return; weight limits | Packing list, weather, plans | Keep, cut, buy-there piles with reasons | Weigh the bag; state airline rules as fact |
 
+| [peak-hour-bottleneck](skills/peak-hour-bottleneck/SKILL.md) | Busy-hour queue; jam with no clear cause | Floor notes with times and layout | Flow map with ranked choke points | Read POS data; guarantee shorter waits |
+| [menu-description-trim](skills/menu-description-trim/SKILL.md) | Menu text long; guests hesitate | Menu draft, ingredients, portions | One-line dish descriptions, allergens flagged | Verify allergen safety; legal labeling |
+| [review-reply-draft](skills/review-reply-draft/SKILL.md) | Reviews unanswered; harsh review waiting | Review text and stars, names removed | Draft replies plus improvement notes | Post replies; guarantee ratings |
+| [apology-overkill-fix](skills/apology-overkill-fix/SKILL.md) | Message over-apologizes; tone feels heavy | Draft message, names removed | Rewrite with one apology and next step | Guarantee forgiveness; erase real fault |
+| [fatigue-voice-filter](skills/fatigue-voice-filter/SKILL.md) | Tired draft sounds cold or sharp | Draft plus recipient and firm points | Softened draft, decisions unchanged | Diagnose health; change decisions |
+| [complaint-to-ticket](skills/complaint-to-ticket/SKILL.md) | Complaint vented, never fixed | Raw notes with dates and conditions | One-screen ticket with clear ask | File it; guarantee a fix |
+| [salary-negotiation-prep](skills/salary-negotiation-prep/SKILL.md) | Raise talk coming; words will not form | Contributions, evidence, target ask | Talking points and rehearsed answers | Guarantee a raise; invent figures |
+| [kid-homework-help](skills/kid-homework-help/SKILL.md) | Homework stalls; evenings are short | Problem or assignment text | Staged hints and parent phrasing | Write answers to copy; guarantee grades |
+| [book-summary-keep](skills/book-summary-keep/SKILL.md) | Finished books fade fast | Your notes and highlights | One-page summary plus one trial | Reproduce book text; fake unread parts |
+| [wardrobe-season-sort](skills/wardrobe-season-sort/SKILL.md) | Closet overflows at season change | Clothes list with wear frequency | Keep, store, let-go piles plus gaps | Decide disposal; judge value |
+| [neighbor-trouble-talk](skills/neighbor-trouble-talk/SKILL.md) | Neighbor friction growing | Dates, facts, and impact notes | Calm draft with one request | Judge legal rights; threaten |
+| [event-plan-simple](skills/event-plan-simple/SKILL.md) | Suddenly the organizer; event looming | Date, headcount, budget, venue idea | Checklist, owners, drafts, run sheet | Book venues; collect money |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -233,10 +246,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [transit-buffer-check](skills/transit-buffer-check/SKILL.md) | A twelve-minute transfer decides whether the whole day works. | "Here is my itinerary with a tight transfer. Flag the risks and add buffers that keep the day sane." |
 | [luggage-regret-list](skills/luggage-regret-list/SKILL.md) | My suitcase is full before shoes and the trip is four days. | "Here is my packing list, the weather, and our plans. Sort keep, cut, and buy-there." |
 
+| [peak-hour-bottleneck](skills/peak-hour-bottleneck/SKILL.md) | Lunch queue reaches the door but the kitchen looks calm. | "Here are my notes from today's lunch rush with times. Where is the queue actually stalling?" |
+| [menu-description-trim](skills/menu-description-trim/SKILL.md) | Guests read the menu for ages and still ask what everything is. | "Here is our menu text. Trim each dish to one clear line with taste, size, and main ingredient." |
+| [review-reply-draft](skills/review-reply-draft/SKILL.md) | Thirty reviews unanswered and one angry one on top. | "Here are this month's reviews with names removed. Draft replies and list what we should fix." |
+| [apology-overkill-fix](skills/apology-overkill-fix/SKILL.md) | My apology email says sorry six times and reads desperate. | "Here is my draft. Keep one apology, state the facts and my next step, and calm the tone." |
+| [fatigue-voice-filter](skills/fatigue-voice-filter/SKILL.md) | My midnight reply to a client sounds like an accusation. | "Here is the draft. Keep my no firm but remove the thorns before I send it tomorrow." |
+| [complaint-to-ticket](skills/complaint-to-ticket/SKILL.md) | The same delivery mistake happened three times and I just vent. | "Here is what happened each time. Turn it into a calm ticket with dates and one clear ask." |
+| [salary-negotiation-prep](skills/salary-negotiation-prep/SKILL.md) | Review meeting next week and I freeze when money comes up. | "Here is my year of work. Build my talking points, my ask, and answers to budget pushback." |
+| [kid-homework-help](skills/kid-homework-help/SKILL.md) | Math homework stalls every night and we both end up upset. | "Here is tonight's problem. Give me staged hints I can say without giving the answer." |
+| [book-summary-keep](skills/book-summary-keep/SKILL.md) | I finished a great book and remember almost nothing a week later. | "Here are my notes and highlights. Make a one-page summary in my words with one thing to try." |
+| [wardrobe-season-sort](skills/wardrobe-season-sort/SKILL.md) | Season change and the closet will not close, again. | "Here is my wardrobe list with how often I wore each. Sort keep, store, and let go." |
+| [neighbor-trouble-talk](skills/neighbor-trouble-talk/SKILL.md) | Upstairs noise past midnight, three weeks running, and I am fuming. | "Here are the dates and times. Draft a polite note with one specific request." |
+| [event-plan-simple](skills/event-plan-simple/SKILL.md) | I am organizing a class reunion for forty people and panicking. | "Here is the date, budget, and venue idea. Build my checklist, owners, and invite draft." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-100 skills as one plugin:
+112 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
