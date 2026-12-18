@@ -42,6 +42,12 @@ For humans: small, clean parts that make your AI better at one job. Not sure if 
   - Full version: https://apitory.com
 - [mobile-app-design-check](skills/mobile-app-design-check/SKILL.md): Check a mobile screen for usability problems and ledger them by severity. Use when reviewing a mobile design or screenshot, before shipping a screen, or when someone asks "is this easy to use". Can flag small tap targets, unclear hierarchy, and missing states from what you show it; cannot test on real devices, judge brand taste, or redesign the screen for you.
   - Full version: https://apitory.com
+- [research-brief-ledger](skills/research-brief-ledger/SKILL.md): Turn research into a claim ledger where every claim carries its source, date, and a verified or unverified flag. Use when researching a topic, comparing options, or before a decision that rests on outside facts. Can separate checked facts from guesses; cannot guarantee a source is right or replace reading it.
+  - Full version: https://apitory.com
+- [postgres-query-check](skills/postgres-query-check/SKILL.md): Read a Postgres query or schema and ledger the traps it can fall into, ranked by blast radius. Use when a query is slow, before a migration, or when reviewing schema changes. Can flag missing indexes, unsafe locks, and data-loss shapes from the text; cannot run the query, connect to the database, or guarantee performance.
+  - Full version: https://apitory.com
+- [expo-app-check](skills/expo-app-check/SKILL.md): Ledger an Expo app's pre-release gaps across config, permissions, and build settings before submission. Use when preparing a store submission, a first production build, or when a build fails review. Can flag missing config and risky permissions from what you show it; cannot build, submit, or guarantee store approval.
+  - Full version: https://apitory.com
 
 ## License
 

@@ -48,6 +48,9 @@ AIコーディングエージェント向けの、小さいスキル集です。
 | [grill-the-plan](skills/grill-the-plan/SKILL.md) | 計画がうまくいきすぎて見える時、金や時間をかける前、見落としが気になる時 | 計画、目標、期限 | 質問台帳（答え、根拠または未確認、未決事項の順位） | 代わりに決めること、計画の成功保証 |
 | [reliability-audit-ledger](skills/reliability-audit-ledger/SKILL.md) | 公開の前、障害の後、これが死んだら何が止まるか知りたい時 | 構成メモ、サービス一覧、バックアップ設定、手順書 | 単一障害点・未検証の復旧・欠けた手順書の台帳 | 切り替え試験、システムの修正、信頼性の保証 |
 | [mobile-app-design-check](skills/mobile-app-design-check/SKILL.md) | モバイル画面の確認、出す前、使いやすいか知りたい時 | スクリーンショット、モック、状態付きの画面説明 | 深刻度別の指摘、欠けた状態、主作業までのタップ数 | 実機試験、ブランドの好みの判定、作り直し |
+| [research-brief-ledger](skills/research-brief-ledger/SKILL.md) | 調べものをする時、選択肢を比べる時、外の事実で決める前 | 質問、候補の出典 | 主張台帳（出典・日付・確認済み/未確認、未決事項の順位） | 出典の正しさの保証、読むことの代わり |
+| [postgres-query-check](skills/postgres-query-check/SKILL.md) | クエリが遅い時、移行の前、スキーマ変更の確認 | クエリ/スキーマの文面、分かれば行数 | 影響範囲順の指摘台帳、戻し方付きの直す順番 | クエリ実行、DB接続、性能の保証 |
+| [expo-app-check](skills/expo-app-check/SKILL.md) | ストア提出の前、最初の本番ビルド、審査で落ちた時 | アプリ設定、eas.json、権限一覧、出すストア | 公開前台帳（欠け、却下リスク、直し方、担当。止まるものが先） | ビルド、提出、審査通過の保証 |
 
 ## インストール
 

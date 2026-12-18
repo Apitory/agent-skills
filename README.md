@@ -51,6 +51,9 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [grill-the-plan](skills/grill-the-plan/SKILL.md) | A plan feels too smooth; before committing money or time; "what are we missing" | The plan, goal, deadline | Question ledger: answers, evidence or unverified, open items ranked | Decide for you; guarantee the plan works |
 | [reliability-audit-ledger](skills/reliability-audit-ledger/SKILL.md) | Before a launch; after an outage; "what breaks if this dies" | Architecture notes, service list, backup settings, runbooks | Ledger of single points of failure, untested restores, missing runbooks | Test failover; fix the system; certify it reliable |
 | [mobile-app-design-check](skills/mobile-app-design-check/SKILL.md) | Reviewing a mobile screen; before shipping; "is this easy to use" | Screenshots, mockups, or screen description with state | Findings by severity, missing states, tap count to the main job | Test on real devices; judge brand taste; redesign |
+| [research-brief-ledger](skills/research-brief-ledger/SKILL.md) | Researching a topic; comparing options; before a decision resting on outside facts | The question, candidate sources | Claim ledger: source, date, verified or unverified, open items ranked | Guarantee a source is right; replace reading it |
+| [postgres-query-check](skills/postgres-query-check/SKILL.md) | A query is slow; before a migration; reviewing schema changes | Query or schema text, row counts if known | Findings ledger ranked by blast radius, fix order with rollbacks | Run the query; connect to the database; guarantee performance |
+| [expo-app-check](skills/expo-app-check/SKILL.md) | Before a store submission; first production build; a build failed review | app config, eas.json, permission list, target stores | Pre-release ledger: gap, rejection risk, fix, owner; blockers first | Build; submit; guarantee store approval |
 
 ## Install
 
