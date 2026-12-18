@@ -255,6 +255,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [complaint-first-response](skills/complaint-first-response/SKILL.md) | A complaint just arrived and needs a first reply | Complaint text and your service rules | Draft reply and internal fact checklist | Admitting legal fault or approving compensation |
 | [audit-evidence-index](skills/audit-evidence-index/SKILL.md) | An audit or evidence request has arrived | Request list and available documents | Evidence index, gap list, cover draft | Creating evidence or certifying compliance |
 
+| [pii-leak-precheck](skills/pii-leak-precheck/SKILL.md) | A file with people data is about to be shared | Draft file and intended recipient | Flag list and clean-copy checklist | Guaranteeing safety or giving legal advice |
+| [license-renewal-board](skills/license-renewal-board/SKILL.md) | Licence spend and renewals need one clear view | Licence list with seats, use, cost, dates | Renewal board and keep-cut plan | Buying or cancelling licences for you |
+| [expense-policy-check](skills/expense-policy-check/SKILL.md) | Expense claims need checking before approval | Claims, receipts, and written policy | Ready and held lists with fix-it notes | Approving payment or deciding tax treatment |
+| [repeat-gap-check](skills/repeat-gap-check/SKILL.md) | Repeat customers may be drifting away | Customer history with dates and usual gaps | Ranked quiet list and win-back drafts | Contacting customers or approving discounts |
+| [review-low-star-reply](skills/review-low-star-reply/SKILL.md) | A damaging low-star review needs a reply | Review text and what you can verify | Draft public reply and fix checklist | Removing reviews or paying for changes |
+| [waste-order-tune](skills/waste-order-tune/SKILL.md) | Perishable waste is cutting margin | Ordered, sold, and wasted quantities | Waste report and tuned order quantities | Placing orders or judging food safety |
+| [vendor-saas-overlap-audit](skills/vendor-saas-overlap-audit/SKILL.md) | Software tools overlap and spend keeps growing | Tool list with cost, users, and job | Overlap map and keep-one plan | Cancelling tools or migrating data |
+| [unbilled-work-check](skills/unbilled-work-check/SKILL.md) | Completed work may never have been invoiced | Job and time records plus issued invoices | Unbilled list, totals, draft billing notes | Issuing invoices or changing agreed prices |
+| [payment-chase-note](skills/payment-chase-note/SKILL.md) | Payment is late and wording matters | Amount, due date, and relationship notes | Draft chase note and next-step date | Sending notes or threatening legal action |
+| [paperwork-deadline-map](skills/paperwork-deadline-map/SKILL.md) | Recurring paperwork deadlines are scattered | Paperwork list with due patterns and owners | Year deadline map and draft reminders | Filing paperwork or giving tax and legal advice |
+| [inquiry-reply-pack](skills/inquiry-reply-pack/SKILL.md) | The same customer questions repeat daily | Recent inquiries and your approved facts | Organized reply pack in your voice | Sending replies or promising unapproved terms |
+| [training-repeat-cost](skills/training-repeat-cost/SKILL.md) | The same explanation is repeated often | Repeat topics, frequency, and session time | Repeat-cost report and guide outlines | Judging staff or replacing required training |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -463,10 +476,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [complaint-first-response](skills/complaint-first-response/SKILL.md) | A customer says the repair failed again | "Draft our first reply" |
 | [audit-evidence-index](skills/audit-evidence-index/SKILL.md) | An auditor sent 40 evidence requests | "Build our evidence index" |
 
+| [pii-leak-precheck](skills/pii-leak-precheck/SKILL.md) | We are sending a customer list to a partner | "Precheck this export" |
+| [license-renewal-board](skills/license-renewal-board/SKILL.md) | We pay for tools nobody opens | "Build a licence board" |
+| [expense-policy-check](skills/expense-policy-check/SKILL.md) | Ten expense claims need approval | "Check them against policy" |
+| [repeat-gap-check](skills/repeat-gap-check/SKILL.md) | Bookings feel slower but new clients still come | "Which regulars went quiet" |
+| [review-low-star-reply](skills/review-low-star-reply/SKILL.md) | A one-star review says staff were rude | "Draft our reply" |
+| [waste-order-tune](skills/waste-order-tune/SKILL.md) | We throw away pastries every evening | "Tune our order" |
+| [vendor-saas-overlap-audit](skills/vendor-saas-overlap-audit/SKILL.md) | Every team bought its own project tool | "Audit our overlap" |
+| [unbilled-work-check](skills/unbilled-work-check/SKILL.md) | The team was busy but revenue is flat | "Find unbilled work" |
+| [payment-chase-note](skills/payment-chase-note/SKILL.md) | A valued client is two weeks late | "Write a gentle chase" |
+| [paperwork-deadline-map](skills/paperwork-deadline-map/SKILL.md) | Tax, insurance, and licence dates are scattered | "Map our paperwork year" |
+| [inquiry-reply-pack](skills/inquiry-reply-pack/SKILL.md) | Customers ask the same five questions daily | "Build a reply pack" |
+| [training-repeat-cost](skills/training-repeat-cost/SKILL.md) | I explain the same process to every new hire | "What is that costing us" |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-208 skills as one plugin:
+220 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills

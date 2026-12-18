@@ -403,6 +403,19 @@ Tools for improving your work together with your AI. Your AI does the work; thes
 - [complaint-first-response](skills/complaint-first-response/SKILL.md): Draft a calm first reply to a complaint that acknowledges, clarifies, and states the next step. Use when a complaint arrives and a fast, fair reply matters. Can structure the reply and list facts to check; cannot admit legal fault or offer compensation beyond your rules.
 - [audit-evidence-index](skills/audit-evidence-index/SKILL.md): Build an index that maps each audit or compliance request to the exact document that proves it. Use when an auditor, bank, or customer asks for evidence. Can organize, spot gaps, and draft a cover list; cannot create evidence or certify compliance.
 
+- [pii-leak-precheck](skills/pii-leak-precheck/SKILL.md): Scan a draft, spreadsheet, or export for personal data that should not be shared. Use when sending files outside the team. Can flag names, contacts, IDs, and hidden columns; cannot guarantee a file is safe or give legal advice.
+- [license-renewal-board](skills/license-renewal-board/SKILL.md): Put software licences, seats, and renewal dates on one board with cost per user. Use when licence spend grows and nobody owns the whole picture. Can total cost, spot unused seats, and rank renewals; cannot buy, cancel, or accept licence terms.
+- [expense-policy-check](skills/expense-policy-check/SKILL.md): Check expense claims against your written policy and flag what needs a receipt, approval, or fix. Use when approving or submitting staff expenses. Can match rules, totals, and duplicates; cannot approve payment or judge tax treatment.
+- [repeat-gap-check](skills/repeat-gap-check/SKILL.md): Find customers who used to buy or book regularly and have gone quiet past their usual gap. Use when repeat revenue slips without a clear reason. Can rank quiet regulars and draft a win-back note; cannot contact customers or offer discounts beyond your rules.
+- [review-low-star-reply](skills/review-low-star-reply/SKILL.md): Draft a calm public reply to a one or two star review that protects trust without arguing. Use when a bad review lands and future customers will read your reply. Can structure the reply and list fixes to check; cannot remove reviews or offer payment for changes.
+- [waste-order-tune](skills/waste-order-tune/SKILL.md): Compare what was ordered, sold, and thrown away to tune the next order quantity. Use when food or perishable waste eats margin every week. Can estimate waste cost and suggest smaller or shifted orders; cannot place orders or judge food safety.
+- [vendor-saas-overlap-audit](skills/vendor-saas-overlap-audit/SKILL.md): Map software tools by the job they do and flag overlaps where two tools do the same work. Use when tool spend grows and teams buy their own apps. Can compare features, users, and cost; cannot cancel tools or move team data.
+- [unbilled-work-check](skills/unbilled-work-check/SKILL.md): Find completed work, time, or extras that were never invoiced and total what is missing. Use when month end arrives or when revenue feels lower than the workload. Can match work records to invoices and draft billing notes; cannot invoice customers or change agreed prices.
+- [payment-chase-note](skills/payment-chase-note/SKILL.md): Write a payment chase note matched to how late, how valued, and how sensitive the customer is. Use when you know who owes but not what to say. Can draft gentle, firm, and final tones; cannot threaten legal action or send the note for you.
+- [paperwork-deadline-map](skills/paperwork-deadline-map/SKILL.md): Map recurring paperwork deadlines across tax, licences, insurance, and filings into one calendar. Use when deadlines live in different inboxes and heads. Can rank by date and consequence and assign owners; cannot file paperwork or give tax or legal advice.
+- [inquiry-reply-pack](skills/inquiry-reply-pack/SKILL.md): Build a pack of ready replies for the questions customers ask most, in your own voice. Use when the same inquiries eat time every day. Can draft, shorten, and organize replies by topic; cannot send replies or promise terms you have not approved.
+- [training-repeat-cost](skills/training-repeat-cost/SKILL.md): Measure how often the same training or explanation is repeated and what that time costs. Use when new staff, customers, or partners keep needing the same walkthrough. Can total repeat time and suggest a guide or video outline; cannot judge staff performance or replace required training.
+
 ## Examples
 Every skill carries two examples like these, plus an Ideas list of nine seeds â€” ask your AI to run any of them, as many as you like.
 - sns-post-ledger: Pain: Posting feels random and good ideas keep getting lost. Ask: "Here are my post ideas, drafts, and past posts with dates. Ledger them and pick what to post next, with the reason." Flow: Ledger by state and topic -> topics that got a response stand out -> post the picked draft -> record its response and compare next week.
@@ -807,6 +820,31 @@ Every skill carries two examples like these, plus an Ideas list of nine seeds â€
 - complaint-first-response: Pain: A review complaint is angry and public Ask: "Help me respond calmly" Flow: Drafts a public reply that moves detail to a private channel
 - audit-evidence-index: Pain: An auditor sent 40 evidence requests Ask: "Build our evidence index" Flow: Maps each request to a document, flags six gaps, ranks them by deadline
 - audit-evidence-index: Pain: A customer wants proof of our process for a tender Ask: "What evidence do we have" Flow: Indexes matching documents and lists what must be created honestly
+
+- pii-leak-precheck: Pain: We are sending a customer list to a partner Ask: "Precheck this export" Flow: Flags phone and address columns, suggests a masked version
+- pii-leak-precheck: Pain: A report for a client includes staff names Ask: "Is this safe to send" Flow: Finds names in a hidden sheet and comments, lists removals
+- license-renewal-board: Pain: We pay for tools nobody opens Ask: "Build a licence board" Flow: Lists seats bought versus used, totals waste, ranks renewals
+- license-renewal-board: Pain: A big renewal is due next month Ask: "Should we renew at this size" Flow: Shows active users, unused seats, and a smaller-seat option
+- expense-policy-check: Pain: Ten expense claims need approval Ask: "Check them against policy" Flow: Flags two missing receipts and one duplicate, totals the ready amount
+- expense-policy-check: Pain: My travel claim was sent back Ask: "What is wrong with it" Flow: Matches each line to policy and lists the exact fixes needed
+- repeat-gap-check: Pain: Bookings feel slower but new clients still come Ask: "Which regulars went quiet" Flow: Finds regulars past their usual gap, ranks by value, drafts notes
+- repeat-gap-check: Pain: A weekly customer has not ordered in a month Ask: "Write a check-in" Flow: Drafts a friendly note that asks if anything changed
+- review-low-star-reply: Pain: A one-star review says staff were rude Ask: "Draft our reply" Flow: Acknowledges without arguing, states the check being made, invites contact
+- review-low-star-reply: Pain: A bad review mentions a problem we already fixed Ask: "How do we answer" Flow: Thanks the reviewer, states the fix and date, keeps it brief
+- waste-order-tune: Pain: We throw away pastries every evening Ask: "Tune our order" Flow: Shows waste by item and day, suggests smaller weekday orders
+- waste-order-tune: Pain: Milk waste jumped after a menu change Ask: "What should we order now" Flow: Compares use before and after, suggests a new quantity
+- vendor-saas-overlap-audit: Pain: Every team bought its own project tool Ask: "Audit our overlap" Flow: Groups tools by job, totals double spend, drafts a keep-one plan
+- vendor-saas-overlap-audit: Pain: We have three file tools and files are everywhere Ask: "Which should stay" Flow: Compares users, cost, and sharing needs, recommends a trial path
+- unbilled-work-check: Pain: The team was busy but revenue is flat Ask: "Find unbilled work" Flow: Matches jobs to invoices, finds extras never billed, totals the gap
+- unbilled-work-check: Pain: We did extra repairs during a job Ask: "Can we bill them now" Flow: Checks what was agreed, drafts a clear note for approval
+- payment-chase-note: Pain: A valued client is two weeks late Ask: "Write a gentle chase" Flow: Drafts a warm note checking for issues and asking for a payment date
+- payment-chase-note: Pain: A customer ignored two reminders Ask: "Write a firmer note" Flow: Drafts a firm note with amount, deadline, and consequence within policy
+- paperwork-deadline-map: Pain: Tax, insurance, and licence dates are scattered Ask: "Map our paperwork year" Flow: Builds one calendar, flags the next three deadlines and owners
+- paperwork-deadline-map: Pain: We nearly missed a filing last quarter Ask: "Prevent that happening again" Flow: Adds lead-time reminders and an input checklist for that filing
+- inquiry-reply-pack: Pain: Customers ask the same five questions daily Ask: "Build a reply pack" Flow: Groups inquiries, drafts five replies in your voice, marks check-first facts
+- inquiry-reply-pack: Pain: Our replies sound robotic Ask: "Make them warmer and shorter" Flow: Rewrites the pack with a human tone and clear next steps
+- training-repeat-cost: Pain: I explain the same process to every new hire Ask: "What is that costing us" Flow: Totals repeat time and cost, outlines a reusable guide
+- training-repeat-cost: Pain: Customers keep calling about setup Ask: "Should we make a guide" Flow: Counts repeat calls, estimates time saved, drafts the guide outline
 
 ## License
 
