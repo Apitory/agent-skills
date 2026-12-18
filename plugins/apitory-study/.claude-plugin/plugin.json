@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "20 small, audited skills. Skills for students and learning: deadlines, study plans, homework hints, reading. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Study",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "study",
+    "student",
+    "learning"
+  ],
+  "license": "MIT",
+  "name": "apitory-study",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

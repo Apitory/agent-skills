@@ -19,6 +19,75 @@
         "audit",
         "triage"
       ]
+    },
+    {
+      "category": "Business",
+      "description": "59 small, audited skills. Skills for running a shop: stock, waste, reviews, quotes, repeat customers. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+      "name": "apitory-shop",
+      "source": "./plugins/apitory-shop",
+      "tags": [
+        "shop",
+        "retail",
+        "inventory",
+        "reviews"
+      ]
+    },
+    {
+      "category": "Productivity",
+      "description": "97 small, audited skills. Skills for office work and money: invoices, contracts, deadlines, meetings, audits. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+      "name": "apitory-office-money",
+      "source": "./plugins/apitory-office-money",
+      "tags": [
+        "office",
+        "money",
+        "invoice",
+        "ledger"
+      ]
+    },
+    {
+      "category": "Marketing",
+      "description": "25 small, audited skills. Skills for social posting: hooks, captions, comments, series planning, account care. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+      "name": "apitory-sns",
+      "source": "./plugins/apitory-sns",
+      "tags": [
+        "sns",
+        "social",
+        "posting",
+        "content"
+      ]
+    },
+    {
+      "category": "Productivity",
+      "description": "6 small, audited skills. Tone skills that change how your AI talks: humorous, warm, blunt, calm, encouraging, Socratic. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+      "name": "apitory-persona",
+      "source": "./plugins/apitory-persona",
+      "tags": [
+        "persona",
+        "tone",
+        "companion"
+      ]
+    },
+    {
+      "category": "Education",
+      "description": "20 small, audited skills. Skills for students and learning: deadlines, study plans, homework hints, reading. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+      "name": "apitory-study",
+      "source": "./plugins/apitory-study",
+      "tags": [
+        "study",
+        "student",
+        "learning"
+      ]
+    },
+    {
+      "category": "Lifestyle",
+      "description": "93 small, audited skills. Skills for home and daily life: meals, chores, care, travel, habits, safety checks. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+      "name": "apitory-home-life",
+      "source": "./plugins/apitory-home-life",
+      "tags": [
+        "home",
+        "family",
+        "daily-life"
+      ]
     }
   ]
 }

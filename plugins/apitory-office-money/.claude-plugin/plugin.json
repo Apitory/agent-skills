@@ -1,0 +1,22 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "97 small, audited skills. Skills for office work and money: invoices, contracts, deadlines, meetings, audits. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Office & Money",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "office",
+    "money",
+    "invoice",
+    "ledger"
+  ],
+  "license": "MIT",
+  "name": "apitory-office-money",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

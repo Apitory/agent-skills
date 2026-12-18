@@ -673,6 +673,21 @@ claude plugin marketplace add Apitory/agent-skills
 claude plugin install apitory-agent-skills@apitory
 ```
 
+Or install only the bundle you need:
+
+| Bundle | Skills | For |
+| --- | ---: | --- |
+| `apitory-shop@apitory` | 59 | Skills for running a shop: stock, waste, reviews, quotes, repeat customers. |
+| `apitory-office-money@apitory` | 97 | Skills for office work and money: invoices, contracts, deadlines, meetings, audits. |
+| `apitory-sns@apitory` | 25 | Skills for social posting: hooks, captions, comments, series planning, account care. |
+| `apitory-persona@apitory` | 6 | Tone skills that change how your AI talks: humorous, warm, blunt, calm, encouraging, Socratic. |
+| `apitory-study@apitory` | 20 | Skills for students and learning: deadlines, study plans, homework hints, reading. |
+| `apitory-home-life@apitory` | 93 | Skills for home and daily life: meals, chores, care, travel, habits, safety checks. |
+
+```bash
+claude plugin install apitory-shop@apitory
+```
+
 With the skills CLI (this runs that third-party CLI; copying the folder below avoids it):
 
 ```bash
