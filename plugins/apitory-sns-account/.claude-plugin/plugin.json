@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "12 small, audited skills. SNS\u30a2\u30ab\u30a6\u30f3\u30c8\u904b\u55b6: comments, DMs, crisis, sponsors. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory SNS Account Care",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "sns",
+    "account",
+    "comments"
+  ],
+  "license": "MIT",
+  "name": "apitory-sns-account",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

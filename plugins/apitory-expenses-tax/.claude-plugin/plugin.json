@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "13 small, audited skills. \u7d4c\u8cbb\u3068\u7a0e\u91d1\u66f8\u985e: expenses, receipts, tax documents, payroll checks. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Expenses & Tax Papers",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "expense",
+    "tax",
+    "receipts"
+  ],
+  "license": "MIT",
+  "name": "apitory-expenses-tax",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

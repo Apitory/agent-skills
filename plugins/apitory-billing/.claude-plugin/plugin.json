@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "12 small, audited skills. \u8acb\u6c42\u3068\u5165\u91d1: invoices, unpaid bills, payment chasing. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Billing & Payments",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "invoice",
+    "payment",
+    "billing"
+  ],
+  "license": "MIT",
+  "name": "apitory-billing",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

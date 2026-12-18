@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "20 small, audited skills. \u5bb6\u4e8b\u3068\u66ae\u3089\u3057: meals, cleaning, decluttering, home upkeep. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Home & Chores",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "home",
+    "chores",
+    "meals"
+  ],
+  "license": "MIT",
+  "name": "apitory-home-chores",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

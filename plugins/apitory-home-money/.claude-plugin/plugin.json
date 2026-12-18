@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "17 small, audited skills. \u304a\u91d1\u3068\u8cb7\u3044\u7269: budgets, bills, splitting, subscriptions. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Home Money",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "money",
+    "budget",
+    "shopping"
+  ],
+  "license": "MIT",
+  "name": "apitory-home-money",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

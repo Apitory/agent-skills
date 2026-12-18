@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "16 small, audited skills. \u4eba\u3068\u30c1\u30fc\u30e0: hiring, onboarding, shifts, feedback. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory People & Teams",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "hiring",
+    "shifts",
+    "feedback"
+  ],
+  "license": "MIT",
+  "name": "apitory-people-teams",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

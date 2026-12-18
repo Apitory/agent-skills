@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "8 small, audited skills. \u5b50\u80b2\u3066\u3068\u4ecb\u8b77: babies, pickups, elder care, pets. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Family Care",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "family",
+    "care",
+    "kids"
+  ],
+  "license": "MIT",
+  "name": "apitory-family-care",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

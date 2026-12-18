@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "13 small, audited skills. SNS\u6295\u7a3f\u3065\u304f\u308a: hooks, captions, hashtags, series. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory SNS Posting",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "sns",
+    "posting",
+    "content"
+  ],
+  "license": "MIT",
+  "name": "apitory-sns-posting",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

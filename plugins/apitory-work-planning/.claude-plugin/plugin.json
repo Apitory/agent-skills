@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "18 small, audited skills. \u4ed5\u4e8b\u306e\u6bb5\u53d6\u308a: tasks, meetings, handovers, decisions. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Work Planning",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "tasks",
+    "meetings",
+    "planning"
+  ],
+  "license": "MIT",
+  "name": "apitory-work-planning",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

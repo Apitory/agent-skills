@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "12 small, audited skills. \u5951\u7d04\u3068\u671f\u9650: contracts, renewals, expiry dates, legal deadlines. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Contracts & Deadlines",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "contract",
+    "deadline",
+    "renewal"
+  ],
+  "license": "MIT",
+  "name": "apitory-contracts",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

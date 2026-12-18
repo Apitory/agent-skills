@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "20 small, audited skills. \u5e97\u306e\u63a5\u5ba2\u3068\u53e3\u30b3\u30df: bookings, complaints, reviews. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Shop Service",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "service",
+    "reviews",
+    "booking"
+  ],
+  "license": "MIT",
+  "name": "apitory-shop-service",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

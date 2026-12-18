@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "20 small, audited skills. \u5e97\u306e\u5728\u5eab\u3068\u73fe\u5834: stock, waste, delivery, floor work. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Shop Stock & Floor",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "inventory",
+    "stock",
+    "waste"
+  ],
+  "license": "MIT",
+  "name": "apitory-shop-stock",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

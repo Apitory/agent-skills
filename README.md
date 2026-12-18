@@ -665,43 +665,62 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 
 ## Install
 
-In Claude Code, add this repo as a plugin marketplace and install all
-300 skills as one plugin:
+Want just one skill? Install only that one:
+
+```bash
+npx skills add Apitory/agent-skills --skill receipt-split
+```
+
+Or copy that one folder into your agent's skills directory:
+
+```bash
+cp -r skills/receipt-split ~/.claude/skills/   # Claude Code
+cp -r skills/receipt-split ~/.codex/skills/    # Codex
+```
+
+Want a themed bundle? In Claude Code, add this repo as a plugin
+marketplace and install only the bundle you need. Bundles are small on
+purpose (about 20 skills or fewer), so your AI is not carrying hundreds
+of descriptions it will never use:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
-claude plugin install apitory-agent-skills@apitory
+claude plugin install apitory-home-money@apitory
 ```
-
-Or install only the bundle you need:
 
 | Bundle | Skills | For |
 | --- | ---: | --- |
-| `apitory-shop@apitory` | 59 | Skills for running a shop: stock, waste, reviews, quotes, repeat customers. |
-| `apitory-office-money@apitory` | 97 | Skills for office work and money: invoices, contracts, deadlines, meetings, audits. |
-| `apitory-sns@apitory` | 25 | Skills for social posting: hooks, captions, comments, series planning, account care. |
-| `apitory-persona@apitory` | 6 | Tone skills that change how your AI talks: humorous, warm, blunt, calm, encouraging, Socratic. |
-| `apitory-study@apitory` | 20 | Skills for students and learning: deadlines, study plans, homework hints, reading. |
-| `apitory-home-life@apitory` | 93 | Skills for home and daily life: meals, chores, care, travel, habits, safety checks. |
+| `apitory-billing@apitory` | 12 | 請求と入金: invoices, unpaid bills, payment chasing. |
+| `apitory-expenses-tax@apitory` | 13 | 経費と税金書類: expenses, receipts, tax documents, payroll checks. |
+| `apitory-contracts@apitory` | 12 | 契約と期限: contracts, renewals, expiry dates, legal deadlines. |
+| `apitory-work-planning@apitory` | 18 | 仕事の段取り: tasks, meetings, handovers, decisions. |
+| `apitory-people-teams@apitory` | 16 | 人とチーム: hiring, onboarding, shifts, feedback. |
+| `apitory-safety-audit@apitory` | 11 | 守りと監査: audits, privacy, phishing, evidence. |
+| `apitory-ai-workflow@apitory` | 16 | AIとの仕事: asking AI better, agent discipline, dev ledgers. |
+| `apitory-shop-sales@apitory` | 19 | 店の売上と集客: leads, quotes, pricing, repeat customers. |
+| `apitory-shop-service@apitory` | 20 | 店の接客と口コミ: bookings, complaints, reviews. |
+| `apitory-shop-stock@apitory` | 20 | 店の在庫と現場: stock, waste, delivery, floor work. |
+| `apitory-sns-posting@apitory` | 13 | SNS投稿づくり: hooks, captions, hashtags, series. |
+| `apitory-sns-account@apitory` | 12 | SNSアカウント運営: comments, DMs, crisis, sponsors. |
+| `apitory-persona@apitory` | 6 | 人格: tone skills that change how your AI talks. |
+| `apitory-study@apitory` | 20 | 学生と学び: deadlines, study plans, homework hints, reading. |
+| `apitory-family-care@apitory` | 8 | 子育てと介護: babies, pickups, elder care, pets. |
+| `apitory-home-chores@apitory` | 20 | 家事と暮らし: meals, cleaning, decluttering, home upkeep. |
+| `apitory-home-money@apitory` | 17 | お金と買い物: budgets, bills, splitting, subscriptions. |
+| `apitory-health-habits@apitory` | 20 | 健康と習慣: sleep, habits, small resets, self-talk. |
+| `apitory-travel@apitory` | 12 | 外出と旅行: trips, packing, commuting, outings. |
+| `apitory-life-admin@apitory` | 15 | 人生の手続き: moving, weddings, scams, photos, promises. |
+
+Want everything anyway? All 300 skills as one plugin:
 
 ```bash
-claude plugin install apitory-shop@apitory
+claude plugin install apitory-agent-skills@apitory
 ```
 
-With the skills CLI (this runs that third-party CLI; copying the folder below avoids it):
+With the skills CLI (this runs that third-party CLI; copying the folder above avoids it):
 
 ```bash
 npx skills add Apitory/agent-skills
-```
-
-Or copy the skill folder into your agent's skills directory:
-
-```bash
-# Claude Code
-cp -r skills/no-failure-loop ~/.claude/skills/
-
-# Codex
-cp -r skills/no-failure-loop ~/.codex/skills/
 ```
 
 For any other agent that reads `SKILL.md` files, copy

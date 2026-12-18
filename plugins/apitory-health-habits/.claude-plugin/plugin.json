@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "20 small, audited skills. \u5065\u5eb7\u3068\u7fd2\u6163: sleep, habits, small resets, self-talk. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Health & Habits",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "habits",
+    "health",
+    "mind"
+  ],
+  "license": "MIT",
+  "name": "apitory-health-habits",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

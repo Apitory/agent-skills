@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "11 small, audited skills. \u5b88\u308a\u3068\u76e3\u67fb: audits, privacy, phishing, evidence. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Safety & Audit",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "audit",
+    "privacy",
+    "safety"
+  ],
+  "license": "MIT",
+  "name": "apitory-safety-audit",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

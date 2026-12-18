@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "12 small, audited skills. \u5916\u51fa\u3068\u65c5\u884c: trips, packing, commuting, outings. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Travel & Outings",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "travel",
+    "outing",
+    "commute"
+  ],
+  "license": "MIT",
+  "name": "apitory-travel",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

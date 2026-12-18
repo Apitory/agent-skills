@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "15 small, audited skills. \u4eba\u751f\u306e\u624b\u7d9a\u304d: moving, weddings, scams, photos, promises. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Life Admin",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "life",
+    "admin",
+    "safety"
+  ],
+  "license": "MIT",
+  "name": "apitory-life-admin",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}

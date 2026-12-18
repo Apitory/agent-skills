@@ -1,0 +1,21 @@
+{
+  "author": {
+    "email": "support@apitory.com",
+    "name": "Apitory",
+    "url": "https://apitory.com"
+  },
+  "description": "19 small, audited skills. \u5e97\u306e\u58f2\u4e0a\u3068\u96c6\u5ba2: leads, quotes, pricing, repeat customers. One pain per skill, plain Markdown, no scripts, no telemetry, read-only by default.",
+  "displayName": "Apitory Shop Sales",
+  "homepage": "https://apitory.com",
+  "keywords": [
+    "sales",
+    "quotes",
+    "leads"
+  ],
+  "license": "MIT",
+  "name": "apitory-shop-sales",
+  "privacyPolicyUrl": "https://apitory.com/privacy",
+  "repository": "https://github.com/Apitory/agent-skills",
+  "termsOfServiceUrl": "https://apitory.com/terms",
+  "version": "1.0.0"
+}
