@@ -178,6 +178,19 @@ If a skill ever breaks one of these, that is a bug. Please report it.
 | [shift-fairness-check](skills/shift-fairness-check/SKILL.md) | Fairness complaints repeat; a draft is ready | Draft schedule, hard-slot definitions | Load counts, rest flags, swap drafts | Judge labor law or settle disputes |
 | [warranty-tracker](skills/warranty-tracker/SKILL.md) | Gear piles up; something broke; papers scatter | Receipts, purchase dates, warranty terms | Expiry ledger with closing flags | File claims or judge coverage |
 
+| [garden-care-log](skills/garden-care-log/SKILL.md) | Beds multiply; a crop failed; last year is a blur | Bed notes, sowing dates, care notes | Log with overdue care and season lessons | Diagnose disease or recommend pesticides |
+| [declutter-reset](skills/declutter-reset/SKILL.md) | A room overwhelms; guests near; tidying stalls | Room description, time available | Zone sequence with candidate ledger | Value your things or discard anything |
+| [photo-organize-ledger](skills/photo-organize-ledger/SKILL.md) | Photos unsorted; storage full; a memory is lost | Folder list, counts, backup status | Library map with batch queue and candidates | Delete photos or judge memories |
+| [laundry-care-check](skills/laundry-care-check/SKILL.md) | A label is cryptic; clothes shrink or fade | Label text, symbols, load contents | Plain instructions with load groups | Guarantee survival or replace the label |
+| [cleaning-routine-ledger](skills/cleaning-routine-ledger/SKILL.md) | Cleaning is all-or-nothing; spots always missed | Rooms, time available, last-done dates | Zone ledger with cycles and weekly rhythm | Clean for you or judge clean enough |
+| [driving-trip-check](skills/driving-trip-check/SKILL.md) | A long drive or rental pickup approaches | Route, passengers, documents at hand | Checklist with legs, rests, open items | Judge vehicle safety or replace a mechanic |
+| [fishing-trip-log](skills/fishing-trip-log/SKILL.md) | Trips blur; a spot disappoints; tackle is guessing | Trip notes, places, conditions | Log with condition patterns and blanks | State rules, seasons, or license terms |
+| [school-choice-compare](skills/school-choice-compare/SKILL.md) | Options multiply; brochures sound identical | School list, criteria, deadlines | Sourced comparison with visit questions | Rank for your child or guarantee admission |
+| [funeral-prep-memo](skills/funeral-prep-memo/SKILL.md) | Planning ahead; a loss; decisions pile up | Wishes, contacts, document locations | Memo with wishes, costs, decision roles | Give legal advice or replace professionals |
+| [recipe-scale-check](skills/recipe-scale-check/SKILL.md) | Cooking for more or fewer; units differ | Recipe text, servings wanted | Scaled quantities with caution flags | Guarantee taste or judge food safety |
+| [plant-watering-ledger](skills/plant-watering-ledger/SKILL.md) | Plants multiply; leaves yellow; travel nears | Plant list, locations, last watered | Rhythm ledger with overdue checks | Diagnose disease or guarantee recovery |
+| [digital-file-tidy](skills/digital-file-tidy/SKILL.md) | Downloads overflow; documents scatter | Folder list, file kinds, counts | Map with naming rules and candidates | Delete, move, or rename files |
+
 ## Examples
 
 Pain first, then the exact words to ask your AI. Each of these skills carries two examples like this. Every skill also carries an Ideas list: nine seeds for ways to use it — ask your AI to run any of them, as many as you like.
@@ -309,10 +322,23 @@ Pain first, then the exact words to ask your AI. Each of these skills carries tw
 | [shift-fairness-check](skills/shift-fairness-check/SKILL.md) | The same three people get every weekend and morale is dropping. | "Here is the draft schedule. Count weekends and nights per person and draft fairer swaps." |
 | [warranty-tracker](skills/warranty-tracker/SKILL.md) | The washing machine died and nobody knows if it is covered. | "Here are our appliance receipts. Ledger warranties and tell me what to check first." |
 
+| [garden-care-log](skills/garden-care-log/SKILL.md) | Tomatoes failed again and I cannot say whether it was water, feed, or timing. | "Here are my notes for the tomato bed this year. Ledger them and name what to watch next season." |
+| [declutter-reset](skills/declutter-reset/SKILL.md) | The spare room is a storage cave and guests arrive in two weeks. | "Help me declutter the spare room in fifteen-minute rounds. Start with the smallest zone." |
+| [photo-organize-ledger](skills/photo-organize-ledger/SKILL.md) | I have nine years of phone photos and cannot find my daughter first steps. | "Here are my folder names and counts by year. Build a sorting ledger, oldest year first." |
+| [laundry-care-check](skills/laundry-care-check/SKILL.md) | This sweater label is all symbols and I am afraid to wash it. | "Here is the label text and symbols from my sweater. Translate them into plain instructions." |
+| [cleaning-routine-ledger](skills/cleaning-routine-ledger/SKILL.md) | I clean everything the day before guests and nothing between. | "Here are my rooms and how much time I realistically have. Build a cleaning ledger with cycles." |
+| [driving-trip-check](skills/driving-trip-check/SKILL.md) | Driving six hours to family this weekend with two kids. | "Help me build a driving trip check. Six hours, two kids, leaving Friday evening." |
+| [fishing-trip-log](skills/fishing-trip-log/SKILL.md) | Same lake, sometimes great, sometimes nothing, no idea why. | "Here are my trip notes for the lake this year. Ledger them by conditions and show patterns." |
+| [school-choice-compare](skills/school-choice-compare/SKILL.md) | Three schools, three open days, and every brochure says excellent. | "Here are the three schools and what matters to us. Build a comparison ledger with visit questions." |
+| [funeral-prep-memo](skills/funeral-prep-memo/SKILL.md) | My father wants his wishes written down while he is well. | "Help us build a funeral prep memo. He will tell us his wishes; organize them with contacts and costs." |
+| [recipe-scale-check](skills/recipe-scale-check/SKILL.md) | This stew serves four, I need it for eleven on Saturday. | "Here is the recipe. Scale it to eleven servings and flag what should not simply multiply." |
+| [plant-watering-ledger](skills/plant-watering-ledger/SKILL.md) | Fourteen plants and I water whichever looks sad. | "Here are my plants and where they sit. Build a watering ledger with rhythms and check dates." |
+| [digital-file-tidy](skills/digital-file-tidy/SKILL.md) | My downloads folder has four thousand files and I fear it. | "Here is a listing of my downloads by kind and date. Build a tidy ledger, candidates first." |
+
 ## Install
 
 In Claude Code, add this repo as a plugin marketplace and install all
-136 skills as one plugin:
+148 skills as one plugin:
 
 ```bash
 claude plugin marketplace add Apitory/agent-skills
